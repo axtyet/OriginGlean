@@ -1,4 +1,4 @@
-"""One-time Source-Rules layout restructure. Run by restructure-once workflow."""
+"""One-time vantage layout restructure. Run by restructure-once workflow."""
 import os, subprocess, sys
 sys.path.insert(0, os.path.join(os.getcwd(), ".github", "scripts"))
 from rewrite_refs import AUTHORS, rewrite_tree
