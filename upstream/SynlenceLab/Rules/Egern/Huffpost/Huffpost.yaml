@@ -1,0 +1,29 @@
+# NAME: Huffpost
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 赫芬顿邮报
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 18
+# TOTAL: 18
+# SOURCES: dlc, fork, lmfirefly
+
+domain_suffix_set:
+  - huffingtonpost.ca
+  - huffingtonpost.co.uk
+  - huffingtonpost.co.za
+  - huffingtonpost.com
+  - huffingtonpost.com.au
+  - huffingtonpost.com.mx
+  - huffingtonpost.de
+  - huffingtonpost.es
+  - huffingtonpost.fr
+  - huffingtonpost.gr
+  - huffingtonpost.in
+  - huffingtonpost.it
+  - huffingtonpost.jp
+  - huffingtonpost.kr
+  - huffpost.com
+  - huffpostarabi.com
+  - huffpostbrasil.com
+  - huffpostmaghreb.com

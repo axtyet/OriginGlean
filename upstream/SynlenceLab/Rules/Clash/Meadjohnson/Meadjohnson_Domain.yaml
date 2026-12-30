@@ -1,0 +1,17 @@
+# NAME: Meadjohnson
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 美赞臣营养
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-29
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+payload:
+  - '+.enfinitas.com.cn'
+  - '+.meadjohnson.com'
+  - '+.meadjohnson.com.cn'
+  - '+.meadjohnson.com.hk'
+  - '+.meadjohnson.com.tw'
+  - '+.meadjohnson.net'

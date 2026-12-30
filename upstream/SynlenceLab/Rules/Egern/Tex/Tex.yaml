@@ -1,0 +1,15 @@
+# NAME: Tex
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: TeX排版
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-22
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+domain_suffix_set:
+  - ctan.org
+  - latex-project.org
+  - miktex.org
+  - tug.org

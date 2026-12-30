@@ -1,0 +1,22 @@
+# NAME: Container
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 容器与云原生
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
+# HOST-SUFFIX: 10
+# URL-REGEX: 1
+# TOTAL: 11
+# SOURCES: dlc
+
+HOST-SUFFIX,azurecr.cn,Container
+HOST-SUFFIX,azurecr.io,Container
+HOST-SUFFIX,docker.io,Container
+HOST-SUFFIX,ecr.aws,Container
+HOST-SUFFIX,gcr.io,Container
+HOST-SUFFIX,ghcr.io,Container
+HOST-SUFFIX,mcr.microsoft.com,Container
+HOST-SUFFIX,quay.io,Container
+HOST-SUFFIX,registry.gitlab.com,Container
+HOST-SUFFIX,registry.k8s.io,Container
+URL-REGEX,^https?://[^/:]*.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com(?::\d+)?(?:/|$),Container

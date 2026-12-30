@@ -1,0 +1,22 @@
+# NAME: TldRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 俄罗斯顶级域名
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-02-17
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+
+payload:
+  - '+.moscow'
+  - '+.ru'
+  - '+.su'
+  - '+.tatar'
+  - '+.xn--80adxhks'
+  - '+.xn--80asehdb'
+  - '+.xn--80aswg'
+  - '+.xn--c1avg'
+  - '+.xn--d1acj3b'
+  - '+.xn--p1acf'
+  - '+.xn--p1ai'

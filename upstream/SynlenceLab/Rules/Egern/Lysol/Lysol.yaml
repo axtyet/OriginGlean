@@ -1,0 +1,20 @@
+# NAME: Lysol
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 来苏尔
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-29
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+domain_suffix_set:
+  - lizol.co.in
+  - lysol.ca
+  - lysol.cl
+  - lysol.cn
+  - lysol.co.cr
+  - lysol.com
+  - lysol.com.cn
+  - lysol.com.mx
+  - lysol.net

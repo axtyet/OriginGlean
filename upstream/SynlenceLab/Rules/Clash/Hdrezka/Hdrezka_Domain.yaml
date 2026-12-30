@@ -1,0 +1,27 @@
+# NAME: Hdrezka
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Hdrezka 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-25
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+
+payload:
+  - '+.hdrezka-home.tv'
+  - '+.hdrezka.ac'
+  - '+.hdrezka.ag'
+  - '+.hdrezka.cm'
+  - '+.hdrezka.co'
+  - '+.hdrezka.me'
+  - '+.hdrezka.org'
+  - '+.hdrezka.site'
+  - '+.hdrzk.org'
+  - '+.rezka.ag'
+  - '+.rezka.fi'
+  - '+.static.voidboost.com'
+  - '+.statichdrezka.ac'
+  - '+.stream.voidboost.cc'
+  - '+.stream.voidboost.one'
+  - '+.voidslam.org'

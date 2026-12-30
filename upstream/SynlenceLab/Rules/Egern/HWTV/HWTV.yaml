@@ -1,0 +1,16 @@
+# NAME: HWTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: HWTV 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 2
+# USER-AGENT: 1
+# TOTAL: 3
+# SOURCES: acl4ssr, fork, lmfirefly
+
+domain_suffix_set:
+  - 5itv.tv
+  - ocnttv.com
+user_agent_set:
+  - "HWTVMobile*"

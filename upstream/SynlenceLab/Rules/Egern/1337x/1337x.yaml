@@ -1,0 +1,21 @@
+# NAME: 1337x
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 1337x 相关域名规则
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc, fork
+
+domain_suffix_set:
+  - 1337x.gd
+  - 1337x.is
+  - 1337x.st
+  - 1337x.to
+  - 1337x.tw
+  - 1337xto.to
+  - 1337xx.to
+  - x1337x.eu
+  - x1337x.se
+  - x1337x.ws

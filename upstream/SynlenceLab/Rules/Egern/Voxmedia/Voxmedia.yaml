@@ -1,0 +1,27 @@
+# NAME: Voxmedia
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Vox Media
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc, fork, lmfirefly
+
+domain_suffix_set:
+  - cstatic.net
+  - curbed.com
+  - eater.com
+  - funnyordie.com
+  - meridian.net
+  - polygon.com
+  - racked.com
+  - recode.net
+  - sbnation.com
+  - theverge.com
+  - vox-cdn.com
+  - vox.com
+  - voxcreative.com
+  - voxfieldguide.com
+  - voxmedia.com
+  - voxops.net

@@ -1,0 +1,24 @@
+# NAME: EnterpriseQueryPlatformCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中国企业查询平台类域名
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-02-05
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+
+payload:
+  - '+.aiqicha.baidu.com'
+  - '+.aiqicha.cn'
+  - '+.aiqicha.com'
+  - '+.jindidata.com'
+  - '+.qcc.com'
+  - '+.qichacha.com'
+  - '+.qichamao.com'
+  - '+.qixin.com'
+  - '+.qyyjt.cn'
+  - '+.tianyancha.com'
+  - '+.x315.com'
+  - '+.xcc.cn'
+  - '+.xinchacha.com'

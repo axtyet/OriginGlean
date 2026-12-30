@@ -1,0 +1,21 @@
+# NAME: NivodTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: NivodTV 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: acl4ssr, fork
+
+payload:
+  - '+.biggggg.com'
+  - '+.mudvod.tv'
+  - '+.nbys.tv'
+  - '+.nbys1.tv'
+  - '+.nbyy.tv'
+  - '+.newpppp.com'
+  - '+.nivod.tv'
+  - '+.nivodi.tv'
+  - '+.nivodz.com'
+  - '+.vod360.net'

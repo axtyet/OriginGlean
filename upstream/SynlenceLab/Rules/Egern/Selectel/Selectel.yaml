@@ -1,0 +1,35 @@
+# NAME: Selectel
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Selectel云
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-04-11
+# DOMAIN-SUFFIX: 24
+# TOTAL: 24
+# SOURCES: dlc
+
+domain_suffix_set:
+  - chipcore.com
+  - chipcore.ru
+  - haicomdc.com
+  - haicomdc.ru
+  - haicomgroup.ru
+  - itirex.ru
+  - selcdn.net
+  - selectel.academy
+  - selectel.blog
+  - selectel.com
+  - selectel.dev
+  - selectel.info
+  - selectel.io
+  - selectel.live
+  - selectel.ru
+  - selectelix.ru
+  - selectelpro.ru
+  - servercore.com
+  - servercore.live
+  - slc.tl
+  - tehnodom.com
+  - vscale.blog
+  - vscale.io
+  - vscale.ru

@@ -1,0 +1,15 @@
+# NAME: Madshi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Madshi渲染
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-09-02
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+payload:
+  - '+.madshi.net'
+  - '+.madvr.com'
+  - '+.madvr.net'
+  - '+.madvrlabs.llc'

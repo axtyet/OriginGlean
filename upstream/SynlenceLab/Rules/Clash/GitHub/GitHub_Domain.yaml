@@ -1,0 +1,57 @@
+# NAME: GitHub
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: GitHub 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/24/6e/e5246ef1-4139-5811-732c-96b935c52715/AppIcon-0-0-1x_U007emarketing-0-9-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# DOMAIN: 8
+# DOMAIN-SUFFIX: 36
+# TOTAL: 44
+# SOURCES: acl4ssr, dlc, fork
+
+payload:
+  - 'copilotprodattachments.blob.core.windows.net'
+  - 'github-api.arkoselabs.com'
+  - 'github-production-release-asset-2e65be.s3.amazonaws.com'
+  - 'github-production-repository-file-5c1aeb.s3.amazonaws.com'
+  - 'github-production-repository-image-32fea6.s3.amazonaws.com'
+  - 'github-production-upload-manifest-file-7fdce7.s3.amazonaws.com'
+  - 'github-production-user-asset-6210df.s3.amazonaws.com'
+  - 'production-copilot-host-westus.webpubsub.azure.com'
+  - '+.atom.io'
+  - '+.dependabot.com'
+  - '+.gh.io'
+  - '+.ghcr.io'
+  - '+.ghe.com'
+  - '+.git.io'
+  - '+.github-atom-io-herokuapp-com.freetls.fastly.net'
+  - '+.github-avatars.oss-cn-hongkong.aliyuncs.com'
+  - '+.github-cloud.s3.amazonaws.com'
+  - '+.github.ai'
+  - '+.github.blog'
+  - '+.github.career'
+  - '+.github.com'
+  - '+.github.community'
+  - '+.github.dev'
+  - '+.github.io'
+  - '+.githubapp.com'
+  - '+.githubassets.com'
+  - '+.githubcopilot.com'
+  - '+.githubhackathon.com'
+  - '+.githubnext.com'
+  - '+.githubpreview.dev'
+  - '+.githubstatus.com'
+  - '+.githubsupport.com'
+  - '+.githubuniverse.com'
+  - '+.githubusercontent.com'
+  - '+.myoctocat.com'
+  - '+.npm.community'
+  - '+.npmjs.com'
+  - '+.npmjs.org'
+  - '+.octocaptcha.com'
+  - '+.opensource.guide'
+  - '+.rawgit.com'
+  - '+.rawgithub.com'
+  - '+.repo.new'
+  - '+.thegithubshop.com'

@@ -1,0 +1,24 @@
+# NAME: Hkt
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Hkt 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-21
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+
+payload:
+  - '+.1010.com.hk'
+  - '+.esmarthealth.com'
+  - '+.hkcsl.com'
+  - '+.hkt'
+  - '+.hkt-enterprise.com'
+  - '+.hkt-eye.com'
+  - '+.hkt.com'
+  - '+.hkteducation.com'
+  - '+.hktpremier.com'
+  - '+.hktshop.com'
+  - '+.netvigator.com'
+  - '+.theclub.com.hk'
+  - '+.uhub.com'

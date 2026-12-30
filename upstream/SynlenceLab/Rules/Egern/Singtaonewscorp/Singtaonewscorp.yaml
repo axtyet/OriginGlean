@@ -1,0 +1,29 @@
+# NAME: Singtaonewscorp
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Singtaonewscorp 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-01-15
+# DOMAIN-SUFFIX: 18
+# TOTAL: 18
+# SOURCES: dlc
+
+domain_suffix_set:
+  - bastillepost.com
+  - easttouch.com.hk
+  - eastweek.com.hk
+  - eduplus.hk
+  - headlinejobs.hk
+  - hkheadline.com
+  - jobmarket.com.hk
+  - my-magazine.me
+  - pcmarket.com.hk
+  - sing68.com
+  - singtao.com
+  - singtaobooks.com
+  - singtaola.com
+  - singtaonewscorp.com
+  - singtaoopo.com
+  - singtaousa.com
+  - stheadline.com
+  - thestandard.com.hk

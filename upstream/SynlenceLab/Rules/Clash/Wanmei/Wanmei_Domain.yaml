@@ -1,0 +1,25 @@
+# NAME: Wanmei
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Wanmei 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-06-21
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+
+payload:
+  - '+.111.com'
+  - '+.88.com'
+  - '+.88y.cn'
+  - '+.allhistory.com'
+  - '+.chengjiaxiangqin.cn'
+  - '+.email.cn'
+  - '+.laohu.com'
+  - '+.perfectlingo.com'
+  - '+.pwcinema.com'
+  - '+.pwesports.cn'
+  - '+.pwrd.com'
+  - '+.wanmei.com'
+  - '+.wmsj.cn'
+  - '+.wmupd.com'

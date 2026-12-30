@@ -1,0 +1,19 @@
+# NAME: DianCeWangKe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 点测网科
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: fork, lmfirefly
+
+domain_suffix_set:
+  - pgyer.cc
+  - pgyer.com
+  - pgyer.im
+  - qcers.com
+  - qcers.net
+  - testin.im
+  - tracup.com
+  - xcxwo.com

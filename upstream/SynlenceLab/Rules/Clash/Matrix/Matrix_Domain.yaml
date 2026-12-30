@@ -1,0 +1,20 @@
+# NAME: Matrix
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Matrix 即时通信
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-02-21
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+payload:
+  - '+.arewereadyyet.com'
+  - '+.cinny.in'
+  - '+.element.io'
+  - '+.fluffychat.im'
+  - '+.matrix.org'
+  - '+.matrix.to'
+  - '+.modular.im'
+  - '+.riot.im'
+  - '+.vector.im'

@@ -1,0 +1,15 @@
+# NAME: Taylorfrancis
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Taylor&Francis
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-29
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+domain_suffix_set:
+  - tandf.co.uk
+  - tandfonline.com
+  - taylorandfrancis.com
+  - taylorfrancis.com

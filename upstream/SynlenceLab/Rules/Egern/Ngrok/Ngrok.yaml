@@ -1,0 +1,22 @@
+# NAME: Ngrok
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Ngrok 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-03-25
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+
+domain_suffix_set:
+  - equinox.io
+  - ngrok-agent.com
+  - ngrok-free.app
+  - ngrok-free.dev
+  - ngrok-free.pizza
+  - ngrok.app
+  - ngrok.com
+  - ngrok.dev
+  - ngrok.io
+  - ngrok.pizza
+  - ngrok.pro

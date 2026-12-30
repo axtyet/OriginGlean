@@ -1,0 +1,20 @@
+# NAME: Olevod
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Olevod 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: acl4ssr, dlc, fork
+
+payload:
+  - '+.haiwaikan.com'
+  - '+.iole.tv'
+  - '+.olehd.com'
+  - '+.olelive.com'
+  - '+.olemovienews.com'
+  - '+.olevod.com'
+  - '+.olevod.io'
+  - '+.olevod.tv'
+  - '+.olevodtv.com'

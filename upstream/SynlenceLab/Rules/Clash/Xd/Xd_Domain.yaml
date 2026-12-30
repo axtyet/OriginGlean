@@ -1,0 +1,23 @@
+# NAME: Xd
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: XD设计社区
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-12-08
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+
+payload:
+  - '+.ro.com'
+  - '+.tapapks.com'
+  - '+.tapimg.com'
+  - '+.tapimg.net'
+  - '+.taptap.cn'
+  - '+.taptap.com'
+  - '+.taptap.io'
+  - '+.taptapdada.com'
+  - '+.xd.cn'
+  - '+.xd.com'
+  - '+.xdcdn.net'
+  - '+.xindong.com'

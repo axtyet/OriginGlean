@@ -1,0 +1,25 @@
+# NAME: Sonypictures
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Sonypictures 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-06-23
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+
+payload:
+  - '+.imageworks.com'
+  - '+.motionpictureser.com'
+  - '+.playshow.io'
+  - '+.playshowtv.com'
+  - '+.sonyclassics.com'
+  - '+.sonypictures.com'
+  - '+.sonypicturesanimation.com'
+  - '+.sonypicturesmuseum.com'
+  - '+.sonypicturesstudios.com'
+  - '+.sonypicturestelevision.com'
+  - '+.sonypicturestelevisiongames.com'
+  - '+.wheelpop.com'
+  - '+.wwtbam.com'
+  - '+.yourfantasybeginsnow.com'

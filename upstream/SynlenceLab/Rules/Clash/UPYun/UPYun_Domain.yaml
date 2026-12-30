@@ -1,0 +1,27 @@
+# NAME: UPYun
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 又拍云
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: fork, lmfirefly
+
+payload:
+  - '+.aicdn.com'
+  - '+.aicdn2.com'
+  - '+.aicdn3.com'
+  - '+.aicdn4.com'
+  - '+.aicdn5.com'
+  - '+.authbus.com'
+  - '+.oncdp.com'
+  - '+.shangketang.com'
+  - '+.shangzhibo.tv'
+  - '+.sktcdn.com'
+  - '+.upai.com'
+  - '+.upaiyun.com'
+  - '+.upcdn.net'
+  - '+.upyun.com'
+  - '+.yupoo.com'
+  - '+.zhidian-inc.cn'

@@ -1,0 +1,20 @@
+# NAME: Razer
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 雷蛇
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
+
+domain_suffix_set:
+  - razer.com
+  - razerapi.com
+  - razerofficial.com
+  - razersupport.com
+  - razersynapse.com
+  - razerzone.com
+  - razerzone.jp
+  - respawnbyrazer.com
+  - rzr.to

@@ -1,0 +1,30 @@
+# NAME: XingKongWuXian
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 Xingkongwuxianmedia（内容相同，仅保留 XingKongWuXian）
+# UPDATED: 2026-10-27
+# UPSTREAM: 2022-09-19
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: dlc
+
+domain_suffix_set:
+  - avstar01.me
+  - avstar02.me
+  - avstar03.me
+  - avstar04.com
+  - avstar04.me
+  - avstar05.me
+  - avstar06.me
+  - avstar07.com
+  - avstar07.me
+  - avstar09.com
+  - avstar09.me
+  - avstar1.com
+  - avstar2.com
+  - avstar3.com
+  - avstar4.com
+  - avstar5.com
+  - avstar6.com
+  - avstar8.com
+  - avstar9.com

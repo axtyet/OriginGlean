@@ -1,0 +1,28 @@
+# NAME: Dailymail
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 每日邮报
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc, fork
+
+domain_suffix_set:
+  - anm.co.uk
+  - dailym.ai
+  - dailymail.co.uk
+  - dailymail.com
+  - dailymail.com.au
+  - dailymail.dk
+  - dailymailonline.com
+  - dmgmediaprivacy.co.uk
+  - mailhealth.com
+  - mailonline.co.uk
+  - mailonline.com
+  - mailonsunday.co.uk
+  - mailonsunday.ie
+  - metro.co.uk
+  - mol.im
+  - thisismoney.co.uk
+  - thismon.ee

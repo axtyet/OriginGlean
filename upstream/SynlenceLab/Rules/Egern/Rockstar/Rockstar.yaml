@@ -1,0 +1,18 @@
+# NAME: Rockstar
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Rockstar Games
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc, fork, lmfirefly
+
+domain_suffix_set:
+  - gamedownloads-rockstargames-com.akamaized.net
+  - media-rockstargames-com.akamaized.net
+  - rockstargames.com
+  - rockstarnorth.com
+  - rsg.ms
+  - rsg.sc
+  - videos-rockstargames-com.akamaized.net

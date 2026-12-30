@@ -1,0 +1,9 @@
+/* avple.tv */
+.MuiSkeleton-root,
+.jss13,
+.jss20
+ {
+    display: none !important;
+    pointer-events: none !important;
+    opacity: 0;
+}

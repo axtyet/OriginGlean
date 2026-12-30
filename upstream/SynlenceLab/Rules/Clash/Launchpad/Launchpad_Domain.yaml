@@ -1,0 +1,16 @@
+# NAME: Launchpad
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Launchpad代码托管
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-02-08
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+payload:
+  - '+.launchpad.net'
+  - '+.launchpadcontent.net'
+  - '+.launchpadlibrarian.com'
+  - '+.launchpadlibrarian.net'
+  - '+.launchpadlibrarian.org'

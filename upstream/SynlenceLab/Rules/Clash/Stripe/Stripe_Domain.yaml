@@ -1,0 +1,20 @@
+# NAME: Stripe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Stripe 支付服务
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-21
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: acl4ssr, dlc, fork
+
+payload:
+  - '+.link.com'
+  - '+.stripe-terminal-local-reader.net'
+  - '+.stripe.com'
+  - '+.stripe.dev'
+  - '+.stripe.events'
+  - '+.stripe.global'
+  - '+.stripe.network'
+  - '+.stripeassets.com'
+  - '+.stripecdn.com'

@@ -1,0 +1,23 @@
+# NAME: Japonx
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Japonx 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+
+payload:
+  - '+.japonx.com'
+  - '+.japonx.net'
+  - '+.japonx.tv'
+  - '+.japonx.vip'
+  - '+.japronx.com'
+  - '+.japronx.net'
+  - '+.japronx.tv'
+  - '+.japronx.vip'
+  - '+.x18r.co'
+  - '+.x18r.com'
+  - '+.z18r.co'
+  - '+.z18r.com'

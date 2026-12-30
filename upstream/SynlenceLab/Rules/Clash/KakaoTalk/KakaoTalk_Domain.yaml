@@ -1,0 +1,20 @@
+# NAME: KakaoTalk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: KakaoTalk 相关域名与 IP规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: acl4ssr, fork
+
+payload:
+  - '+.daum.net'
+  - '+.daumcdn.net'
+  - '+.daumkakao.io'
+  - '+.daumpotplayer.com'
+  - '+.kakao.co.kr'
+  - '+.kakao.com'
+  - '+.kakaocdn.net'
+  - '+.kakaocorp.com'
+  - '+.potplayer.tv'

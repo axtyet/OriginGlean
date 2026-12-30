@@ -1,0 +1,23 @@
+# NAME: Drweb
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Drweb 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-02-21
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+
+domain_suffix_set:
+  - drweb-av.de
+  - drweb-av.es
+  - drweb-av.it
+  - drweb-av.pl
+  - drweb.by
+  - drweb.cn
+  - drweb.co.jp
+  - drweb.com
+  - drweb.fr
+  - drweb.kz
+  - drweb.ru
+  - drweb.uz

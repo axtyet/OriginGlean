@@ -1,0 +1,22 @@
+# NAME: Picacg
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Picacg 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc, fork
+
+domain_suffix_set:
+  - bikaa.xyz
+  - bikac.xyz
+  - bikaios.xyz
+  - diwodiwo.xyz
+  - manhuabika.com
+  - picacgp.com
+  - picacgy.com
+  - picacn.xyz
+  - picacomic.com
+  - picacomic.xyz
+  - wikawika.xyz

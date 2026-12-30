@@ -1,0 +1,22 @@
+# NAME: Vodafone
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Vodafone 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-01
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+
+payload:
+  - '+.myvodafone.com.au'
+  - '+.myvodafone.com.ws'
+  - '+.vodafone.co.uk'
+  - '+.vodafone.com'
+  - '+.vodafone.com.au'
+  - '+.vodafone.com.tr'
+  - '+.vodafone.de'
+  - '+.vodafone.it'
+  - '+.vodafone.nl'
+  - '+.vodafoneziggo.nl'
+  - '+.ziggo.nl'

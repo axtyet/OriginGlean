@@ -1,0 +1,15 @@
+# NAME: Petrochina
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Petrochina 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-06-21
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+domain_suffix_set:
+  - 95504.net
+  - 95504test.com
+  - cnpc.com.cn
+  - petrochina.com.cn

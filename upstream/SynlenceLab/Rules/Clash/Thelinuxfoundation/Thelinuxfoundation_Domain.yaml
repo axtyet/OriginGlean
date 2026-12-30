@@ -1,0 +1,28 @@
+# NAME: Thelinuxfoundation
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Linux基金会
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-24
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 15
+# TOTAL: 16
+# SOURCES: dlc
+
+payload:
+  - 'amp.akamaized.net'
+  - '+.amp.dev'
+  - '+.ampproject.com'
+  - '+.ampproject.net'
+  - '+.ampproject.org'
+  - '+.electronjs.org'
+  - '+.jquery.com'
+  - '+.jquerymobile.com'
+  - '+.jqueryui.com'
+  - '+.kernel.org'
+  - '+.lfai.foundation'
+  - '+.linux.org'
+  - '+.linuxfoundation.org'
+  - '+.mochajs.org'
+  - '+.nodejs.org'
+  - '+.openjsf.org'

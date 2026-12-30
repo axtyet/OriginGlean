@@ -1,0 +1,24 @@
+# NAME: Ubiquiti
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Ubiquiti 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-10-08
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+
+payload:
+  - '+.amplifi.com'
+  - '+.amplifi.com.cn'
+  - '+.frontrow.com'
+  - '+.frontrow.com.cn'
+  - '+.ubncloud.com'
+  - '+.ubnt.com'
+  - '+.ubnt.com.cn'
+  - '+.ui.com'
+  - '+.ui.com.cn'
+  - '+.uisp.com'
+  - '+.uum.com.cn'
+  - '+.uwn.com'
+  - '+.wifiman.com'

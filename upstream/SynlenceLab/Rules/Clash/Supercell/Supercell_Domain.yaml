@@ -1,0 +1,35 @@
+# NAME: Supercell
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Supercell 相关域名与 IP规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 21
+# TOTAL: 23
+# SOURCES: dlc, fork
+
+payload:
+  - 'supercell.helpshift.com'
+  - 'supercell.zendesk.com'
+  - '+.boombeach.com'
+  - '+.brawlstars.com'
+  - '+.brawlstarsgame.com'
+  - '+.clash.com'
+  - '+.clashmini.com'
+  - '+.clashofclans.com'
+  - '+.clashroyale.com'
+  - '+.clashroyaleapp.com'
+  - '+.gamesfirsthelsinki.com'
+  - '+.hayday.com'
+  - '+.haydaygame.com'
+  - '+.mo.co'
+  - '+.seeurlpcl.com'
+  - '+.squadbusters.com'
+  - '+.supercell.com'
+  - '+.supercell.net'
+  - '+.supercellcreators.com'
+  - '+.supercellgames.com'
+  - '+.supercellid.com'
+  - '+.supercellstore.com'
+  - '+.supr.cl'

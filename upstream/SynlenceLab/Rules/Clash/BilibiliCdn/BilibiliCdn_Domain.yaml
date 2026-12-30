@@ -1,0 +1,26 @@
+# NAME: BilibiliCdn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: BilibiliCdn 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-14
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 13
+# TOTAL: 14
+# SOURCES: dlc
+
+payload:
+  - 'upos-hz-mirrorakam.akamaized.net'
+  - '+.bilicdn1.com'
+  - '+.bilicdn2.com'
+  - '+.bilicdn3.com'
+  - '+.bilicdn4.com'
+  - '+.bilicdn5.com'
+  - '+.biliimg.com'
+  - '+.bilivideo.cn'
+  - '+.bilivideo.com'
+  - '+.bilivideo.net'
+  - '+.hdslb.com'
+  - '+.hdslb.org'
+  - '+.maoercdn.com'
+  - '+.mincdn.com'

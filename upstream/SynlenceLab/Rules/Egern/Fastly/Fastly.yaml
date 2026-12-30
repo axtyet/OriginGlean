@@ -1,0 +1,20 @@
+# NAME: Fastly
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Fastly CDN
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-24
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+domain_suffix_set:
+  - fastly-edge.com
+  - fastly-insights.com
+  - fastly-terrarium.com
+  - fastly.com
+  - fastly.io
+  - fastly.net
+  - fastlydns.net
+  - fastlylabs.com
+  - fastlylb.net

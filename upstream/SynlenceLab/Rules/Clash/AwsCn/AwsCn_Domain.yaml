@@ -1,0 +1,37 @@
+# NAME: AwsCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: AwsCn 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-05-19
+# DOMAIN-SUFFIX: 26
+# TOTAL: 26
+# SOURCES: dlc
+
+payload:
+  - '+.a2z.org.cn'
+  - '+.amazonaws.cn'
+  - '+.amazonaws.com.cn'
+  - '+.amazonwebservices.cn'
+  - '+.amazonwebservices.com.cn'
+  - '+.amazonworkdocs.cn'
+  - '+.amazonworkdocs.com.cn'
+  - '+.amzndns-cn.biz'
+  - '+.amzndns-cn.cn'
+  - '+.amzndns-cn.com'
+  - '+.amzndns-cn.net'
+  - '+.asfiovnxocqpcry.com.cn'
+  - '+.aws-border.cn'
+  - '+.aws-icp-domain-manager.cn'
+  - '+.awsapps.cn'
+  - '+.awsapps.com.cn'
+  - '+.awsstatic.cn'
+  - '+.cloudfront-cn.net'
+  - '+.cloudfront-test.cn'
+  - '+.cloudfront.cn'
+  - '+.nwcdcloud.cn'
+  - '+.nwcdcloud.com.cn'
+  - '+.nwcddns.cn'
+  - '+.nwcdinfosec.cn'
+  - '+.route53.cn'
+  - '+.sagemaker.com.cn'

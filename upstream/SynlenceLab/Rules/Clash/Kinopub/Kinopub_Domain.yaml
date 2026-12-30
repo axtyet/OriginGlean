@@ -1,0 +1,29 @@
+# NAME: Kinopub
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Kinopub 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-22
+# DOMAIN-SUFFIX: 18
+# TOTAL: 18
+# SOURCES: dlc
+
+payload:
+  - '+.ahc.ovh'
+  - '+.api.alador.space'
+  - '+.cdn-service.space'
+  - '+.cdn2cdn.com'
+  - '+.cdn2site.com'
+  - '+.gfw.ovh'
+  - '+.kino.pub'
+  - '+.kino.watch'
+  - '+.kinopub.online'
+  - '+.kpdl.link'
+  - '+.m.alador.space'
+  - '+.mos-gorsud.co'
+  - '+.pushbr.com'
+  - '+.smarttvcdn.online'
+  - '+.srvkp.com'
+  - '+.support-kp.com'
+  - '+.teleos.club'
+  - '+.tsx.ovh'

@@ -1,0 +1,23 @@
+# NAME: ZDNS
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 国家工程研究中心
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc, fork, lmfirefly
+
+payload:
+  - '+.zcmbc.com.cn'
+  - '+.zdns.cn'
+  - '+.zdns.net.cn'
+  - '+.zdns.org.cn'
+  - '+.zdnscloud.biz'
+  - '+.zdnscloud.cn'
+  - '+.zdnscloud.com'
+  - '+.zdnscloud.com.cn'
+  - '+.zdnscloud.info'
+  - '+.zdnscloud.net'
+  - '+.zdnscloud.net.cn'
+  - '+.zdnscloud.org.cn'

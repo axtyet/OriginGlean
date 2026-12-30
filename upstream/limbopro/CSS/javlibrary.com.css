@@ -1,0 +1,8 @@
+/* javlibrary.com */
+.bottombanner2,
+.bannerqq
+ {
+    display: none !important;
+    pointer-events: none !important;
+    opacity: 0;
+}

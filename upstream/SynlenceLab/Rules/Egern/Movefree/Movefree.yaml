@@ -1,0 +1,18 @@
+# NAME: Movefree
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: MoveFree维骨力
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc, fork
+
+domain_suffix_set:
+  - keepmovingwithmovefree.com
+  - move-free.net
+  - movefree.cn
+  - movefreeoffers.com
+  - movefreerewards.com
+  - movefrees.com
+  - schiffvitamins.com

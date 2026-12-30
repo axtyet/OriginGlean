@@ -1,0 +1,28 @@
+# NAME: Himalaya
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Himalaya 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: fork
+
+payload:
+  - '+.9nali.com'
+  - '+.conchdate.com'
+  - '+.himalaya.com'
+  - '+.himalaya.cool'
+  - '+.qingxuetang.com'
+  - '+.soundconch.com'
+  - '+.tableauxmly.com'
+  - '+.xima.tv'
+  - '+.ximalaya.com'
+  - '+.ximalaya.fm'
+  - '+.ximalaya.tv'
+  - '+.ximalayadata.com'
+  - '+.xmcdn.com'
+  - '+.zhishif.com'
+  - '+.zhishinn.com'
+  - '+.zhishiu.com'
+  - '+.zhishiv.com'

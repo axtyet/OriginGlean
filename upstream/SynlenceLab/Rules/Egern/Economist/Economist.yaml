@@ -1,0 +1,15 @@
+# NAME: Economist
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 经济学人
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-01-06
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+domain_suffix_set:
+  - economist.com
+  - economistgroup.com
+  - economistgroupcareers.com
+  - eiu.com

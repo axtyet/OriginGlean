@@ -1,0 +1,34 @@
+# NAME: SFExpress
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 顺丰速运
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/b6/18/56b618f4-afde-0f59-58a8-6f37262570af/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc, fork, lmfirefly
+
+payload:
+  - '+.feng1.com'
+  - '+.fslinker.com'
+  - '+.hbjia.net'
+  - '+.ibobscs.com'
+  - '+.rongechain.com'
+  - '+.sf-airlines.com'
+  - '+.sf-cityrush.com'
+  - '+.sf-express.com'
+  - '+.sf-financial.com'
+  - '+.sf-international.com'
+  - '+.sf-intra-city.com'
+  - '+.sf-jf.com'
+  - '+.sf-saas.cn'
+  - '+.sf-saas.com'
+  - '+.sf-saas.com.cn'
+  - '+.sf-tech.com.cn'
+  - '+.sf.cn'
+  - '+.sfair.com'
+  - '+.sfbuy.com'
+  - '+.sfcar.hk'
+  - '+.sffix.cn'
+  - '+.sfgy.org'

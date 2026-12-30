@@ -1,0 +1,17 @@
+# NAME: Bethesda
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Bethesda游戏
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-09-22
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+domain_suffix_set:
+  - beth.games
+  - bethesda.net
+  - bethesdagamestudios.com
+  - bethsoft.com
+  - doom.com
+  - elderscrolls.com

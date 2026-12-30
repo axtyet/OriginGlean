@@ -1,0 +1,12 @@
+# NAME: Vultr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Vultr云服务器
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-09-10
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+domain_suffix_set:
+  - vultr.com

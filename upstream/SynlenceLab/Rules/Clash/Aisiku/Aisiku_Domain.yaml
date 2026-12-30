@@ -1,0 +1,25 @@
+# NAME: Aisiku
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Aisiku 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-06-14
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+
+payload:
+  - '+.1tyy.cn'
+  - '+.bbdc.cn'
+  - '+.beingfine.cn'
+  - '+.beingfine.com.cn'
+  - '+.bubei.com.cn'
+  - '+.coolab.top'
+  - '+.is-cool.cn'
+  - '+.is-cool.com.cn'
+  - '+.langeasy.cn'
+  - '+.langeasy.com.cn'
+  - '+.learnywhere.cn'
+  - '+.learnywhere.com.cn'
+  - '+.qlisten.cn'
+  - '+.qtyy.cn'

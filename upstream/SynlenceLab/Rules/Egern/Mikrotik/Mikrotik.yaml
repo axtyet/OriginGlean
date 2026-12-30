@@ -1,0 +1,15 @@
+# NAME: Mikrotik
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: MikroTik路由
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-11-19
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+domain_suffix_set:
+  - mikrotik.com
+  - mt.lv
+  - mynetname.net
+  - routerboard.com

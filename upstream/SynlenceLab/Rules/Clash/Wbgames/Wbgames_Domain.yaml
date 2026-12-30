@@ -1,0 +1,18 @@
+# NAME: Wbgames
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: WB Games
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-14
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 4
+# TOTAL: 6
+# SOURCES: dlc
+
+payload:
+  - 'datarouter.apps.netherrealm.com'
+  - 'wb-agora-hydra-file-storage-k1.s3.amazonaws.com'
+  - '+.warnerbrosgames.com'
+  - '+.wbagora.com'
+  - '+.wbgames.com'
+  - '+.wbinsights.com'

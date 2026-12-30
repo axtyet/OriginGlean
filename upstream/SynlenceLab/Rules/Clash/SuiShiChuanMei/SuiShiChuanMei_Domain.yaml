@@ -1,0 +1,25 @@
+# NAME: SuiShiChuanMei
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 随视传媒
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: fork, lmfirefly
+
+payload:
+  - '+.91friend.com'
+  - '+.adsit.cn'
+  - '+.aojiamarly.com'
+  - '+.ebaidutv.com'
+  - '+.mipujia.cn'
+  - '+.mipujia.com'
+  - '+.mobhui.cn'
+  - '+.mobhui.com'
+  - '+.quyaoya.cn'
+  - '+.quyaoya.com'
+  - '+.smartsocial.cn'
+  - '+.socialjia.com'
+  - '+.socialpls.com'
+  - '+.weibopie.com'

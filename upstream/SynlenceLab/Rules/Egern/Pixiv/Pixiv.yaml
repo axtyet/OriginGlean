@@ -1,0 +1,23 @@
+# NAME: Pixiv
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Pixiv 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: acl4ssr, dlc, fork
+
+domain_suffix_set:
+  - ads-pixiv.net
+  - booth.pm
+  - fanbox.cc
+  - pixiv-recommend.net
+  - pixiv.cat
+  - pixiv.co.jp
+  - pixiv.help
+  - pixiv.me
+  - pixiv.net
+  - pixiv.org
+  - pixivision.net
+  - pximg.net

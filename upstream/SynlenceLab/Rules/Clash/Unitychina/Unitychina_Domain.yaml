@@ -1,0 +1,15 @@
+# NAME: Unitychina
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Unitychina 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-06-21
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+payload:
+  - '+.u3d.cn'
+  - '+.unity.cn'
+  - '+.unity3dcloud.cn'
+  - '+.unitychina.cn'

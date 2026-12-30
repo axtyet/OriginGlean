@@ -1,0 +1,24 @@
+# NAME: HospitalCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中国医院类域名
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-08-30
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 9
+# TOTAL: 11
+# SOURCES: dlc
+
+domain_set:
+  - hospital.pku.edu.cn
+  - ss.bjmu.edu.cn
+domain_suffix_set:
+  - ba-hospital.com
+  - cd120.com
+  - cd120.info
+  - fuwai.com
+  - hnxzctec.com
+  - pkuh6.cn
+  - puh3.net.cn
+  - smuszh.com
+  - yctdyy.com

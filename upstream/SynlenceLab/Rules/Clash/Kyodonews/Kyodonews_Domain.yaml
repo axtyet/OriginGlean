@@ -1,0 +1,20 @@
+# NAME: Kyodonews
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 共同通讯社
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-14
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+payload:
+  - '+.47gyosei.jp'
+  - '+.47news.jp'
+  - '+.kyodo-d.info'
+  - '+.kyodo-d.jp'
+  - '+.kyodoimages.jp'
+  - '+.kyodonews.jp'
+  - '+.kyodonews.net'
+  - '+.newsmart.jp'
+  - '+.nna.jp'

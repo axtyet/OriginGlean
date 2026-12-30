@@ -1,0 +1,23 @@
+# NAME: Carrotquest
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Carrotquest 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-04-16
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+
+domain_suffix_set:
+  - carrot-mail.io
+  - carrotquest-mail.io
+  - carrotquest.app
+  - carrotquest.io
+  - carrottrack.app
+  - dashly.app
+  - dashly.help
+  - dashly.io
+  - dashly.me
+  - dashlytrack.app
+  - mail-carrotquest.io
+  - pushgrow.io

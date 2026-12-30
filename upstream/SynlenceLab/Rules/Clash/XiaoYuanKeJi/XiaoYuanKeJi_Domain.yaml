@@ -1,0 +1,16 @@
+# NAME: XiaoYuanKeJi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 小源科技
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: fork, lmfirefly
+
+payload:
+  - '+.10010mx.com'
+  - '+.5gimos.com'
+  - '+.bizport.cn'
+  - '+.mfexcel.com'
+  - '+.microfountain.com'

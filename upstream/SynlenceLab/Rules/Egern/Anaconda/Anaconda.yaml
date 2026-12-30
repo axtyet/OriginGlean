@@ -1,0 +1,15 @@
+# NAME: Anaconda
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Anaconda Python 数据科学平台
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc, fork
+
+domain_suffix_set:
+  - anaconda.cloud
+  - anaconda.com
+  - anaconda.org
+  - conda.io

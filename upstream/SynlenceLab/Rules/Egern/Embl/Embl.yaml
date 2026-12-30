@@ -1,0 +1,18 @@
+# NAME: Embl
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Embl 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc, fork
+
+domain_suffix_set:
+  - ebi.ac.uk
+  - embl-hamburg.de
+  - embl.de
+  - embl.fr
+  - embl.it
+  - embl.org
+  - emblstatic.net

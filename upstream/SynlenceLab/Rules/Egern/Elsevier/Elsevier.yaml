@@ -1,0 +1,25 @@
+# NAME: Elsevier
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Elsevier学术
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-02-08
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+
+domain_suffix_set:
+  - cell.com
+  - clinicalkey.com
+  - els-cdn.com
+  - elsevier-ae.com
+  - elsevier.com
+  - elsevier.io
+  - engineeringvillage.com
+  - evise.com
+  - fundinginstitutional.com
+  - knovel.com
+  - mendeley.com
+  - reaxys.com
+  - scival.com
+  - scopus.com

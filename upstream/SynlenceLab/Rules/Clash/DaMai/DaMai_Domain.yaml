@@ -1,0 +1,22 @@
+# NAME: DaMai
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 红马传媒(大麦网)
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: fork, lmfirefly
+
+payload:
+  - '+.baotoo.com'
+  - '+.damai.cn'
+  - '+.damaicdn.cn'
+  - '+.dmcdn.cn'
+  - '+.jtwsm.cn'
+  - '+.maikr.com'
+  - '+.maitix.com'
+  - '+.maitix.net'
+  - '+.piao.com.cn'
+  - '+.piaogroup.com'
+  - '+.yanchupiaojia.com'

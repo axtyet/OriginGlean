@@ -1,0 +1,15 @@
+# NAME: Envato
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Envato创意
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-04-09
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+domain_suffix_set:
+  - envato-static.com
+  - envato.com
+  - envatousercontent.com
+  - themeforest.net

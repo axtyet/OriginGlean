@@ -1,0 +1,17 @@
+/* jable.tv */
+.nav-item > a[target="_blank"],
+.right-sidebar > .mb-e-30,
+.gutter-20 > .col-sm-4:has(> .video-img-box a[target="_blank"]),
+.text-center > a[target="_blank"] > img,
+#site-content > div.container > section.pb-3.pb-e-lg-40.text-center,
+a[href="http://uus52.com/"],
+.badge,
+a[href*="?banner="],
+.uu-ads,
+#jimds-slider,
+div[class^="root-"]
+ {
+    display: none !important;
+    pointer-events: none !important;
+    opacity: 0;
+}

@@ -1,0 +1,60 @@
+# NAME: GitHub
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: GitHub 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/24/6e/e5246ef1-4139-5811-732c-96b935c52715/AppIcon-0-0-1x_U007emarketing-0-9-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# HOST: 8
+# HOST-KEYWORD: 1
+# HOST-SUFFIX: 36
+# URL-REGEX: 1
+# TOTAL: 46
+# SOURCES: acl4ssr, dlc, fork
+
+HOST,copilotprodattachments.blob.core.windows.net,GitHub
+HOST,github-api.arkoselabs.com,GitHub
+HOST,github-production-release-asset-2e65be.s3.amazonaws.com,GitHub
+HOST,github-production-repository-file-5c1aeb.s3.amazonaws.com,GitHub
+HOST,github-production-repository-image-32fea6.s3.amazonaws.com,GitHub
+HOST,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,GitHub
+HOST,github-production-user-asset-6210df.s3.amazonaws.com,GitHub
+HOST,production-copilot-host-westus.webpubsub.azure.com,GitHub
+HOST-SUFFIX,atom.io,GitHub
+HOST-SUFFIX,dependabot.com,GitHub
+HOST-SUFFIX,gh.io,GitHub
+HOST-SUFFIX,ghcr.io,GitHub
+HOST-SUFFIX,ghe.com,GitHub
+HOST-SUFFIX,git.io,GitHub
+HOST-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net,GitHub
+HOST-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com,GitHub
+HOST-SUFFIX,github-cloud.s3.amazonaws.com,GitHub
+HOST-SUFFIX,github.ai,GitHub
+HOST-SUFFIX,github.blog,GitHub
+HOST-SUFFIX,github.career,GitHub
+HOST-SUFFIX,github.com,GitHub
+HOST-SUFFIX,github.community,GitHub
+HOST-SUFFIX,github.dev,GitHub
+HOST-SUFFIX,github.io,GitHub
+HOST-SUFFIX,githubapp.com,GitHub
+HOST-SUFFIX,githubassets.com,GitHub
+HOST-SUFFIX,githubcopilot.com,GitHub
+HOST-SUFFIX,githubhackathon.com,GitHub
+HOST-SUFFIX,githubnext.com,GitHub
+HOST-SUFFIX,githubpreview.dev,GitHub
+HOST-SUFFIX,githubstatus.com,GitHub
+HOST-SUFFIX,githubsupport.com,GitHub
+HOST-SUFFIX,githubuniverse.com,GitHub
+HOST-SUFFIX,githubusercontent.com,GitHub
+HOST-SUFFIX,myoctocat.com,GitHub
+HOST-SUFFIX,npm.community,GitHub
+HOST-SUFFIX,npmjs.com,GitHub
+HOST-SUFFIX,npmjs.org,GitHub
+HOST-SUFFIX,octocaptcha.com,GitHub
+HOST-SUFFIX,opensource.guide,GitHub
+HOST-SUFFIX,rawgit.com,GitHub
+HOST-SUFFIX,rawgithub.com,GitHub
+HOST-SUFFIX,repo.new,GitHub
+HOST-SUFFIX,thegithubshop.com,GitHub
+HOST-KEYWORD,github,GitHub
+URL-REGEX,^https?://productionresultssa\d+\.blob\.core\.windows\.net(?::\d+)?(?:/|$),GitHub

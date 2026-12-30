@@ -1,0 +1,9 @@
+/* rouman5.com */
+div[style^="display: flex;"],
+ins,
+#headlessui-portal-root
+ {
+    display: none !important;
+    pointer-events: none !important;
+    opacity: 0;
+}

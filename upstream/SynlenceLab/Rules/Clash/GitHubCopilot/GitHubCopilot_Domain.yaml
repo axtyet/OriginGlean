@@ -1,0 +1,19 @@
+# NAME: GitHubCopilot
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: GitHubCopilot 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-08
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 1
+# TOTAL: 7
+# SOURCES: dlc
+
+payload:
+  - 'copilot-proxy.githubusercontent.com'
+  - 'copilot-telemetry-service.githubusercontent.com'
+  - 'copilot-telemetry.githubusercontent.com'
+  - 'copilot-workspace.githubnext.com'
+  - 'copilotprodattachments.blob.core.windows.net'
+  - 'production-copilot-host-westus.webpubsub.azure.com'
+  - '+.githubcopilot.com'

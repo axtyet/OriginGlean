@@ -1,0 +1,31 @@
+# NAME: Harpercollins
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Harpercollins 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-01-30
+# DOMAIN-SUFFIX: 20
+# TOTAL: 20
+# SOURCES: dlc
+
+payload:
+  - '+.bookclubgirl.com'
+  - '+.collins.co.uk'
+  - '+.collins.in'
+  - '+.egmontbooks.co.uk'
+  - '+.epicreads.com'
+  - '+.harperacademic.com'
+  - '+.harperapps.com'
+  - '+.harpercollins.ca'
+  - '+.harpercollins.co.in'
+  - '+.harpercollins.co.uk'
+  - '+.harpercollins.com'
+  - '+.harpercollins.com.au'
+  - '+.harpercollinsadvantage.com'
+  - '+.harpercollinschildrensbooks.co.uk'
+  - '+.harpercollinschristian.com'
+  - '+.harpercollinsspeakersbureau.com'
+  - '+.hcpdts.com'
+  - '+.librarylovefest.com'
+  - '+.natgeokidsbooks.co.uk'
+  - '+.shelfstuff.com'

@@ -1,0 +1,23 @@
+# NAME: OverclockersRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: OverclockersRu 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-30
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+
+payload:
+  - '+.ovcl.ru'
+  - '+.overclock.ru'
+  - '+.overclocker.ru'
+  - '+.overclockers.ru'
+  - '+.overclocking.ru'
+  - '+.overi.ru'
+  - '+.xn--80aglfyfk.xn--p1ai'
+  - '+.xn--80aglzei.xn--p1ai'
+  - '+.xn--b1agatafrepfl.xn--p1ai'
+  - '+.xn--b1agpaeoen.xn--p1ai'
+  - '+.xn--b1agzk.xn--p1ai'
+  - '+.xn--b1agzk9c.xn--p1ai'

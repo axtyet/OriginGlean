@@ -1,0 +1,26 @@
+# NAME: TencentDev
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 腾讯开发服务
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-26
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: dlc
+
+payload:
+  - '+.cnb.cool'
+  - '+.cnb.space'
+  - '+.coding.me'
+  - '+.coding.net'
+  - '+.openmidas.com'
+  - '+.qq.design'
+  - '+.qqgamedesign.com'
+  - '+.tencent-cloud.cn'
+  - '+.tencent-cloud.com'
+  - '+.tencent.design'
+  - '+.tencentcloud.com'
+  - '+.tjstats.com'
+  - '+.wegamedeveloper.com'
+  - '+.weixinbridge.com'
+  - '+.weui.io'

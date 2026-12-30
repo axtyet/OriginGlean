@@ -1,0 +1,18 @@
+# NAME: Skyworth
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Skyworth 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+
+payload:
+  - '+.coocaa.com'
+  - '+.coocaatv.com'
+  - '+.skyworth.com'
+  - '+.skyworthbox.com'
+  - '+.skyworthdigital.com'
+  - '+.skyworthiot.com'
+  - '+.xiaopaitech.com'

@@ -1,0 +1,26 @@
+# NAME: Nixos
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Nixos 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-24
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 12
+# TOTAL: 13
+# SOURCES: dlc
+
+domain_set:
+  - nix-community.github.io
+domain_suffix_set:
+  - builtwithnix.org
+  - cachix.org
+  - mynixos.com
+  - nix-community.org
+  - nix.dev
+  - nix.store
+  - nixcon.org
+  - nixcon2017.org
+  - nixlang.com
+  - nixos.org
+  - nixos.wiki
+  - nixpkgs.org

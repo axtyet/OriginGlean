@@ -1,0 +1,14 @@
+# NAME: MiWu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 米物
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: fork, lmfirefly
+
+payload:
+  - '+.miiiw.cn'
+  - '+.miiiw.com'
+  - '+.miiiw.net'

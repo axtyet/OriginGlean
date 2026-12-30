@@ -1,0 +1,13 @@
+# NAME: Yadro
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Yadro 相关域名规则
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+payload:
+  - '+.yadro.com'
+  - '+.yadrocom.ru'

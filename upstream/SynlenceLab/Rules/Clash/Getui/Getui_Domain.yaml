@@ -1,0 +1,34 @@
+# NAME: Getui
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 个推
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-10
+# DOMAIN-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: dlc, lmfirefly
+
+payload:
+  - '+.12322app.com'
+  - '+.abeacon.cn'
+  - '+.abeacon.com'
+  - '+.acloud.com'
+  - '+.applk.cn'
+  - '+.baywest.ac'
+  - '+.cooltui.com'
+  - '+.fangyi.cn'
+  - '+.ge.cn'
+  - '+.geatmap.com'
+  - '+.geindex.com'
+  - '+.gepush.com'
+  - '+.geseek.com'
+  - '+.getui.cn'
+  - '+.getui.com'
+  - '+.getui.net'
+  - '+.huadan.in'
+  - '+.igehuo.com'
+  - '+.igetui.com'
+  - '+.igexin.com'
+  - '+.lmmindex.com'
+  - '+.pusure.com'
+  - '+.viyouhui.com'

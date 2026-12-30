@@ -1,0 +1,21 @@
+# NAME: Walmart
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Walmart 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-08-03
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+
+domain_suffix_set:
+  - w-mt.co
+  - wal-mart.com
+  - wal.co
+  - walmart
+  - walmart-content.com
+  - walmart.cn
+  - walmart.com
+  - walmart.pharmacy
+  - walmartimages.com
+  - wmt.co

@@ -1,0 +1,18 @@
+# NAME: Missav
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Missav 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-02-20
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+
+domain_suffix_set:
+  - missav.ai
+  - missav.com
+  - missav.live
+  - missav.uno
+  - missav.vip
+  - missav.ws
+  - missav123.com

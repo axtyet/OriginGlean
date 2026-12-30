@@ -1,0 +1,25 @@
+# NAME: Openjsfoundation
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: OpenJS基金会
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-23
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 11
+# TOTAL: 12
+# SOURCES: dlc
+
+domain_set:
+  - amp.akamaized.net
+domain_suffix_set:
+  - amp.dev
+  - ampproject.com
+  - ampproject.net
+  - ampproject.org
+  - electronjs.org
+  - jquery.com
+  - jquerymobile.com
+  - jqueryui.com
+  - mochajs.org
+  - nodejs.org
+  - openjsf.org

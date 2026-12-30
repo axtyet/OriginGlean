@@ -1,0 +1,25 @@
+# NAME: AiRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 俄罗斯AI类域名
+# UPDATED: 2026-12-15
+# UPSTREAM: 2026-12-15
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+
+domain_suffix_set:
+  - aiesa.ru
+  - alice.yandex.net
+  - alice.yandex.ru
+  - alicepro.yandex.ru
+  - copymonkey.app
+  - devmachine.ai
+  - gerwin.io
+  - giga.chat
+  - gptunnel.ru
+  - kvantora.ai
+  - polza.ai
+  - robotext.io
+  - rugpt.io
+  - tokenator.top

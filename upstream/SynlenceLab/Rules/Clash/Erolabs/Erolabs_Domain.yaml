@@ -1,0 +1,24 @@
+# NAME: Erolabs
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Erolabs 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-02-24
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+
+payload:
+  - '+.ero-labs.cloud'
+  - '+.ero-labs.com'
+  - '+.ero-labs.fun'
+  - '+.ero-labs.io'
+  - '+.ero-labs.net'
+  - '+.ero-labs.one'
+  - '+.ero-labs.online'
+  - '+.ero-labs.site'
+  - '+.erolabs.cloud'
+  - '+.erolabs.com'
+  - '+.erolabs.net'
+  - '+.erolabs.online'
+  - '+.erolabsshare.xyz'

@@ -1,0 +1,63 @@
+# NAME: Delta
+# Delta 相关服务
+DOMAIN-SUFFIX,dgoa.deltaww.com
+DOMAIN-SUFFIX,deltaww.com
+DOMAIN-SUFFIX,academy.deltaww.com.cn
+DOMAIN-SUFFIX,cnsfbpool01.deltaww.com
+DOMAIN-SUFFIX,cnwjnwsus.delta.corp
+DOMAIN-SUFFIX,deltaww.com.cn
+DOMAIN-SUFFIX,mydelta.deltaww.com
+
+# Microsoft 相关服务
+DOMAIN-SUFFIX,images.edge.messenger.live.com
+DOMAIN-SUFFIX,diaidentityservice.azurewebsites.net
+DOMAIN-SUFFIX,login.microsoftonline.com
+DOMAIN-SUFFIX,odc.officeapps.live.com
+DOMAIN-SUFFIX,nexus.officeapps.live.com
+DOMAIN-SUFFIX,api.teams.skype.com
+DOMAIN-SUFFIX,img.teams.skype.com
+DOMAIN-SUFFIX,as-api.asm.skype.com
+DOMAIN-SUFFIX,substrate.office.com
+DOMAIN-SUFFIX,s-ring.msedge.net
+DOMAIN-SUFFIX,fpc.msedge.net
+DOMAIN-SUFFIX,loki.delve.office.com
+DOMAIN-SUFFIX,skype.com
+DOMAIN-SUFFIX,office.com
+DOMAIN-SUFFIX,msedge.net
+DOMAIN-SUFFIX,r3.o.lencr.org
+DOMAIN, login.windows.net
+DOMAIN,api.userstore.skype.com
+DOMAIN,api-apac.flightproxy.teams.microsoft.com
+DOMAIN,go.trouter.teams.microsoft.com
+DOMAIN,presence.teams.microsoft.com
+DOMAIN,apac.ng.msg.teams.microsoft.com
+DOMAIN,teams.microsoft.com
+DOMAIN,teams.events.data.microsoft.com
+
+# VMware 相关服务
+DOMAIN-SUFFIX,eventproxy.na1.data.vmwservices.com
+DOMAIN-SUFFIX,scapi.vmware.com
+
+# Boxer 相关服务
+DOMAIN-SUFFIX,ens-apj.getboxer.com
+DOMAIN-SUFFIX,boxeravatars.getboxer.com
+
+# LOG
+IP-CIDR,10.146.136.147/32
+
+# 关键字匹配
+DOMAIN-KEYWORD,getboxer  
+DOMAIN-KEYWORD,gravatar  
+DOMAIN-KEYWORD,vmwservices  
+DOMAIN-KEYWORD,academy  
+DOMAIN-KEYWORD,deltaww  
+DOMAIN-KEYWORD,vmware  
+DOMAIN-KEYWORD,awmdm  
+DOMAIN-KEYWORD,teams  
+DOMAIN-KEYWORD,microsoft  
+DOMAIN-KEYWORD,office  
+DOMAIN-KEYWORD,skype  
+DOMAIN-KEYWORD,delta  
+DOMAIN-KEYWORD,dms  
+DOMAIN-KEYWORD,mydelta  
+DOMAIN-KEYWORD,mydeltaww  

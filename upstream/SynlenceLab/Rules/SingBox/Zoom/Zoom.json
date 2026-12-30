@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "zoom.com",
+        "zoom.com.cn",
+        "zoom.us",
+        "zoomgov.com"
+      ]
+    }
+  ]
+}

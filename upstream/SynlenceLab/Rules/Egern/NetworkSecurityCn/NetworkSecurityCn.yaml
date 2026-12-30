@@ -1,0 +1,16 @@
+# NAME: NetworkSecurityCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中国网络安全类域名
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-04-06
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+domain_suffix_set:
+  - cnmstl.net
+  - fofa.so
+  - t00ls.cc
+  - t00ls.net
+  - tools.team

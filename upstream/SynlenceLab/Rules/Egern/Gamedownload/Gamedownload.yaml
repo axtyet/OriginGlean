@@ -1,0 +1,33 @@
+# NAME: Gamedownload
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 游戏下载
+# UPDATED: 2026-12-02
+# UPSTREAM: 2023-03-23
+# DOMAIN: 18
+# DOMAIN-SUFFIX: 2
+# TOTAL: 20
+# SOURCES: acl4ssr
+
+domain_set:
+  - assets1.xboxlive.com
+  - assets2.xboxlive.com
+  - client.hikarifield.co.jp
+  - download.cdp.bethesda.net
+  - download.epicgames.com
+  - download.hikarifield.co.jp
+  - download2.epicgames.com
+  - download3.epicgames.com
+  - download4.epicgames.com
+  - epicgames-download1.akamaized.net
+  - gamedownloads-rockstargames-com.akamaized.net
+  - gog-cdn-lumen.secure2.footprint.net
+  - origin-a.akamaihd.net
+  - packagespc.xboxlive.com
+  - ssl-lvlt.cdn.ea.com
+  - uplaypc-s-ubisoft.cdn.ubionline.com.cn
+  - xvcf1.xboxlive.com
+  - xvcf2.xboxlive.com
+domain_suffix_set:
+  - cdn.ubi.com
+  - dyn.riotcdn.net

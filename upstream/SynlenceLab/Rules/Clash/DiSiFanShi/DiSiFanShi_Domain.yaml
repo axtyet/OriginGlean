@@ -1,0 +1,15 @@
+# NAME: DiSiFanShi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 第四范式
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: fork, lmfirefly
+
+payload:
+  - '+.4paradigm.com'
+  - '+.aihero100.com'
+  - '+.tuijianxitong.cn'
+  - '+.v1zhushou.com'

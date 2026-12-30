@@ -1,0 +1,13 @@
+# NAME: Qt
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Qt跨平台框架
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-04-08
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+domain_suffix_set:
+  - qt-project.org
+  - qt.io

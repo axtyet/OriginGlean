@@ -1,0 +1,15 @@
+# NAME: Disqus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Disqus 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc, fork
+
+domain_suffix_set:
+  - disq.us
+  - disqus.com
+  - disquscdn.com
+  - disqusservice.com

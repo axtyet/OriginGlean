@@ -1,0 +1,34 @@
+# NAME: HuaweiDev
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: HuaweiDev 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-01-20
+# DOMAIN-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: dlc
+
+payload:
+  - '+.bisheng.cn'
+  - '+.bishengcompiler.cn'
+  - '+.devui.design'
+  - '+.gneec.com'
+  - '+.gneec.com.cn'
+  - '+.gneec3.com'
+  - '+.gneec4.com'
+  - '+.gneec7.com'
+  - '+.harmonyos.com'
+  - '+.hiascend.cn'
+  - '+.hiascend.com'
+  - '+.hiclc.com'
+  - '+.hikunpeng.cn'
+  - '+.hikunpeng.com'
+  - '+.hikunpeng.com.cn'
+  - '+.hikunpeng.net'
+  - '+.hisilicon.com'
+  - '+.hisilicon.com.cn'
+  - '+.huaweiapaas.com'
+  - '+.mindspore.cn'
+  - '+.owsgo.com'
+  - '+.saasops.tech'
+  - '+.teleows.com'

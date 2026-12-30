@@ -1,0 +1,24 @@
+# NAME: TianYaForum
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 天涯社区
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: fork, lmfirefly
+
+payload:
+  - '+.gz12301.com'
+  - '+.hainan.com'
+  - '+.hainan.net'
+  - '+.hi114.cn'
+  - '+.hibusiness.com'
+  - '+.hifortune.net'
+  - '+.laibafile.cn'
+  - '+.tianya.cn'
+  - '+.tianya.com.cn'
+  - '+.tianyablog.com'
+  - '+.tianyaclub.com'
+  - '+.tianyaui.com'
+  - '+.tysurl.com'

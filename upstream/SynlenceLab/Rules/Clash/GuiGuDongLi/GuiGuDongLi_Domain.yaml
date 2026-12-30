@@ -1,0 +1,22 @@
+# NAME: GuiGuDongLi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 硅谷动力
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: fork, lmfirefly
+
+payload:
+  - '+.ciweekforum.com'
+  - '+.enet.com.cn'
+  - '+.enet16.cn'
+  - '+.enet16.com'
+  - '+.enet16.com.cn'
+  - '+.enet16.net'
+  - '+.enet369.com'
+  - '+.ezhu.cn'
+  - '+.ezhu.com'
+  - '+.mydor.com'
+  - '+.xingzhiheyi.com'

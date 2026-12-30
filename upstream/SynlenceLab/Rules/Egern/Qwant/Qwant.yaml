@@ -1,0 +1,15 @@
+# NAME: Qwant
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Qwant搜索
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-01-14
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+domain_suffix_set:
+  - qwant.com
+  - qwant.de
+  - qwant.fr
+  - qwant.it

@@ -1,0 +1,27 @@
+# NAME: GovCN
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 GovernmentCn（内容相同，仅保留 GovCN）
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: fork, lmfirefly
+
+payload:
+  - '+.91huayi.cn'
+  - '+.91huayi.com'
+  - '+.91huayi.net'
+  - '+.gov.cn'
+  - '+.heart301.cn'
+  - '+.henancme.net'
+  - '+.huayi.cn'
+  - '+.huayiweibo.com'
+  - '+.huayiyuan.com'
+  - '+.robot301.net'
+  - '+.roboticsurg301.net'
+  - '+.scncrc.com'
+  - '+.shiyanma.org.cn'
+  - '+.sqpx.org'
+  - '+.wsglw.com'
+  - '+.wsglw.net'

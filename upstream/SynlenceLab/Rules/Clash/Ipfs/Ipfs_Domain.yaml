@@ -1,0 +1,32 @@
+# NAME: Ipfs
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: IPFS 分布式存储
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-11-05
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc
+
+payload:
+  - '+.4everland.io'
+  - '+.c4rex.co'
+  - '+.cf-ipfs.com'
+  - '+.cloudflare-ipfs.com'
+  - '+.crustwebsites.net'
+  - '+.dweb.link'
+  - '+.gateway.pinata.cloud'
+  - '+.ipfs-gateway.cloud'
+  - '+.ipfs.anonymize.com'
+  - '+.ipfs.best-practice.se'
+  - '+.ipfs.eternum.io'
+  - '+.ipfs.eth.aragon.network'
+  - '+.ipfs.fleek.co'
+  - '+.ipfs.io'
+  - '+.ipfs.lain.la'
+  - '+.ipfs.runfission.com'
+  - '+.ipfs.tech'
+  - '+.ipns.co'
+  - '+.jorropo.net'
+  - '+.nftstorage.link'
+  - '+.via0.com'

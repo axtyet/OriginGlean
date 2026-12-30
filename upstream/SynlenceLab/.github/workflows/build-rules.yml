@@ -1,0 +1,277 @@
+# Build the SynlenceRule ruleset from the user's fork base plus live
+# update sources, and replace main/Rules with the rebuilt ruleset.
+#
+# Base: the user's own fork SynlenceLab/ios_rule_script (rule/ directory).
+#   NOT blackmatrix7/ios_rule_script, which was archived by its author
+#   on 2026-11-28 and is read-only.
+# Updates: v2fly domain-list-community + geoip (via ddranic rulegen),
+#   ACL4SSR, Loyalsoldier surge-rules, QuixoticHeart
+#   rule-set, LM-Firefly Rules, iab0x00 / ddgksf2013 / fmz200 AI lists,
+#   gfwlist, and the handmade source/ lists in this repository.
+#
+# The generator lives in tools/generator.py and is stdlib-only Python 3.
+# The handmade lists live in source/ (one file per service).
+# The built ruleset is staged in /tmp/Rules-new and rsynced into
+# Rules/, so a failed build never leaves a half-written Rules/ behind.
+# Passing --old-dir preserves UPDATED/UPSTREAM dates for unchanged
+# services so no-op runs produce zero git diff and skip committing.
+
+name: Build rules from live sources
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 4 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-rules
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      # Frozen base fork snapshot (identical to blackmatrix7's final commit).
+      BASE_FORK_COMMIT: "0b6897dc17e0c513d25449c935a9694818e32f0c"
+      RULEGEN_COMMIT: "5dbab7423b520231d2685174c804af9808eb8a9f"
+    steps:
+      - name: Check out SynlenceRule main branch
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+          path: synlencerule
+
+      - name: Check out the fork as the base (pinned commit)
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: SynlenceLab/ios_rule_script
+          ref: ${{ env.BASE_FORK_COMMIT }}
+          path: base
+          sparse-checkout: |
+            rule
+
+      - name: Set up Go
+        uses: actions/setup-go@v7.1.0
+        with:
+          go-version: stable
+
+      - name: Download dlc.dat and geoip.dat (with Loyalsoldier fallback)
+        run: |
+          if ! curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o dlc.dat https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat; then
+            echo "::warning::v2fly dlc.dat fetch failed, falling back to Loyalsoldier geosite.dat"
+            curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+              -o dlc.dat https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat
+          fi
+          if ! curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o geoip.dat https://github.com/v2fly/geoip/releases/latest/download/geoip.dat; then
+            echo "::warning::v2fly geoip.dat fetch failed, falling back to Loyalsoldier geoip.dat"
+            curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+              -o geoip.dat https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geoip.dat
+          fi
+          ls -l dlc.dat geoip.dat
+
+      - name: Restore cached rulegen binary
+        id: cache-rulegen
+        uses: actions/cache@v4
+        with:
+          path: /tmp/rulegen
+          key: rulegen-${{ env.RULEGEN_COMMIT }}
+
+      - name: Build rulegen (pinned commit)
+        if: steps.cache-rulegen.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p rulegen-src
+          git -C rulegen-src init -q
+          git -C rulegen-src remote add origin https://github.com/ddranic/ios-proxy-rules.git
+          git -C rulegen-src fetch --depth 1 origin "$RULEGEN_COMMIT"
+          git -C rulegen-src checkout -q FETCH_HEAD
+          cd rulegen-src
+          go build -o /tmp/rulegen ./cmd/rulegen
+
+      - name: Run rulegen (skeleton)
+        run: |
+          /tmp/rulegen -geosite dlc.dat -geoip geoip.dat -output skeleton
+          ls skeleton/geosite/shadowrocket | head -5
+
+      - name: Fetch refinement sources
+        timeout-minutes: 15
+        run: |
+          mkdir -p refine/acl4ssr refine/loyalsoldier \
+                   refine/quixoticheart refine/gfwlist \
+                   refine/fmz200 refine/lmfirefly \
+                   watch/ai/iab0x00 watch/ai/ddgksf2013 watch/ai/fmz200
+
+          # git clone has no --retry flag; loop instead (3 attempts,
+          # fail fast so a dead upstream blocks the build visibly).
+          clone_retry() { # $1 = repo URL, $2 = dest dir
+            local n=0
+            until git clone --depth 1 --filter=blob:none --sparse "$1" "$2"; do
+              n=$((n + 1))
+              if [ "$n" -ge 3 ]; then
+                echo "::error::git clone failed after 3 attempts: $1"
+                return 1
+              fi
+              sleep 3
+            done
+          }
+
+          # ACL4SSR per-service lists (Clash/Ruleset/*.list)
+          clone_retry https://github.com/ACL4SSR/ACL4SSR.git acl4ssr-src
+          cd acl4ssr-src && git sparse-checkout set Clash/Ruleset && cd ..
+          cp acl4ssr-src/Clash/Ruleset/*.list refine/acl4ssr/
+
+          # Loyalsoldier surge-rules (release branch, .txt files; reject.txt
+          # is omitted because ad-blocking services are excluded by design)
+          for name in gfw proxy direct; do
+            curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+              -o "refine/loyalsoldier/${name}.txt" \
+              "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/${name}.txt"
+          done
+
+          # QuixoticHeart rule-set (custom/*.list, QuantumultX-ready)
+          clone_retry https://github.com/QuixoticHeart/rule-set.git qx-src
+          cd qx-src && git sparse-checkout set custom && cd ..
+          cp qx-src/custom/*.list refine/quixoticheart/
+
+          # gfwlist (base64)
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o refine/gfwlist/gfwlist.txt \
+            https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt
+
+          # Clean AI refinement source (fmz200) -> merged into AI under
+          # generator anti-pollution guard, and mirrored into watch/ai/
+          # for unified cross-validation.
+          if curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o refine/fmz200/AI.list \
+            https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/rule/AI.list; then
+            cp refine/fmz200/AI.list watch/ai/fmz200/AI.list
+          else
+            rm -f refine/fmz200/AI.list
+            echo "::warning::fmz200 AI.list fetch failed"
+          fi
+
+          # Advisory AI watchlist sources (iab0x00, ddgksf2013): fetched
+          # into watch/ai/ ONLY (never merged directly into AI so shared
+          # infrastructure root domains cannot pollute AI.list). verify.py
+          # Check 5 reports any genuinely uncovered AI candidates.
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o watch/ai/iab0x00/AI.txt \
+            https://raw.githubusercontent.com/iab0x00/ProxyRules/main/Rule/AI.txt \
+            || { rm -f watch/ai/iab0x00/AI.txt; echo "::warning::iab0x00 AI.txt watch fetch failed"; }
+
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
+            -o watch/ai/ddgksf2013/Ai.yaml \
+            https://ddgksf2013.top/filter/Ai.yaml \
+            || { rm -f watch/ai/ddgksf2013/Ai.yaml; echo "::warning::ddgksf2013 Ai.yaml watch fetch failed"; }
+
+          # LM-Firefly per-service lists: preserve category subdirectories
+          # under refine/lmfirefly/ so identically named files across
+          # categories never overwrite each other.
+          if clone_retry https://github.com/LM-Firefly/Rules.git lmfirefly-src 2>/dev/null; then
+            (cd lmfirefly-src && git sparse-checkout set Domestic-Services Global-Services Game Apple Special)
+            for dir in Domestic-Services Global-Services Game Apple Special; do
+              if [ -d "lmfirefly-src/$dir" ]; then
+                mkdir -p "refine/lmfirefly/$dir"
+                cp "lmfirefly-src/$dir"/*.list "refine/lmfirefly/$dir/" 2>/dev/null || true
+              fi
+            done
+          else
+            echo "::warning::LM-Firefly clone failed, continuing without it"
+          fi
+
+      - name: Prepare base date and service metadata
+        run: |
+          BASE_DATE=$(git -C base log -1 --format=%cs)
+          echo "BASE_DATE=$BASE_DATE" >> "$GITHUB_ENV"
+          # Service metadata (Chinese names + icons) comes only from the
+          # in-repo tools/meta.json (B3-04). The live MagicRule index is
+          # no longer fetched at build time: it rate-limits (HTTP 429)
+          # and its coverage differs from the snapshot, which used to
+          # flip `# ICON:` lines between builds. Refresh the snapshot
+          # via the update-meta workflow (monthly + manual) instead.
+          echo "META_ARGS=--meta-file synlencerule/tools/meta.json" >> "$GITHUB_ENV"
+
+      - name: Run generator self-tests
+        run: python3 synlencerule/tests/test_generator.py
+
+      - name: Run generator
+        run: |
+          python3 synlencerule/tools/generator.py \
+            --base-dir base/rule \
+            --skeleton-dir skeleton \
+            --refine-dir refine \
+            --source-dir synlencerule/source \
+            --out-dir /tmp/Rules-new \
+            --old-dir synlencerule/Rules \
+            --dates-file synlencerule/tools/service-dates.json \
+            --dates-out /tmp/service-dates-new.json \
+            --base-date "$BASE_DATE" \
+            $META_ARGS
+
+      - name: Compile SingBox .srs rule-sets (B3-02)
+        run: |
+          SINGBOX_VERSION="1.14.7"
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 120 \
+            -o sing-box.tar.gz \
+            "https://github.com/SagerNet/sing-box/releases/download/v${SINGBOX_VERSION}/sing-box-${SINGBOX_VERSION}-linux-amd64.tar.gz"
+          tar -xzf sing-box.tar.gz "sing-box-${SINGBOX_VERSION}-linux-amd64/sing-box"
+          SB="$PWD/sing-box-${SINGBOX_VERSION}-linux-amd64/sing-box"
+          "$SB" version
+          compiled=0
+          for f in /tmp/Rules-new/SingBox/*/*.json; do
+            "$SB" rule-set compile --output "${f%.json}.srs" "$f"
+            compiled=$((compiled + 1))
+          done
+          echo "compiled $compiled .srs files"
+          # state.json was written by the generator before the .srs
+          # files existed; refresh it so it lists them (verify.py
+          # Check 4 requires the manifest to match the directory).
+          python3 synlencerule/tools/refresh-state.py /tmp/Rules-new synlencerule/Rules
+
+      - name: Cross-verify against live upstreams and all 8 platforms
+        run: |
+          python3 synlencerule/tools/verify.py \
+            --new-dir /tmp/Rules-new \
+            --old-dir synlencerule/Rules \
+            --skeleton-dir skeleton \
+            --refine-dir refine \
+            --source-dir synlencerule/source \
+            --watch-ai-dir watch/ai
+
+      - name: Validate the rebuilt ruleset
+        run: |
+          SERVICES=$(ls /tmp/Rules-new/Shadowrocket | wc -l)
+          FILES=$(find /tmp/Rules-new -type f | wc -l)
+          echo "services: $SERVICES, files: $FILES"
+          test "$SERVICES" -ge 100
+          test "$FILES" -ge 1000
+
+      - name: Sync main and replace Rules/
+        run: |
+          git -C synlencerule fetch origin main
+          git -C synlencerule rebase origin/main
+          rsync -a --delete /tmp/Rules-new/ synlencerule/Rules/
+          # The generator refreshed tools/service-dates.json (dates +
+          # content hashes); stage it alongside Rules/ so the dates
+          # stay the durable source of truth.
+          cp /tmp/service-dates-new.json \
+             synlencerule/tools/service-dates.json
+
+      - name: Commit and push only if changed
+        run: |
+          cd synlencerule
+          git config user.name "SynlenceLab"
+          git config user.email "synlencelab@gmail.com"
+          git add -A Rules/ tools/service-dates.json
+          if git diff --cached --quiet; then
+            echo "No changes to rules."
+            exit 0
+          fi
+          git commit -m "Rebuild rules from live sources"
+          git push origin main

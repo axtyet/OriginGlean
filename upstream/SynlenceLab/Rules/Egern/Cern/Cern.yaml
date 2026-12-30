@@ -1,0 +1,18 @@
+# NAME: Cern
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Cern 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-05-20
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+
+domain_suffix_set:
+  - ams02.space
+  - cern
+  - cern.ch
+  - cixp.net
+  - dotcernpilot.info
+  - ippog.org
+  - linearcollider.org

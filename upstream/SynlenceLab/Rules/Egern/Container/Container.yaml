@@ -1,0 +1,24 @@
+# NAME: Container
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 容器与云原生
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
+# DOMAIN-SUFFIX: 10
+# URL-REGEX: 1
+# TOTAL: 11
+# SOURCES: dlc
+
+domain_suffix_set:
+  - azurecr.cn
+  - azurecr.io
+  - docker.io
+  - ecr.aws
+  - gcr.io
+  - ghcr.io
+  - mcr.microsoft.com
+  - quay.io
+  - registry.gitlab.com
+  - registry.k8s.io
+url_regex_set:
+  - "^https?://[^/:]*.+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
