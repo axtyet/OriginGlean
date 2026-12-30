@@ -1,4 +1,4 @@
-"""Rewrite script reference links to point at the axtyet/vantage mirror."""
+"""Rewrite script reference links to point at the axtyet/OriginGlean mirror."""
 import os
 
 # (upstream owner/repo, branch, mirror path under upstream/)
@@ -52,27 +52,27 @@ AUTHORS = [
     "sooyaabo", "wool_scripts", "yqc007", "zqzess", "SynlenceLab", "TG-Twilight", "Hey-sayiwanna",
 ]
 
-MIRROR = "raw.githubusercontent.com/axtyet/vantage/main/upstream"
+MIRROR = "raw.githubusercontent.com/axtyet/OriginGlean/main/upstream"
 
 def build_subs():
     subs = []
     # old Luminous / Quan-X root paths -> upstream/
     for a in AUTHORS:
-        for repo in ("Luminous", "Mirror", "Source-Rules", "source-siphon", "Quan-X"):
+        for repo in ("Luminous", "Mirror", "Source-Rules", "source-siphon", "vantage", "Quan-X"):
             for kind in ("main/", "blob/main/", "tree/main/"):
                 subs.append((f"axtyet/{repo}/{kind}{a}/",
-                             f"axtyet/vantage/{kind}upstream/{a}/"))
+                             f"axtyet/OriginGlean/{kind}upstream/{a}/"))
                 subs.append((f"axtyet/{repo}/{kind}{a}",
-                             f"axtyet/vantage/{kind}upstream/{a}"))
-    for old in ("Luminous", "Mirror", "Source-Rules", "source-siphon"):
+                             f"axtyet/OriginGlean/{kind}upstream/{a}"))
+    for old in ("Luminous", "Mirror", "Source-Rules", "source-siphon", "vantage"):
         subs.append((f"axtyet/{old}/main/Adblock.list",
-                     "axtyet/vantage/main/lists/Adblock.list"))
-    # renamed repo: old-name links -> vantage
-    for old in ("Luminous", "Mirror", "Source-Rules", "source-siphon"):
-        subs.append((f"axtyet/{old}/", "axtyet/vantage/"))
-        subs.append((f"axtyet/{old}@", "axtyet/vantage@"))
-        subs.append((f"axtyet/{old}.git", "axtyet/vantage.git"))
-    # upstream links -> vantage mirror
+                     "axtyet/OriginGlean/main/lists/Adblock.list"))
+    # renamed repo: old-name links -> OriginGlean
+    for old in ("Luminous", "Mirror", "Source-Rules", "source-siphon", "vantage"):
+        subs.append((f"axtyet/{old}/", "axtyet/OriginGlean/"))
+        subs.append((f"axtyet/{old}@", "axtyet/OriginGlean@"))
+        subs.append((f"axtyet/{old}.git", "axtyet/OriginGlean.git"))
+    # upstream links -> OriginGlean mirror
     for repo, branch, target in MAPPINGS:
         for b in {branch, "main", "master"}:
             subs.append((f"raw.githubusercontent.com/{repo}/{b}/",
