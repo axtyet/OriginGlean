@@ -1,4 +1,4 @@
-# Source-Rules
+# vantage
 
 Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链接已统一改写指向本仓库镜像。
 
@@ -10,7 +10,7 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 | `lists/` | 规则列表（`Adblock.list`） |
 | `.github/scripts/` | 同步与链接改写脚本 |
 
-引用格式：`https://raw.githubusercontent.com/axtyet/Source-Rules/main/upstream/<作者>/<路径>`
+引用格式：`https://raw.githubusercontent.com/axtyet/vantage/main/upstream/<作者>/<路径>`
 
 ## 同步中的上游（每小时）
 
