@@ -43,7 +43,7 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 | `upstream/yqc007` | [yqc007/QuantumultX](https://github.com/yqc007/QuantumultX) | JavaScript 重写脚本集合 |
 | `upstream/zqzess` | [zqzess/rule_for_quantumultX](https://github.com/zqzess/rule_for_quantumultX) | Surge 等代理 App 规则、配置与 JS 脚本 |
 
-| `upstream/xingjiu29/` | [xingjiu29/XinG9](https://github.com/xingjiu29/XinG9) 索引站（`XinG9/`）+ 37 个插件本体仓库（各插件名子目录） | 杏九 Loon/Surge 去广告插件：阿里巴巴、3HK、亚朵、百度地图、首旅如家、汉堡王中国、菜鸟、神州租车、霸王茶姬、大麦、大众点评、飞猪、foodpanda、盒马、华住会、海底捞、希尔顿荣誉客会、锦江荟、肯德基、瑞幸咖啡、猫眼、麦当劳、美团外卖、挖煤姬、拍机堂、必胜客、得物、大润发优鲜、山姆、星巴克中国、淘宝、天猫、航旅纵横、沃尔玛、小象超市、优酷、知乎 |
+| `upstream/xingjiu29/` | xingjiu29 的 37 个插件本体仓库（各插件名子目录，插件内脚本链接改指本仓库） | 杏九 Loon/Surge 去广告插件：阿里巴巴、3HK、亚朵、百度地图、首旅如家、汉堡王中国、菜鸟、神州租车、霸王茶姬、大麦、大众点评、飞猪、foodpanda、盒马、华住会、海底捞、希尔顿荣誉客会、锦江荟、肯德基、瑞幸咖啡、猫眼、麦当劳、美团外卖、挖煤姬、拍机堂、必胜客、得物、大润发优鲜、山姆、星巴克中国、淘宝、天猫、航旅纵横、沃尔玛、小象超市、优酷、知乎 |
 
 ## 已停更的镜像（保留，不再同步）
 
