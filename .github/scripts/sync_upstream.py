@@ -9,9 +9,6 @@ from rewrite_refs import MAPPINGS, rewrite_tree
 # wiki mirrors: (upstream repo, target under upstream/)
 WIKIS = [
     ("VirgilClyne/iRingo.wiki", "VirgilClyne/WiKi"),
-    ("BiliUniverse/Universe.wiki", "BiliUniverse/Wiki"),
-    ("DualSubs/YouTube.wiki", "DualSubs/WiKi-YouTube"),
-    ("DualSubs/Universal.wiki", "DualSubs/WiKi-Universal"),
 ]
 
 def sync(repo, branch, target):
@@ -48,11 +45,13 @@ def main():
             ok += 1
         else:
             fail += 1
-    # legacy merged wiki dir, replaced by split WiKi-* dirs
-    legacy = os.path.join("upstream", "DualSubs", "WiKi")
-    if os.path.isdir(legacy):
-        shutil.rmtree(legacy)
-        print("removed legacy", legacy)
+    # removed mirrors: prune whole author dirs
+    for name in ("ddgksf2013", "KeLee", "Guding88", "deezertidal",
+                 "cyz_13724", "BiliUniverse", "DualSubs"):
+        path = os.path.join("upstream", name)
+        if os.path.isdir(path):
+            shutil.rmtree(path)
+            print("removed mirror", path)
     changed = rewrite_tree("upstream") + rewrite_tree("lists")
     print(f"done: {ok} synced, {fail} failed, {changed} files rewritten")
     # partial failures must not block committing the rest

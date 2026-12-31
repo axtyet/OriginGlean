@@ -17,9 +17,7 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 | 镜像目录 | 上游仓库 | 用途 |
 |---|---|---|
 | `upstream/ACL4SSR` | [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) | SSR/Clash 去广告与 GFWList 分流规则 |
-| `upstream/BiliUniverse` | BiliUniverse 的 Global / Universe / Enhanced / Roaming / BoxJs / ADBlock | 哔哩哔哩增强：番剧地区限制解锁、去广告等 |
 | `upstream/Cats-Team` | [Cats-Team/AdRules](https://github.com/Cats-Team/AdRules) | 中文区广告/追踪/恶意软件/HTTPDNS/PCDN 拦截列表 |
-| `upstream/DualSubs` | DualSubs 的 YouTube / Universal / BoxJs | 双语字幕增强（YouTube 等） |
 | `upstream/Fokit` | [FoKit/Scripts](https://github.com/FoKit/Scripts) | 代理工具脚本集合 |
 | `upstream/Hey-sayiwanna` | [Hey-sayiwanna/Surge-Modules](https://github.com/Hey-sayiwanna/Surge-Modules) | 四端去广告模块（腾讯视频、微博、京东、淘宝闪购等） |
 | `upstream/KOP-XIAO` | [KOP-XIAO/QuantumultX](https://github.com/KOP-XIAO/QuantumultX) | Quantumult X 脚本与配置 |
@@ -35,7 +33,6 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 | `upstream/app2smile` | [app2smile/rules](https://github.com/app2smile/rules) | iOS App 去广告规则 |
 | `upstream/chavyleung` | [chavyleung/scripts](https://github.com/chavyleung/scripts) | BoxJs 及脚本 |
 | `upstream/chxm1023` | chxm1023 的 Rewrite / Advertising / Script_X | 重写规则与脚本（去广告/解锁等） |
-| `upstream/ddgksf2013` | ddgksf2013 的 Rewrite / Scripts / Filter / Profile | 重写规则、脚本与过滤器 |
 | `upstream/evilbutcher` | [evilbutcher/QuantumultX](https://github.com/evilbutcher/QuantumultX) | Quantumult X 代码与脚本 |
 | `upstream/ios_rule_script` | [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) | 分流规则、重写规则及脚本 |
 | `upstream/limbopro` | [limbopro/Adblock4limbo](https://github.com/limbopro/Adblock4limbo) | 网页去广告脚本（搜索引擎/视频站等） |
@@ -47,7 +44,7 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 
 ## 已停更的镜像（保留，不再同步）
 
-`upstream/DivineEngine`、`upstream/Guding88`、`upstream/KeLee`、`upstream/Keywos`、`upstream/RuCu6`、`upstream/Yu9191`、`upstream/cyz_13724`、`upstream/deezertidal`、`upstream/sooyaabo`
+`upstream/DivineEngine`、`upstream/Keywos`、`upstream/RuCu6`、`upstream/Yu9191`、`upstream/sooyaabo`
 
 ## 说明
 
