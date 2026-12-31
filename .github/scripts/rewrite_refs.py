@@ -41,7 +41,44 @@ MAPPINGS = [
     ("SynlenceLab/SynlenceRule", "main", "SynlenceLab"),
     ("TG-Twilight/AWAvenue-Ads-Rule", "main", "TG-Twilight"),
     ("Hey-sayiwanna/Surge-Modules", "main", "Hey-sayiwanna"),
-    ("xingjiu29/XinG9", "main", "xingjiu29"),
+    ("xingjiu29/XinG9", "main", "xingjiu29/XinG9"),  # 杏九插件索引站
+    ("xingjiu29/1688", "main", "xingjiu29/1688"),  # 阿里巴巴去广告
+    ("xingjiu29/3HK", "main", "xingjiu29/3HK"),  # 3HK去广告
+    ("xingjiu29/Atour", "main", "xingjiu29/Atour"),  # 亚朵去广告
+    ("xingjiu29/BaiduMap", "main", "xingjiu29/BaiduMap"),  # 百度地图去广告
+    ("xingjiu29/BTG-Homeinns", "main", "xingjiu29/BTG-Homeinns"),  # 首旅如家去广告
+    ("xingjiu29/BurgerKing", "main", "xingjiu29/BurgerKing"),  # 汉堡王中国去广告
+    ("xingjiu29/Cainiao", "main", "xingjiu29/Cainiao"),  # 菜鸟去广告
+    ("xingjiu29/CAR-Inc.", "main", "xingjiu29/CAR-Inc."),  # 神州租车去广告
+    ("xingjiu29/CHAGEE", "main", "xingjiu29/CHAGEE"),  # 霸王茶姬去广告
+    ("xingjiu29/Damai", "main", "xingjiu29/Damai"),  # 大麦去广告
+    ("xingjiu29/Dianping", "main", "xingjiu29/Dianping"),  # 大众点评去广告
+    ("xingjiu29/Fliggy", "main", "xingjiu29/Fliggy"),  # 飞猪去广告
+    ("xingjiu29/foodpanda", "main", "xingjiu29/foodpanda"),  # foodpanda去广告
+    ("xingjiu29/Freshippo", "main", "xingjiu29/Freshippo"),  # 盒马去广告
+    ("xingjiu29/H-Would-Group", "main", "xingjiu29/H-Would-Group"),  # 华住会去广告
+    ("xingjiu29/Haidilao", "main", "xingjiu29/Haidilao"),  # 海底捞去广告
+    ("xingjiu29/Hilton", "main", "xingjiu29/Hilton"),  # 希尔顿荣誉客会去广告
+    ("xingjiu29/Jin-Jiang-Hotels", "main", "xingjiu29/Jin-Jiang-Hotels"),  # 锦江荟去广告
+    ("xingjiu29/KFC", "main", "xingjiu29/KFC"),  # 肯德基去广告
+    ("xingjiu29/LuckinCoffee", "main", "xingjiu29/LuckinCoffee"),  # 瑞幸咖啡去广告
+    ("xingjiu29/Maoyan", "main", "xingjiu29/Maoyan"),  # 猫眼去广告
+    ("xingjiu29/McDonalds", "main", "xingjiu29/McDonalds"),  # 麦当劳去广告
+    ("xingjiu29/Meituan-Waimai", "main", "xingjiu29/Meituan-Waimai"),  # 美团外卖去广告
+    ("xingjiu29/Meruki", "main", "xingjiu29/Meruki"),  # 挖煤姬去广告
+    ("xingjiu29/Paijitang", "main", "xingjiu29/Paijitang"),  # 拍机堂去广告
+    ("xingjiu29/PizzaHut", "main", "xingjiu29/PizzaHut"),  # 必胜客去广告
+    ("xingjiu29/Poizon", "main", "xingjiu29/Poizon"),  # 得物去广告
+    ("xingjiu29/RT-MART", "main", "xingjiu29/RT-MART"),  # 大润发优鲜去广告
+    ("xingjiu29/SamsClub", "main", "xingjiu29/SamsClub"),  # 山姆去广告
+    ("xingjiu29/Starbucks", "main", "xingjiu29/Starbucks"),  # 星巴克中国去广告
+    ("xingjiu29/Taobao", "main", "xingjiu29/Taobao"),  # 淘宝去广告
+    ("xingjiu29/Tmall", "main", "xingjiu29/Tmall"),  # 天猫去广告
+    ("xingjiu29/Umetrip", "main", "xingjiu29/Umetrip"),  # 航旅纵横去广告
+    ("xingjiu29/Walmart", "main", "xingjiu29/Walmart"),  # 沃尔玛去广告
+    ("xingjiu29/Xiaoxiang-Supermarket", "main", "xingjiu29/Xiaoxiang-Supermarket"),  # 小象超市去广告
+    ("xingjiu29/Youku", "main", "xingjiu29/Youku"),  # 优酷去广告
+    ("xingjiu29/Zhihu", "main", "xingjiu29/Zhihu"),  # 知乎去广告
 ]
 
 AUTHORS = [
@@ -88,7 +125,11 @@ def build_subs():
                              f"{MIRROR}/{target}/"))
                 subs.append((f"{cdn}/gh/{repo}/",
                              f"{MIRROR}/{target}/"))
-    subs.append(("xingjiu29.github.io/XinG9/", f"{MIRROR}/xingjiu29/"))
+    subs.append(("xingjiu29.github.io/XinG9/", f"{MIRROR}/xingjiu29/XinG9/"))
+    # old mirror layout: XinG9 index was at upstream/xingjiu29/ root
+    for f in ("index.html", "app.js", "liquid-glass.js", "data/", "assets/"):
+        subs.append((f"axtyet/OriginGlean/main/upstream/xingjiu29/{f}",
+                     f"axtyet/OriginGlean/main/upstream/xingjiu29/XinG9/{f}"))
     # longest first so specific paths win
     subs.sort(key=lambda x: -len(x[0]))
     return subs
