@@ -41,7 +41,6 @@ MAPPINGS = [
     ("SynlenceLab/SynlenceRule", "main", "SynlenceLab"),
     ("TG-Twilight/AWAvenue-Ads-Rule", "main", "TG-Twilight"),
     ("Hey-sayiwanna/Surge-Modules", "main", "Hey-sayiwanna"),
-    ("xingjiu29/XinG9", "main", "xingjiu29/XinG9"),  # 杏九插件索引站
     ("xingjiu29/1688", "main", "xingjiu29/1688"),  # 阿里巴巴去广告
     ("xingjiu29/3HK", "main", "xingjiu29/3HK"),  # 3HK去广告
     ("xingjiu29/Atour", "main", "xingjiu29/Atour"),  # 亚朵去广告
@@ -119,17 +118,18 @@ def build_subs():
                          f"{MIRROR}/{target}/"))
             subs.append((f"github.com/{repo}/blob/{b}/",
                          f"{MIRROR}/{target}/"))
+            subs.append((f"raw.githubusercontent.com/{repo}/refs/heads/{b}/",
+                         f"{MIRROR}/{target}/"))
+            subs.append((f"github.com/{repo}/raw/refs/heads/{b}/",
+                         f"{MIRROR}/{target}/"))
+            subs.append((f"github.com/{repo}/blob/refs/heads/{b}/",
+                         f"{MIRROR}/{target}/"))
             for cdn in ("cdn.jsdelivr.net", "fastly.jsdelivr.net",
                         "gcore.jsdelivr.net", "testingcf.jsdelivr.net"):
                 subs.append((f"{cdn}/gh/{repo}@{b}/",
                              f"{MIRROR}/{target}/"))
                 subs.append((f"{cdn}/gh/{repo}/",
                              f"{MIRROR}/{target}/"))
-    subs.append(("xingjiu29.github.io/XinG9/", f"{MIRROR}/xingjiu29/XinG9/"))
-    # old mirror layout: XinG9 index was at upstream/xingjiu29/ root
-    for f in ("index.html", "app.js", "liquid-glass.js", "data/", "assets/"):
-        subs.append((f"axtyet/OriginGlean/main/upstream/xingjiu29/{f}",
-                     f"axtyet/OriginGlean/main/upstream/xingjiu29/XinG9/{f}"))
     # longest first so specific paths win
     subs.sort(key=lambda x: -len(x[0]))
     return subs
