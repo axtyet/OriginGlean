@@ -41,6 +41,7 @@ MAPPINGS = [
     ("SynlenceLab/SynlenceRule", "main", "SynlenceLab"),
     ("TG-Twilight/AWAvenue-Ads-Rule", "main", "TG-Twilight"),
     ("Hey-sayiwanna/Surge-Modules", "main", "Hey-sayiwanna"),
+    ("xingjiu29/XinG9", "main", "xingjiu29"),
 ]
 
 AUTHORS = [
@@ -49,7 +50,7 @@ AUTHORS = [
     "NobyDa", "Peng-YM", "Repcz", "RuCu6", "VirgilClyne", "Yu9191",
     "app2smile", "chavyleung", "chxm1023", "cyz_13724", "ddgksf2013",
     "deezertidal", "evilbutcher", "ios_rule_script", "limbopro",
-    "sooyaabo", "wool_scripts", "yqc007", "zqzess", "SynlenceLab", "TG-Twilight", "Hey-sayiwanna",
+    "sooyaabo", "wool_scripts", "yqc007", "zqzess", "SynlenceLab", "TG-Twilight", "Hey-sayiwanna", "xingjiu29",
 ]
 
 MIRROR = "raw.githubusercontent.com/axtyet/OriginGlean/main/upstream"
@@ -87,6 +88,7 @@ def build_subs():
                              f"{MIRROR}/{target}/"))
                 subs.append((f"{cdn}/gh/{repo}/",
                              f"{MIRROR}/{target}/"))
+    subs.append(("xingjiu29.github.io/XinG9/", f"{MIRROR}/xingjiu29/"))
     # longest first so specific paths win
     subs.sort(key=lambda x: -len(x[0]))
     return subs

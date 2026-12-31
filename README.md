@@ -43,6 +43,8 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 | `upstream/yqc007` | [yqc007/QuantumultX](https://github.com/yqc007/QuantumultX) | JavaScript 重写脚本集合 |
 | `upstream/zqzess` | [zqzess/rule_for_quantumultX](https://github.com/zqzess/rule_for_quantumultX) | Surge 等代理 App 规则、配置与 JS 脚本 |
 
+| `upstream/xingjiu29` | [xingjiu29/XinG9](https://github.com/xingjiu29/XinG9) | 杏九插件仓库索引站（37 个 Loon/Surge 去广告插件目录与订阅链接） |
+
 ## 已停更的镜像（保留，不再同步）
 
 `upstream/DivineEngine`、`upstream/Guding88`、`upstream/KeLee`、`upstream/Keywos`、`upstream/RuCu6`、`upstream/Yu9191`、`upstream/cyz_13724`、`upstream/deezertidal`、`upstream/sooyaabo`
