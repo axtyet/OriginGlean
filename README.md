@@ -21,7 +21,6 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 | `upstream/Fokit` | [FoKit/Scripts](https://github.com/FoKit/Scripts) | 代理工具脚本集合 |
 | `upstream/Hey-sayiwanna` | [Hey-sayiwanna/Surge-Modules](https://github.com/Hey-sayiwanna/Surge-Modules) | 四端去广告模块（腾讯视频、微博、京东、淘宝闪购等） |
 | `upstream/KOP-XIAO` | [KOP-XIAO/QuantumultX](https://github.com/KOP-XIAO/QuantumultX) | Quantumult X 脚本与配置 |
-| `upstream/Kelee` | [fkingikelee/fkikelee](https://github.com/fkingikelee/fkikelee) | Loon 去广告插件与脚本（可莉） |
 | `upstream/Maasea` | [Maasea/sgmodule](https://github.com/Maasea/sgmodule) | Surge 模块集合 |
 | `upstream/Moli-X` | [Moli-X/Resources](https://github.com/Moli-X/Resources) | Quantumult X / Loon / Surge 配置、重写、脚本、插件 |
 | `upstream/NobyDa` | [NobyDa/Script](https://github.com/NobyDa/Script) | iOS 代理工具脚本（Surge/Quantumult X 等） |
