@@ -10,4 +10,4 @@
 hostname = %APPEND% buy.itunes.apple.com
 
 [Script]
-OldRoll=type=http-response,pattern=^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$,requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/OldRollFVIPCrack.js
+OldRoll=type=http-response,pattern=^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$,requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/OldRollFVIPCrack.js

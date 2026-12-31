@@ -22,8 +22,8 @@
         }
       ],
       "author": "@wangfei021325, @chavyleung",
-      "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10000/10000.js",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10000/10000.js",
+      "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10000/10000.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10000/10000.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/10000.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/10000.png"
@@ -60,7 +60,7 @@
       ],
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/10010",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10010/10010.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10010/10010.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/10010.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/10010.png"
@@ -78,8 +78,8 @@
         "chavy_signheader_10086"
       ],
       "author": "@wangfei021325, @chavyleung",
-      "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10086/10086.js",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10086/10086.js",
+      "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10086/10086.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10086/10086.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/10086.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/10086.png"
@@ -91,7 +91,7 @@
       "keys": ["senku_cookie_bcz", "senku_key_bcz"],
       "author": "@GideonSenku",
       "repo": "https://github.com/chavyleung/scripts/tree/master/bcz",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bcz/bcz.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bcz/bcz.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/bcz.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/bcz.png"
@@ -133,7 +133,7 @@
       ],
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/tieba",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/tieba/tieba.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/tieba/tieba.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/baidu.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/baidu.png"
@@ -144,8 +144,8 @@
       "name": "百果园",
       "keys": ["chavy_sign_pagoda"],
       "author": "@chavyleung",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/pagoda/pagoda.js",
-      "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/pagoda",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/pagoda/pagoda.js",
+      "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/pagoda",
       "icons": [
         "https://raw.githubusercontent.com/58xinian/icon/master/pagoda_mini.png",
         "https://raw.githubusercontent.com/58xinian/icon/master/pagoda.png"
@@ -161,7 +161,7 @@
       ],
       "author": "@GideonSenku",
       "repo": "https://github.com/chavyleung/scripts/tree/master/dbsj",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/dbsj/dbsj.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/dbsj/dbsj.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/dbsj.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/dbsj.png"
@@ -177,7 +177,7 @@
       ],
       "author": "@GideonSenku",
       "repo": "https://github.com/chavyleung/scripts/tree/master/fandeng",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/fandeng/fandeng.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/fandeng/fandeng.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/fandeng.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/fandeng.png"
@@ -195,7 +195,7 @@
       ],
       "author": "@GideonSenku",
       "repo": "https://github.com/chavyleung/scripts/tree/master/fenqile",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/fenqile/fenqile.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/fenqile/fenqile.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/fenqile.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/fenqile.png"
@@ -207,7 +207,7 @@
       "keys": ["chavy_signurl_gdoil", "chavy_signheader_gdoil"],
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/gdoil",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/gdoil/gdoil.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/gdoil/gdoil.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/gdoil.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/gdoil.png"
@@ -263,7 +263,7 @@
       ],
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/jd",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/jd/jd.618.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/jd/jd.618.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/jd.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/jd.png"
@@ -274,8 +274,8 @@
       "name": "芒果TV",
       "keys": ["chavy_signurl_mgtv", "chavy_signheader_mgtv"],
       "author": "@chavyleung",
-      "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mgtv/mgtv.js",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mgtv/mgtv.js",
+      "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mgtv/mgtv.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mgtv/mgtv.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/mgtv.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/mgtv.png"
@@ -292,8 +292,8 @@
         "chavy_signbody_meituan"
       ],
       "author": "@chavyleung",
-      "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/meituan/meituan.js",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/meituan/meituan.js",
+      "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/meituan/meituan.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/meituan/meituan.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/meituan.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/meituan.png"
@@ -309,7 +309,7 @@
       ],
       "author": "@GideonSenku",
       "repo": "https://github.com/chavyleung/scripts/tree/master/qmkg",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qmkg/qmkg.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qmkg/qmkg.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/qmkg.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/qmkg.png"
@@ -321,7 +321,7 @@
       "keys": ["chavy_cookie_smzdm"],
       "author": "@wangfei021325, @chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/smzdm",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/smzdm/smzdm.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/smzdm/smzdm.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/smzdm.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/smzdm.png"
@@ -332,8 +332,8 @@
       "name": "顺丰速运",
       "keys": ["chavy_login_sfexpress"],
       "author": "@wangfei021325, @chavyleung",
-      "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/sfexpress",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/sfexpress/sfexpress.js",
+      "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/sfexpress",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/sfexpress/sfexpress.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/sfexpress.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/sfexpress.png"
@@ -345,7 +345,7 @@
       "keys": ["chavy_cookie_flyertea", "chavy_token_flyertea"],
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/flyertea",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/flyertea/flyertea.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/flyertea/flyertea.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/flyertea.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/flyertea.png"
@@ -378,8 +378,8 @@
         "chavy_signgetgame_header_suning"
       ],
       "author": "@chavyleung",
-      "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/suning/suning.js",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/suning/suning.js",
+      "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/suning/suning.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/suning/suning.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/suning.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/suning.png"
@@ -397,7 +397,7 @@
       ],
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/videoqq",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/videoqq/videoqq.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/videoqq/videoqq.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/videoqq.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/videoqq.png"
@@ -409,7 +409,7 @@
       "keys": ["senku_wanda_mi_"],
       "author": "@GideonSenku",
       "repo": "https://github.com/chavyleung/scripts/tree/master/wanda",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wanda/wanda.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wanda/wanda.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/wanda.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/wanda.png"
@@ -421,7 +421,7 @@
       "keys": ["senku_ithome_userHash"],
       "author": "@GideonSenku",
       "repo": "https://github.com/chavyleung/scripts/tree/master/ithome",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ithome/ithome.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ithome/ithome.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/ithome.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/ithome.png"
@@ -433,7 +433,7 @@
       "keys": ["senku_nfzm_url"],
       "author": "@GideonSenku",
       "repo": "https://github.com/chavyleung/scripts/tree/master/nfzm",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/nfzm/nfzm.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/nfzm/nfzm.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/nfzm.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/nfzm.png"
@@ -445,7 +445,7 @@
       "keys": ["chavy_cookie_neteasenews", "chavy_body_neteasenews"],
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/neteasenews",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasenews/neteasenews.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasenews/neteasenews.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/neteasenews.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/neteasenews.png"
@@ -473,7 +473,7 @@
       ],
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/neteasemusic",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasemusic/neteasemusic.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasemusic/neteasemusic.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/neteasemusic.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/neteasemusic.png"
@@ -485,7 +485,7 @@
       "keys": ["chavy_login_feng"],
       "author": "@wangfei021325, @chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/feng",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/feng/feng.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/feng/feng.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/feng.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/feng.png"
@@ -502,7 +502,7 @@
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/noteyoudao",
       "url": "https://apps.apple.com/cn/app/有道云笔记-扫描王版/id450748070",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/noteyoudao/noteyoudao.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/noteyoudao/noteyoudao.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/noteyoudao.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/noteyoudao.png"
@@ -527,7 +527,7 @@
       ],
       "author": "@GideonSenku",
       "repo": "https://github.com/chavyleung/scripts/tree/master/zxhc",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zxhc/zxhc.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zxhc/zxhc.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/zxhc.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/zxhc.png"
@@ -539,7 +539,7 @@
       "keys": ["chavy_cookie_zimuzu", "chavy_auth_url_zimuzu_app"],
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/zimuzu",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zimuzu/zimuzu.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zimuzu/zimuzu.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/zimuzu.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/zimuzu.png"
@@ -551,7 +551,7 @@
       "keys": ["chavy_cookie_acfun", "chavy_token_acfun"],
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/acfun",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/acfun/acfun.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/acfun/acfun.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/acfun.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/acfun.png"
@@ -564,7 +564,7 @@
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/apktw",
       "url": "https://apk.tw/",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/apktw/apktw.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/apktw/apktw.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/apktw.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/apktw.png"
@@ -584,8 +584,8 @@
       "name": "bilibili直播",
       "keys": ["chavy_cookie_bilibili"],
       "author": "@chavyleung",
-      "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bilibili/bilibili.js",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bilibili/bilibili.js",
+      "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bilibili/bilibili.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bilibili/bilibili.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/bilibili.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/bilibili.png"
@@ -597,7 +597,7 @@
       "keys": ["chavy_cookie_v2ex"],
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/v2ex",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/v2ex/v2ex.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/v2ex/v2ex.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/v2ex.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/v2ex.png"
@@ -618,7 +618,7 @@
       ],
       "author": "@chavyleung",
       "repo": "https://github.com/chavyleung/scripts/tree/master/wps",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wps/wps.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wps/wps.js",
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/wps.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/wps.png"
@@ -634,7 +634,7 @@
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/ximalaya.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/ximalaya.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ximalaya/ximalaya.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ximalaya/ximalaya.js"
     },
     {
       "id": "rrtv",
@@ -646,7 +646,7 @@
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/rrtv.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/rrtv.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/rrtv/rrtv.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/rrtv/rrtv.js"
     },
     {
       "id": "everphoto",
@@ -658,7 +658,7 @@
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/everphoto.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/everphoto.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/everphoto/everphoto.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/everphoto/everphoto.js"
     },
     {
       "id": "testflight",
@@ -677,8 +677,8 @@
         }
       ],
       "author": "@chavyleung",
-      "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/testflight",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/testflight/testflight.js",
+      "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/testflight",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/testflight/testflight.js",
       "icons": [
         "https://raw.githubusercontent.com/githubdulong/Script/master/Images/testflight.png",
         "https://raw.githubusercontent.com/githubdulong/Script/master/Images/testflight.png"

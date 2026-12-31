@@ -4,7 +4,7 @@
  * @function 小红书画质增强：加载2K分辨率的图片
 
 [rewrite_local]
-https:\/\/edith\.xiaohongshu\.com\/api\/sns\/(v1\/localfeed|v2\/note\/widgets|v2\/note\/feed|v5\/note\/comment\/list|v6\/homefeed) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/xiaohongshu/xiaohongshu.js
+https:\/\/edith\.xiaohongshu\.com\/api\/sns\/(v1\/localfeed|v2\/note\/widgets|v2\/note\/feed|v5\/note\/comment\/list|v6\/homefeed) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/xiaohongshu/xiaohongshu.js
 
 [mitm]
 hostname = edith.xiaohongshu.com

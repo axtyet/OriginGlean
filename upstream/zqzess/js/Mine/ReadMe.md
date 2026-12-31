@@ -2,12 +2,12 @@
 
 boxjs订阅地址
 ```
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/boxjs.json
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/boxjs.json
 ```
 
 圈X Gallery 订阅地址
 ```
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/task/zqzess_taskgallery.json
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/task/zqzess_taskgallery.json
 ```
 
 ### 脚本列表

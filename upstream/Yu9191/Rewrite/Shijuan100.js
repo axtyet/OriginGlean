@@ -3,7 +3,7 @@
 2024.1.12
 
 [rewrite_local]
-^https:\/\/paper\.zjapp\.xyz\/api\/v1\/status\/list url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/Shijuan100.js
+^https:\/\/paper\.zjapp\.xyz\/api\/v1\/status\/list url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/Shijuan100.js
 
 [mitm]
 hostname = paper.zjapp.xyz

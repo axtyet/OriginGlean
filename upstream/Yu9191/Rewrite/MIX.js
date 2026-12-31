@@ -10,7 +10,7 @@
 
 [rewrite_local]
 
-^https:\/\/cdn-bm\.camera360\.com\/api\/mix\/recovery url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/MIX.js
+^https:\/\/cdn-bm\.camera360\.com\/api\/mix\/recovery url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/MIX.js
 
 [mitm] 
 

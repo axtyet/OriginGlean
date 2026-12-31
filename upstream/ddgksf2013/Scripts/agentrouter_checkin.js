@@ -1,7 +1,7 @@
 /**
  * AgentRouter 自动签到（Quantumult X / Loon / Surge / Node.js）
  * 站点：https://agentrouter.org/register?aff=cc9p
- * 脚本：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/agentrouter_checkin.js
+ * 脚本：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/agentrouter_checkin.js
  *
  * 原理：POST /api/user/login 使用账号密码登录；登录本身会触发每日签到。
  * 登录后继续请求 /api/log/self/，确认当天存在签到日志。
@@ -21,16 +21,16 @@
  *
  * 定时任务示例（本地文件名按实际情况修改）：
  * Quantumult X [task_local]
- * 0 9 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/agentrouter_checkin.js, tag=AgentRouter 签到, enabled=true
+ * 0 9 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/agentrouter_checkin.js, tag=AgentRouter 签到, enabled=true
  *
  * Surge [Script]
- * AgentRouter = type=cron,cronexp="0 9 * * *",script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/agentrouter_checkin.js,timeout=120
+ * AgentRouter = type=cron,cronexp="0 9 * * *",script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/agentrouter_checkin.js,timeout=120
  *
  * Loon 3.5.1 (983)+ [Script]
- * cron "0 9 * * *" then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/agentrouter_checkin.js") with tag="AgentRouter 签到", timeout=120
+ * cron "0 9 * * *" then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/agentrouter_checkin.js") with tag="AgentRouter 签到", timeout=120
  *
  * Loon 旧语法 [Script]
- * cron "0 9 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/agentrouter_checkin.js,tag=AgentRouter 签到,timeout=120,enable=true
+ * cron "0 9 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/agentrouter_checkin.js,tag=AgentRouter 签到,timeout=120,enable=true
  *
  * Node.js（直接读取上方 CONFIG，不读取环境变量）
  * node agentrouter_checkin.js

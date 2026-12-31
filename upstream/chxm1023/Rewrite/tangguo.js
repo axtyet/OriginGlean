@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/w\.5hzs\.com\/player\/index url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/tangguo.js
+^https?:\/\/w\.5hzs\.com\/player\/index url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/tangguo.js
 
 [mitm]
 hostname = w.5hzs.com
@@ -27,6 +27,6 @@ chxm1023.data.command = true;
 chxm1023.data.status = 2;
 chxm1023.data.creator = true;
 chxm1023.data.name = "叮当猫の分享频道";
-chxm1023.data.headimg = "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/ddm.png";
+chxm1023.data.headimg = "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/ddm.png";
 
 $done({body : JSON.stringify(chxm1023)});

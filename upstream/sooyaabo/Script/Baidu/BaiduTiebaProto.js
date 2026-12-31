@@ -1,5 +1,5 @@
 /*
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/tieba-proto.js
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/tieba-proto.js
 */
 
 console.log('2025-11-18');

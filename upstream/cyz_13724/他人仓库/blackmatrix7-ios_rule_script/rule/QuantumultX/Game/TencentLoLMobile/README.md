@@ -29,15 +29,15 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/Game/TencentLoLMobile/TencentLoLMobile.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/Game/TencentLoLMobile/TencentLoLMobile.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/Game/TencentLoLMobile/TencentLoLMobile.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/Game/TencentLoLMobile/TencentLoLMobile.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/Game/TencentLoLMobile/TencentLoLMobile.list
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/Game/TencentLoLMobile/TencentLoLMobile.list
 
 **RELEASE分支 (不定时更新)**
 
@@ -60,8 +60,8 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 
 《腾讯英雄联盟手游》的数据来自以下链接，如与本项目的《腾讯英雄联盟手游》规则混合使用，可能会造成规则大量重复。
 
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ACL4SSR/Clash/Ruleset/TencentLolm.list
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ACL4SSR/Clash/Providers/Ruleset/TencentLolm.yaml
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ACL4SSR/Clash/Ruleset/TencentLolm.list
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ACL4SSR/Clash/Providers/Ruleset/TencentLolm.yaml
 
 
 感谢以上规则作者的辛勤付出（排名不分先后）。

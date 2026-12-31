@@ -3,16 +3,16 @@
  * hostname = app.17u.cn
  *
  * # Surge
- * http-request ^https:\/\/app\.17u\.cn\/welfarecenter\/index\/signIndex script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/tongcheng-trip/tongcheng-trip.js, tag=同程旅行
- * cron "5 12 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/tongcheng-trip/tongcheng-trip.js, timeout=300, tag=同程旅行-签到
+ * http-request ^https:\/\/app\.17u\.cn\/welfarecenter\/index\/signIndex script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/tongcheng-trip/tongcheng-trip.js, tag=同程旅行
+ * cron "5 12 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/tongcheng-trip/tongcheng-trip.js, timeout=300, tag=同程旅行-签到
  *
  * # QuanX
- * ^https:\/\/app\.17u\.cn\/welfarecenter\/index\/signIndex url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/tongcheng-trip/tongcheng-trip.js
- * 5 12 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/tongcheng-trip/tongcheng-trip.js, tag=同程旅行-签到
+ * ^https:\/\/app\.17u\.cn\/welfarecenter\/index\/signIndex url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/tongcheng-trip/tongcheng-trip.js
+ * 5 12 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/tongcheng-trip/tongcheng-trip.js, tag=同程旅行-签到
  *
  * # Loon
- * http-request ^https:\/\/app\.17u\.cn\/welfarecenter\/index\/signIndex script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/tongcheng-trip/tongcheng-trip.js, tag=同程旅行
- * cron "5 12 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/tongcheng-trip/tongcheng-trip.js, timeout=300, tag=同程旅行-签到
+ * http-request ^https:\/\/app\.17u\.cn\/welfarecenter\/index\/signIndex script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/tongcheng-trip/tongcheng-trip.js, tag=同程旅行
+ * cron "5 12 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/tongcheng-trip/tongcheng-trip.js, timeout=300, tag=同程旅行-签到
  *
  * # 获取方式: 打开同程旅行 APP → 领福利，命中 signIndex 请求后自动保存请求头（含 phone、apptoken、device）
  */

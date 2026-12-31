@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Adblock4limbo.[github]
-// @namespace    https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/Adblock4limbo.user.js
+// @namespace    https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/Adblock4limbo.user.js
 // @version      0.2026.11.14
 // @license      CC BY-NC-SA 4.0
 // @description  毒奶去网页广告计划用户脚本 For Quantumult X & Surge & Shadowrocket & Loon & Stash & 油猴 ；1.新增页面右下角导航；2.通过 JavaScript 移除特定网站网页广告 —— 搜索引擎（Bing/Google）广告及内容农场结果清除/低端影视/欧乐影院/iyf爱壹帆/哔滴影视/Pornhub/Javbus/Supjav/Jable(支持抓取M3U8链接)/MissAv/Njav/91porn(支持视频下载)/hitomi/紳士漫畫/禁漫天堂/等视频&ACG&小说&漫画网站上的弹窗广告&视频广告&Gif图片广告等，保持网页清爽干净无打扰！ P.S. 欢迎提交issue
@@ -194,13 +194,13 @@
  * 电报群组：https://t.me/Adblock4limbo
  * FAQ：https://t.me/Adblock4limbo/21 常见问题与回答
  * 提交 issue：https://github.com/limbopro/Adblock4limbo/issues 有问题 欢迎提 对于能提出好的建议或意见的用户，我们热烈欢迎，赞赏；
- * 查看 Adblock4limbo.user.js 内容：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/Adblock4limbo.user.js
+ * 查看 Adblock4limbo.user.js 内容：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/Adblock4limbo.user.js
  * 安装 Adblock4limbo.user.js 脚本：https://github.com/limbopro/Adblock4limbo/raw/refs/heads/main/Adguard/Adblock4limbo.user.js
  * ---------------------------
  */
 /* 使用技巧最后更新于 11.25.2025；
 /* 新增反馈&导航按钮&划词搜索&执行JS&成人保护模式
-/* 移除特定网站目录（详见 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/Adblock4limbo.user.js @match 部分）广告/弹窗/
+/* 移除特定网站目录（详见 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/Adblock4limbo.user.js @match 部分）广告/弹窗/
 /* 并新增额外特性（提取视频mp4&m3u8地址/在线下载/快进快退10s 1m 10m...）
 // **【导航】使用指南（PC/Mac）**
 /// 按教程安装好油猴脚本
@@ -337,7 +337,7 @@ var css_common = {
     /*如若需同步至 https://greasyfork.org/zh-CN 则需将本常量删除；
      这将导致审核不通过且脚本有被 GreasyFork 管理员 删除的风险；
     */
-    gehr: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/CSS/Adblock4limbo.user.css"
+    gehr: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/CSS/Adblock4limbo.user.css"
 }
 // 暂时 third_party_fileX('link', css_common.gehr, 'head'); // 动态引入 ublcok origin 通用去广告样式；
 // third_party_fileX("script", js_common.crisp, "head"); // 动态引入 crisp 聊天系统；

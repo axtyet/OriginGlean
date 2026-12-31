@@ -4,7 +4,7 @@
 
 # AWAvenue 秋风广告规则
 
-<p><img src="https://img.jsdelivr.com/raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/assets/banner-film.webp" alt="AWAvenue" width="100%"></p>
+<p><img src="https://img.jsdelivr.com/raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/assets/banner-film.webp" alt="AWAvenue" width="100%"></p>
 
 <p><b>干掉所有无良广告<br>Eliminate All Malicious Ads</b></p>
 
@@ -46,7 +46,7 @@
 <p align="center"><b>通用线路</b> · 适用 AdGuard 等 Adblock 语法工具</p>
 
 ```
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/AWAvenue-Ads-Rule.txt
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/AWAvenue-Ads-Rule.txt
 ```
 
 <p align="center"><b>国内线路</b> · 王富贵镜像，内容一致，直连更稳</p>
@@ -61,10 +61,10 @@ https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule.txt
 
 <table>
 <tr><th width="21%" nowrap>方　　案</th><th width="2000">适合情况</th><th width="41%">订阅线路</th></tr>
-<tr><td align="center"><b>完整防护</b></td><td>三类全拦，效果最全</td><td><a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/AWAvenue-Ads-Rule.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule.txt">王富贵</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/AWAvenue-Ads-Rule.txt">jsDelivr</a></td></tr>
-<tr><td align="center">纯广告</td><td>仅拦广告，干预最少</td><td><a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">王富贵</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">jsDelivr</a></td></tr>
-<tr><td align="center">广告＋不受欢迎</td><td>不拦隐私，统计照常</td><td><a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">王富贵</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">jsDelivr</a></td></tr>
-<tr><td align="center">广告＋隐私</td><td>不拦推送，更新照常</td><td><a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">王富贵</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">jsDelivr</a></td></tr>
+<tr><td align="center"><b>完整防护</b></td><td>三类全拦，效果最全</td><td><a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/AWAvenue-Ads-Rule.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule.txt">王富贵</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/AWAvenue-Ads-Rule.txt">jsDelivr</a></td></tr>
+<tr><td align="center">纯广告</td><td>仅拦广告，干预最少</td><td><a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">王富贵</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">jsDelivr</a></td></tr>
+<tr><td align="center">广告＋不受欢迎</td><td>不拦隐私，统计照常</td><td><a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">王富贵</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">jsDelivr</a></td></tr>
+<tr><td align="center">广告＋隐私</td><td>不拦推送，更新照常</td><td><a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">王富贵</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">jsDelivr</a></td></tr>
 </table>
 
 <p align="center">「不受欢迎」指强制更新、P2P/PCDN、推送与云控下发，拦截可能影响对应功能，故单独分类。<br>上表为 AdGuard 格式，其他格式同样有这四种方案，都在 <a href="https://github.com/TG-Twilight/AWAvenue-Ads-Rule/tree/main/Filters"><code>Filters/</code></a> 目录。</p>

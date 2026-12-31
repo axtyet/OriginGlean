@@ -2,16 +2,16 @@
 #!desc=顺序尽量放到上面，获取到以后取消勾选避免重复大量的MITM
 #!author=fmz200
 #!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/gif/naisi-01.gif
-#!raw-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/rewrite/cookies.snippet
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/gif/naisi-01.gif
+#!raw-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/rewrite/cookies.snippet
 #!tg-group=https://t.me/lanjieguanggao
 #!date=2023-11-12 22:03:00
 #############################################
 # 包含内容：
-# chavyleung    https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/QuantumultX_Local_Cookie.conf
+# chavyleung    https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/QuantumultX_Local_Cookie.conf
 # Sunert        https://github.com/Sunert/Profiles/blob/master/QuantumultX/Rewrite/Sunert_Cookie.conf
-# NobyDa        https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/Js_Remote_Cookie.conf
-# blackmatrix7  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/QuantumultX/GetCookie/GetCookie.conf
+# NobyDa        https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/Js_Remote_Cookie.conf
+# blackmatrix7  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/QuantumultX/GetCookie/GetCookie.conf
 # iepngs        https://github.com/iepngs/Script/blob/master/Cookie.conf
 # lowking       https://github.com/lowking/Scripts/blob/master/GetCookie.sgmodule
 # ooxx
@@ -20,7 +20,7 @@
 # barrym-chen
 # iisams
 # DD-D1
-# FoKit         https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/rewrite/get_10000_cookie.conf
+# FoKit         https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/rewrite/get_10000_cookie.conf
 #############################################
 
 # 去重后的hostname，将对以下域名进行MITM（MAN-IN-THE-MIDDLE：中间人攻击）
@@ -37,11 +37,11 @@ https?:\/\/game\.xiaojukeji\.com\/api\/game\/plant\/enter url script-request-hea
 ^https:\/\/mall\.meituan\.com\/api\/\c\/mallcoin\/game\/fruit\/waterTreeV2 url script-request-header https://raw.githubusercontent.com/passerby-b/mt_fruit/main/mtmc_getToken.js
 
 # 美团
-https://open.meituan.com/user/v1/info/audit url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/scripts/get_cookie.js
+https://open.meituan.com/user/v1/info/audit url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/scripts/get_cookie.js
 
 # 京东ck，浏览器登录京东，点击右下角我的页面获取
-^https:\/\/home\.m\.jd\.com\/myJd\/(newhome|home)\.action url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/jingdong/jd_cookie.js
-;^https:\/\/api\.m\.jd\.com\/client\.action url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/jingdong/jd_cookie.js
+^https:\/\/home\.m\.jd\.com\/myJd\/(newhome|home)\.action url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/jingdong/jd_cookie.js
+;^https:\/\/api\.m\.jd\.com\/client\.action url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/jingdong/jd_cookie.js
 
 # 微博ck
 ^https:\/\/m?api\.weibo\.c(n|om)\/\d\/users\/show url script-request-header https://raw.githubusercontent.com/Sunert/Script/master/Task/weibo.js
@@ -50,16 +50,16 @@ https://open.meituan.com/user/v1/info/audit url script-request-header https://ra
 ^https://minigame.zijieapi.com/ttgame/game_orchard_ecom/polling_info url script-request-header https://raw.githubusercontent.com/LinYuanovo/scripts/main/dygy.js
 
 # 快手果园获取cookie
-^https://ug-fission.kuaishou.com/rest/n/darwin/orchard/water/watering url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/kuaishou/ks_getCookie.js
+^https://ug-fission.kuaishou.com/rest/n/darwin/orchard/water/watering url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/kuaishou/ks_getCookie.js
 
 # 拼多多果园token
-https://m.pinduoduo.net/proxy/api/api/server/_stm url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/pinduoduo/pdd_getToken.js
+https://m.pinduoduo.net/proxy/api/api/server/_stm url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/pinduoduo/pdd_getToken.js
 
 # 小米运动
-# ^https:\/\/account\.huami\.com\/v2\/client\/login url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/xiaomiSports/xmSports.js
+# ^https:\/\/account\.huami\.com\/v2\/client\/login url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/xiaomiSports/xmSports.js
 
 # 什么值得买 (APP点击个人头像/个人资料获取)
-^https:\/\/user-api\.smzdm\.com\/users\/info url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/scripts/get_cookie.js
+^https:\/\/user-api\.smzdm\.com\/users\/info url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/scripts/get_cookie.js
 
 # TestFlight账号cookie
 ^https:\/\/testflight\.apple\.com\/v3\/accounts/.*\/apps$ url script-request-header https://raw.githubusercontent.com/chouchoui/QuanX/master/Scripts/testflight/TF_keys.js
@@ -69,57 +69,57 @@ https://m.pinduoduo.net/proxy/api/api/server/_stm url script-request-header http
 
 # >>>>>>>>>>>>>>> ✅ FoKit ✅ <<<<<<<<<<<<<<
 # 获取中国电信 Cookie
-^https:\/\/(e\.189\.cn\/store\/user|open\.e\.189\.cn\/api\/logbox\/oauth2\/loginSubmit\.do) url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/get_10000_cookie.js
+^https:\/\/(e\.189\.cn\/store\/user|open\.e\.189\.cn\/api\/logbox\/oauth2\/loginSubmit\.do) url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/get_10000_cookie.js
 
 # 建行生活 签到获取cookie
-^https:\/\/yunbusiness\.ccb\.com\/(clp_coupon|clp_service)\/txCtrl\?txcode=(A3341A038|autoLogin) url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/jhsh_checkIn.js
+^https:\/\/yunbusiness\.ccb\.com\/(clp_coupon|clp_service)\/txCtrl\?txcode=(A3341A038|autoLogin) url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/jhsh_checkIn.js
 
 # 获取微博Token,Cookie
-^https:\/\/api\.weibo\.cn\/\d\/users\/show url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/weibo_sign.js
-^https:\/\/api\.weibo\.cn\/2\/logservice\/attach url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/weibo_sign.js
+^https:\/\/api\.weibo\.cn\/\d\/users\/show url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/weibo_sign.js
+^https:\/\/api\.weibo\.cn\/2\/logservice\/attach url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/weibo_sign.js
 
 
 # >>>>>>>>>>>>>>> ✅ blackmatrix7 ✅ <<<<<<<<<<<<<<
 # 美团买菜每日自动签到cookie, 打开美团App，选择“美团买菜” - “我的” - “天天领钱”
-# ^https?:\/\/mall\.meituan\.com\/api\/c\/mallcoin\/checkIn\/getWeekCheckInProgressBar\? url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/meituan/maicai_checkin.js
+# ^https?:\/\/mall\.meituan\.com\/api\/c\/mallcoin\/checkIn\/getWeekCheckInProgressBar\? url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/meituan/maicai_checkin.js
 # 饿了么每日自动领取任务及吃货豆cookie
-# ^https?:\/\/air\.tb\.ele\.me\/app\/conch-page\/svip-foodie-card\/home url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/eleme/eleme_daily.js
-# ^https?:\/\/air\.tb\.ele\.me\/app\/conch-page\/svip-home-tasklist-new\/home url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/eleme/eleme_daily.js
-# ^https?:\/\/tb\.ele\.me\/wow\/alsc\/mod url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/eleme/eleme_daily.js
-# ^https?:\/\/h5\.ele\.me\/restapi\/biz\.svip_scene\/svip\/engine\/queryTrafficSupply url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/eleme/eleme_daily.js
+# ^https?:\/\/air\.tb\.ele\.me\/app\/conch-page\/svip-foodie-card\/home url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/eleme/eleme_daily.js
+# ^https?:\/\/air\.tb\.ele\.me\/app\/conch-page\/svip-home-tasklist-new\/home url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/eleme/eleme_daily.js
+# ^https?:\/\/tb\.ele\.me\/wow\/alsc\/mod url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/eleme/eleme_daily.js
+# ^https?:\/\/h5\.ele\.me\/restapi\/biz\.svip_scene\/svip\/engine\/queryTrafficSupply url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/eleme/eleme_daily.js
 # Fa米家_获取cookie
-^https?:\/\/fmapp\.chinafamilymart\.com\.cn\/api\/app\/market\/member\/(signin\/usersign|sign\/current) url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/famijia/famijia_checkin.js
+^https?:\/\/fmapp\.chinafamilymart\.com\.cn\/api\/app\/market\/member\/(signin\/usersign|sign\/current) url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/famijia/famijia_checkin.js
 # Luka_获取cookie
-^https?:\/\/luka\-graphql\.ling\.cn\/graphql\/mobile\?operation=UserInfoWithPendingRobotQuery url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/luka/luka_signin.js
+^https?:\/\/luka\-graphql\.ling\.cn\/graphql\/mobile\?operation=UserInfoWithPendingRobotQuery url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/luka/luka_signin.js
 # 什么值得买_获取cookie：打开什么值得买APP，点击“我的”，进入右上角的签到页面，等待脚本弹出获取Cookie成功的通知即可。
-^https?:\/\/user-api\.smzdm\.com\/checkin$ url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/smzdm/smzdm_daily.js
+^https?:\/\/user-api\.smzdm\.com\/checkin$ url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/smzdm/smzdm_daily.js
 # 叮咚买菜_获取cookie
-^https?:\/\/maicai\.api\.ddxq\.mobi\/point\/home\?api_version url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/dingdong/dingdong_checkin.js
+^https?:\/\/maicai\.api\.ddxq\.mobi\/point\/home\?api_version url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/dingdong/dingdong_checkin.js
 # 慢慢买_获取cookie
-^https?:\/\/apph5\.manmanbuy\.com\/taolijin\/(login.aspx|logserver.aspx) url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/manmanbuy/manmanbuy_checkin.js
+^https?:\/\/apph5\.manmanbuy\.com\/taolijin\/(login.aspx|logserver.aspx) url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/manmanbuy/manmanbuy_checkin.js
 # 贴吧_获取cookie1
-https?:\/\/(c\.tieba\.baidu\.com|180\.97\.\d+\.\d+)\/c\/s\/login url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/tieba/tieba_signin.js
+https?:\/\/(c\.tieba\.baidu\.com|180\.97\.\d+\.\d+)\/c\/s\/login url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/tieba/tieba_signin.js
 # 贴吧_获取cookie2
-^https?:\/\/c\.tieba\.baidu\.com\/c\/s\/channelIconConfig url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/tieba/tieba_signin.js
+^https?:\/\/c\.tieba\.baidu\.com\/c\/s\/channelIconConfig url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/tieba/tieba_signin.js
 # 贴吧_获取cookie3
-^https?:\/\/tiebac\.baidu\.com\/c\/u\/follow\/getFoldedMessageUserInfo url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/tieba/tieba_signin.js
+^https?:\/\/tiebac\.baidu\.com\/c\/u\/follow\/getFoldedMessageUserInfo url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/tieba/tieba_signin.js
 
 
 # >>>>>>>>>>>>>>> ✅ Nobyda ✅ <<<<<<<<<<<<<<
 # 爱奇艺 cookie
-^https:\/\/passport\.iqiyi\.com\/apis\/user\/ url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
+^https:\/\/passport\.iqiyi\.com\/apis\/user\/ url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
 
 # 吾爱破解 cookie
-https:\/\/www\.52pojie\.cn\/home\.php\? url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js
+https:\/\/www\.52pojie\.cn\/home\.php\? url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js
 
 # 百度贴吧 cookie
-https?:\/\/(c\.tieba\.baidu\.com|180\.97\.\d+\.\d+)\/c\/s\/login url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js
+https?:\/\/(c\.tieba\.baidu\.com|180\.97\.\d+\.\d+)\/c\/s\/login url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js
 
 # 哔哩哔哩漫画 Get cookie
-^https:\/\/passport\.biligame\.com\/api\/login\/sso.+?version%22%3A%22(3|4|5) url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js
+^https:\/\/passport\.biligame\.com\/api\/login\/sso.+?version%22%3A%22(3|4|5) url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js
 
 # 快看漫画 cookie
-^https:\/\/api\.kkmh\.com\/v\d\/passport\/user url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js
+^https:\/\/api\.kkmh\.com\/v\d\/passport\/user url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js
 
 
 # >>>>>>>>>>>>>>> ✅ Sunert ✅ <<<<<<<<<<<<<<
@@ -230,7 +230,7 @@ https:\/\/club\.yili\.com\/MALLIFChe\/MCSWSIAPI\.asmx\/Call url script-request-b
 
 # >>>>>>>>>>>>>>> ✅ PENG-YM ✅ <<<<<<<<<<<<<<
 #彩云 去掉了weather-data.apple.com
-https:\/\/api.weather\.com url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/caiyun.js
+https:\/\/api.weather\.com url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/caiyun.js
 
 
 
@@ -289,110 +289,110 @@ https:\/\/api\.m\.jd\.com\/api\/v1\/sign\/doSign url script-request-body https:/
 # >>>>>>>>>>>>>>> ✅ chavyleung ✅ <<<<<<<<<<<<<<
 
 # 电信营业厅
-^https:\/\/wapside.189.cn:9001\/api\/home\/sign url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10000/10000.cookie.js
+^https:\/\/wapside.189.cn:9001\/api\/home\/sign url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10000/10000.cookie.js
 
 # AcFun
-^https:\/\/api\-new\.app\.acfun\.cn\/rest\/app\/user\/personalInfo url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/acfun/acfun.cookie.js
+^https:\/\/api\-new\.app\.acfun\.cn\/rest\/app\/user\/personalInfo url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/acfun/acfun.cookie.js
 
 # APK.TW
-^https://apk.tw\/member.php(.*?)action=login url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/apktw/apktw.cookie.js
+^https://apk.tw\/member.php(.*?)action=login url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/apktw/apktw.cookie.js
 
 # bilibili
-^https:\/\/(www|live)\.bilibili\.com\/?.? url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bilibili/bilibili.cookie.js
+^https:\/\/(www|live)\.bilibili\.com\/?.? url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bilibili/bilibili.cookie.js
 
 # CSDN
-^https:\/\/passport.csdn.net\/v2\/api\/app\/login\/checkAndRefreshToken url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/csdn/csdn.cookie.js
-^https:\/\/gw.csdn.net\/mini-app\/v2\/lucky_draw\/login\/sign_in\? url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/csdn/csdn.cookie.js
+^https:\/\/passport.csdn.net\/v2\/api\/app\/login\/checkAndRefreshToken url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/csdn/csdn.cookie.js
+^https:\/\/gw.csdn.net\/mini-app\/v2\/lucky_draw\/login\/sign_in\? url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/csdn/csdn.cookie.js
 
 # 懂球帝
-^https:\/\/api\.dongqiudi\.com\/v2\/user\/is_login url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/dongqiudi/dongqiudi.cookie.js
+^https:\/\/api\.dongqiudi\.com\/v2\/user\/is_login url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/dongqiudi/dongqiudi.cookie.js
 
 # 威锋网
-# ^https:\/\/(www\.)?feng\.com\/?.? url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/feng/feng.cookie.js
+# ^https:\/\/(www\.)?feng\.com\/?.? url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/feng/feng.cookie.js
 
 # 飞客茶馆
-^https:\/\/www\.flyertea\.com\/source\/plugin\/mobile\/mobile\.php\?module=getData&.* url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/flyertea/flyertea.cookie.js
+^https:\/\/www\.flyertea\.com\/source\/plugin\/mobile\/mobile\.php\?module=getData&.* url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/flyertea/flyertea.cookie.js
 
 # 网易云音乐
-^https:\/\/music.163.com\/weapi\/user\/level url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasemusic/quanx/neteasemusic.cookie.js
+^https:\/\/music.163.com\/weapi\/user\/level url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasemusic/quanx/neteasemusic.cookie.js
 
 # 网易新闻
-^https:\/\/(.*?)c\.m\.163\.com\/uc\/api\/sign\/v3\/commit url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasenews/neteasenews.cookie.js
+^https:\/\/(.*?)c\.m\.163\.com\/uc\/api\/sign\/v3\/commit url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasenews/neteasenews.cookie.js
 
 # 去哪儿
-^https:\/\/user.qunar.com\/webapi\/member\/signIndexV2.htm url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qunar/qunar.cookie.js
+^https:\/\/user.qunar.com\/webapi\/member\/signIndexV2.htm url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qunar/qunar.cookie.js
 # 人人视频
-^https:\/\/api\.rr\.tv\/user\/profile url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/rrtv/rrtv.cookie.js
+^https:\/\/api\.rr\.tv\/user\/profile url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/rrtv/rrtv.cookie.js
 # 顺丰速运
-^https:\/\/sf-integral-sign-in.weixinjia.net\/app\/index url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js
-^https:\/\/mcs-mimp-web.sf-express.com\/mcs-mimp\/share\/(.*?)Redirect url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js
+^https:\/\/sf-integral-sign-in.weixinjia.net\/app\/index url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js
+^https:\/\/mcs-mimp-web.sf-express.com\/mcs-mimp\/share\/(.*?)Redirect url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js
 # 什么值得买
-^https:\/\/www\.smzdm\.com\/?.? url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/smzdm/quanx/smzdm.cookie.js
+^https:\/\/www\.smzdm\.com\/?.? url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/smzdm/quanx/smzdm.cookie.js
 # 百度签到
-^https?:\/\/tieba\.baidu\.com\/?.? url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/tieba/tieba.cookie.js
+^https?:\/\/tieba\.baidu\.com\/?.? url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/tieba/tieba.cookie.js
 # V2EX
-^https:\/\/www\.v2ex\.com\/mission\/daily url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/v2ex/quanx/v2ex.cookie.js
+^https:\/\/www\.v2ex\.com\/mission\/daily url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/v2ex/quanx/v2ex.cookie.js
 # 腾讯视频
-^https:\/\/access.video.qq.com\/user\/auth_refresh url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/videoqq/videoqq.cookie.js
+^https:\/\/access.video.qq.com\/user\/auth_refresh url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/videoqq/videoqq.cookie.js
 # 喜马拉雅
-^https?:\/\/.*\/mobile\-user\/(v1\/)?homePage\/.* url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ximalaya/ximalaya.cookie.js
+^https?:\/\/.*\/mobile\-user\/(v1\/)?homePage\/.* url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ximalaya/ximalaya.cookie.js
 # 网易严选
-# ^https:\/\/m\.you\.163\.com\/xhr\/points\/index\.json url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/yanxuan/yanxuan.cookie.js
+# ^https:\/\/m\.you\.163\.com\/xhr\/points\/index\.json url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/yanxuan/yanxuan.cookie.js
 # 字幕组
-^https?:\/\/(www\.)?rrys2020\.com\/?.? url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zimuzu/zimuzu.cookie.js
-^http:\/\/ios.zmzapi.com\/index.php.*a=(mobile_)?login url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zimuzu/zimuzu.cookie.js
+^https?:\/\/(www\.)?rrys2020\.com\/?.? url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zimuzu/zimuzu.cookie.js
+^http:\/\/ios.zmzapi.com\/index.php.*a=(mobile_)?login url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zimuzu/zimuzu.cookie.js
 # 加油广东
-^https:\/\/m.gdoil.cn\/webapi\/usersign\/addusersign url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/gdoil/gdoil.cookie.js
+^https:\/\/m.gdoil.cn\/webapi\/usersign\/addusersign url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/gdoil/gdoil.cookie.js
 # 芒果TV
-^https:\/\/credits.bz.mgtv.com\/user\/creditsTake url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mgtv/mgtv.cookie.js
+^https:\/\/credits.bz.mgtv.com\/user\/creditsTake url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mgtv/mgtv.cookie.js
 # 米游社
-^https:\/\/api-takumi.mihoyo.com\/apihub\/api\/getGameList url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mihoyo/mihoyo.cookie.js
+^https:\/\/api-takumi.mihoyo.com\/apihub\/api\/getGameList url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mihoyo/mihoyo.cookie.js
 # 中国联通
-^https:\/\/act.10010.com\/SigninApp\/signin\/querySigninActivity.htm url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10010/10010.cookie.js
-^https:\/\/act.10010.com\/SigninApp(.*?)\/signin\/daySign url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10010/10010.cookie.js
-^https:\/\/m.client.10010.com\/dailylottery\/static\/(textdl\/userLogin|active\/findActivityInfo) url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10010/10010.cookie.js
+^https:\/\/act.10010.com\/SigninApp\/signin\/querySigninActivity.htm url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10010/10010.cookie.js
+^https:\/\/act.10010.com\/SigninApp(.*?)\/signin\/daySign url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10010/10010.cookie.js
+^https:\/\/m.client.10010.com\/dailylottery\/static\/(textdl\/userLogin|active\/findActivityInfo) url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10010/10010.cookie.js
 # 中国移动
-;^http:\/\/wx.10086.cn\/website\/taskCenter\/index\? url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10086/10086.cookie.js
-;^http:\/\/wx.10086.cn\/website\/taskCenter\/sign\? url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10086/10086.cookie.js
+;^http:\/\/wx.10086.cn\/website\/taskCenter\/index\? url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10086/10086.cookie.js
+;^http:\/\/wx.10086.cn\/website\/taskCenter\/sign\? url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10086/10086.cookie.js
 # 猫咪音乐网
-https:\/\/www.maomicd.com\/plugin.php\?id=k_misign:sign&operation=qiandao url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/maomicd/maomicd.cookie.js
+https:\/\/www.maomicd.com\/plugin.php\?id=k_misign:sign&operation=qiandao url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/maomicd/maomicd.cookie.js
 # 美团外卖
-^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/entry url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js
-^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/doaction url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js
+^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/entry url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js
+^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/doaction url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js
 # 美团
-^https:\/\/i.meituan.com\/evolve\/signin\/signpost\/ url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/meituan/meituan.cookie.js
+^https:\/\/i.meituan.com\/evolve\/signin\/signpost\/ url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/meituan/meituan.cookie.js
 # 时光相册
-^https:\/\/api.everphoto.cn\/users\/self\/checkin\/v2 url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/everphoto/everphoto.cookie.js
+^https:\/\/api.everphoto.cn\/users\/self\/checkin\/v2 url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/everphoto/everphoto.cookie.js
 # 百词斩
-;^https://group\.baicizhan\.com/group/rewards? url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bcz/bcz.cookie.js
+;^https://group\.baicizhan\.com/group/rewards? url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bcz/bcz.cookie.js
 # 叮咚买菜
-# ^https:\/\/maicai.api.ddxq.mobi\/point\/home url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mcdd/mcdd.cookie.js
+# ^https:\/\/maicai.api.ddxq.mobi\/point\/home url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mcdd/mcdd.cookie.js
 # 分期乐
-;^https://pm\.m\.fenqile\.com/route0014/star/sign/sign.json url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/fenqile/fenqile.cookie.js
-;^https:\/\/pm\.m\.fenqile\.com/route0014\/app\/tab\/privilege\/convertTaskReward.json url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/fenqile/fenqile.cookie.js
+;^https://pm\.m\.fenqile\.com/route0014/star/sign/sign.json url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/fenqile/fenqile.cookie.js
+;^https:\/\/pm\.m\.fenqile\.com/route0014\/app\/tab\/privilege\/convertTaskReward.json url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/fenqile/fenqile.cookie.js
 #樊登读书
-^https://api\.dushu\.io/CheckIn url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/fandeng/fandeng.cookie.js
+^https://api\.dushu\.io/CheckIn url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/fandeng/fandeng.cookie.js
 #全民K歌
-^https://node\.kg\.qq\.com/webapp/proxy? url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qmkg/qmkg.cookie.js
+^https://node\.kg\.qq\.com/webapp/proxy? url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qmkg/qmkg.cookie.js
 #蔚来
-^https:\/\/app\.nio\.com\/api\/1\/app\/daily_checkin url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/nio/nio.cookie.js
+^https:\/\/app\.nio\.com\/api\/1\/app\/daily_checkin url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/nio/nio.cookie.js
 #合创
-^https:\/\/wxprdapplet\.gac-nio\.com\/community\/userSignIn\/simpleAuth\/front\/v3\.1\.3\.5\/signV2$ url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/hycan/hycan.cookie.js
+^https:\/\/wxprdapplet\.gac-nio\.com\/community\/userSignIn\/simpleAuth\/front\/v3\.1\.3\.5\/signV2$ url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/hycan/hycan.cookie.js
 #京东到家
-^https:\/\/daojia.jd.com/client(.*?)functionId=signin(.*?)userSigninNew url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/jddj/jddj.cookie.js
+^https:\/\/daojia.jd.com/client(.*?)functionId=signin(.*?)userSigninNew url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/jddj/jddj.cookie.js
 #网易考拉
-^https:\/\/m-bean\.kaola\.com/m/point/sign\.html url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wykl/wykl.cookie.js
+^https:\/\/m-bean\.kaola\.com/m/point/sign\.html url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wykl/wykl.cookie.js
 # WPS
-^https:\/\/zt.wps.cn\/2018\/docer_check_in\/api\/act_list url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wps/wps.cookie.js
+^https:\/\/zt.wps.cn\/2018\/docer_check_in\/api\/act_list url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wps/wps.cookie.js
 #智行火车
-^https:\/\/m\.ctrip\.com/restapi/soa2/14593/json/attendanceDay? url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zxhc/zxhc.cookie.js
+^https:\/\/m\.ctrip\.com/restapi/soa2/14593/json/attendanceDay? url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zxhc/zxhc.cookie.js
 # 苏宁易购
-^https:\/\/passport.suning.com\/ids\/login$ url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/suning/suning.cookie.js
-^https:\/\/luckman.suning.com\/luck-web\/sign\/api\/clock_sign.do url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/suning/suning.cookie.js
-^https:\/\/sign.suning.com\/sign-web\/m\/promotion\/sign\/doSign.do url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/suning/suning.cookie.js
-^https:\/\/gameapi.suning.com\/sngame-web\/(api\/signin\/private\/customerSignOperation.do|gateway\/api\/queryPrize.do) url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/suning/suning.cookie.js
+^https:\/\/passport.suning.com\/ids\/login$ url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/suning/suning.cookie.js
+^https:\/\/luckman.suning.com\/luck-web\/sign\/api\/clock_sign.do url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/suning/suning.cookie.js
+^https:\/\/sign.suning.com\/sign-web\/m\/promotion\/sign\/doSign.do url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/suning/suning.cookie.js
+^https:\/\/gameapi.suning.com\/sngame-web\/(api\/signin\/private\/customerSignOperation.do|gateway\/api\/queryPrize.do) url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/suning/suning.cookie.js
 # 豆瓣时间
-;^https:\/\/fro\.douban\.com\/api\/v2\/niffler\/check_in\/status url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/dbsj/dbsj.cookie.js
+;^https:\/\/fro\.douban\.com\/api\/v2\/niffler\/check_in\/status url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/dbsj/dbsj.cookie.js
 
 
 

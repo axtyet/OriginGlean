@@ -19,6 +19,6 @@ http:
 
 script-providers:
   "SNOW-Ai写真  +  EPIK AI 两个软件_8":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/snow.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/snow.js
     interval: 86400
 

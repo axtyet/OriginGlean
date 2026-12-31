@@ -7,8 +7,8 @@
 api.wfdata.club
 
 [Script]
-Rewrite: feng = type=http-request,pattern=^https?:\/\/api.wfdata.club\/v1\/auth\/signin,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/feng/feng.cookie.js,requires-body=true
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/feng/feng.js
+Rewrite: feng = type=http-request,pattern=^https?:\/\/api.wfdata.club\/v1\/auth\/signin,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/feng/feng.cookie.js,requires-body=true
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/feng/feng.js
 ```
 
 ## 配置 (QuanX)
@@ -18,10 +18,10 @@ cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminou
 api.wfdata.club
 
 [rewrite_local]
-^https?:\/\/api.wfdata.club\/v1\/auth\/signin url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/feng/feng.cookie.js
+^https?:\/\/api.wfdata.club\/v1\/auth\/signin url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/feng/feng.cookie.js
 
 [task_local]
-1 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/feng/feng.js
+1 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/feng/feng.js
 ```
 
 ## 配置 (Loon)
@@ -31,10 +31,10 @@ api.wfdata.club
 api.wfdata.club
 
 [rewrite_local]
-http-request ^https?:\/\/api.wfdata.club\/v1\/auth\/signin script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/feng/feng.cookie.js, requires-body=true, tag=Rewrite: feng
+http-request ^https?:\/\/api.wfdata.club\/v1\/auth\/signin script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/feng/feng.cookie.js, requires-body=true, tag=Rewrite: feng
 
 [task_local]
-cron "1 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/feng/feng.js
+cron "1 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/feng/feng.js
 ```
 
 ## 说明

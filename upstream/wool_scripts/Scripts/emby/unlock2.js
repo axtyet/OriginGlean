@@ -3,7 +3,7 @@
 2020-12-20
 
 [rewrite_local]
-^https?:\/\/mb3admin\.com\/admin\/service(\/registration\/validateDevice|\/appstore\/register|\/registration\/validate|\/registration\/getStatus|\/supporter\/retrievekey) url script-echo-response https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/emby/unlock2.js
+^https?:\/\/mb3admin\.com\/admin\/service(\/registration\/validateDevice|\/appstore\/register|\/registration\/validate|\/registration\/getStatus|\/supporter\/retrievekey) url script-echo-response https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/emby/unlock2.js
 
 [mitm]
 hostname = mb3admin.com

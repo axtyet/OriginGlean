@@ -9,7 +9,7 @@
 
 [rewrite_local]
 
-^https?:\/\/book\.wetapapp\.com url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/WeiShangBiJi.js
+^https?:\/\/book\.wetapapp\.com url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/WeiShangBiJi.js
 
 [mitm]
 

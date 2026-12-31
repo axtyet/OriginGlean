@@ -2,8 +2,8 @@
 #!desc=某些APP要清除缓存或者重新安装拦截广告才会生效！
 #!author=奶思
 #!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/smzdm.png
-#!raw-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/plugin/split/partS/SMZDM.lpx
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/smzdm.png
+#!raw-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/plugin/split/partS/SMZDM.lpx
 #!tg-channel=https://t.me/inaisi
 #!date=2026-11-11 21:17:23
 #############################################
@@ -33,20 +33,20 @@ request if ${url} ~= /^https?:\/\/haojia\.m\.smzdm\.com\/detail_modul\/other_mod
 
 
 [Script]
-response if ${url} ~= /^https?:\/\/haojia\.m\.smzdm\.com\/detail_modul\/user_related_modul\?/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js") with enable=${smzdm_enable}, tag="什么值得买去广告", timeout=60, requires_body=true
-response if ${url} ~= /^https?:\/\/haojia-api\.smzdm\.com\/ranking_list\/articles\?/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js") with enable=${smzdm_enable}, tag="什么值得买去广告", timeout=60, requires_body=true
-response if ${url} ~= /^https?:\/\/s-api\.smzdm\.com\/sou\/filter\/tags\/hot_tags\?/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js") with enable=${smzdm_enable}, tag="什么值得买去广告", timeout=60, requires_body=true
-response if ${url} ~= /^https?:\/\/s-api\.smzdm\.com\/sou\/list_v10\?/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js") with enable=${smzdm_enable}, tag="什么值得买去广告", timeout=60, requires_body=true
-response if ${url} ~= /^https?:\/\/user-api\.smzdm\.com\/vip\/creator_user_center/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js") with enable=${smzdm_enable}, tag="什么值得买去广告", timeout=60, requires_body=true
-response if ${url} ~= /^https?:\/\/user-api\.smzdm\.com\/vip$/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="什么值得买去广告", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/haojia\.m\.smzdm\.com\/detail_modul\/user_related_modul\?/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js") with enable=${smzdm_enable}, tag="什么值得买去广告", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/haojia-api\.smzdm\.com\/ranking_list\/articles\?/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js") with enable=${smzdm_enable}, tag="什么值得买去广告", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/s-api\.smzdm\.com\/sou\/filter\/tags\/hot_tags\?/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js") with enable=${smzdm_enable}, tag="什么值得买去广告", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/s-api\.smzdm\.com\/sou\/list_v10\?/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js") with enable=${smzdm_enable}, tag="什么值得买去广告", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/user-api\.smzdm\.com\/vip\/creator_user_center/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js") with enable=${smzdm_enable}, tag="什么值得买去广告", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/user-api\.smzdm\.com\/vip$/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="什么值得买去广告", timeout=60, requires_body=true
 # 感谢【怎么肥事】分享
-response if ${url} ~= /^https?:\/\/app-api\.smzdm\.com\/util\/loading/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
-response if ${url} ~= /^https?:\/\/app-api\.smzdm\.com\/util\/update/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
-response if ${url} ~= /^https?:\/\/user-api\.smzdm\.com\/vip\/bottom_card_list/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
-response if ${url} ~= /^https?:\/\/haojia-api\.smzdm\.com\/home\/list/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
-response if ${url} ~= /^https?:\/\/homepage-api\.smzdm\.com\/v3\/home/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
-response if ${url} ~= /^https?:\/\/article-api\.smzdm\.com\/publish\/get_bubble/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
-response if ${url} ~= /^https?:\/\/qianbao\.smzdm\.com\/v\d\/app\/home/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/app-api\.smzdm\.com\/util\/loading/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/app-api\.smzdm\.com\/util\/update/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/user-api\.smzdm\.com\/vip\/bottom_card_list/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/haojia-api\.smzdm\.com\/home\/list/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/homepage-api\.smzdm\.com\/v3\/home/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/article-api\.smzdm\.com\/publish\/get_bubble/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/qianbao\.smzdm\.com\/v\d\/app\/home/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js") with enable=${smzdm_enable}, tag="Smzdm", timeout=60, requires_body=true
 
 
 

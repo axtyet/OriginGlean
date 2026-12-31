@@ -1,5 +1,5 @@
 /*
-脚本引用https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/spotify-json.js
+脚本引用https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/spotify-json.js
 */
 // 2023-10-05 21:49:42
 console.log(`spotify-json-2023.06.13`);

@@ -2,7 +2,7 @@
 口语轻松学
 [rewrite_local]
 
-https://api.qsongxue.com/user/memberData url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/kyqsx.js
+https://api.qsongxue.com/user/memberData url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/kyqsx.js
 
 [mitm]
 hostname = api.qsongxue.com

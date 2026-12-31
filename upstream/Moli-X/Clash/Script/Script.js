@@ -80,19 +80,19 @@ function overwriteRules(params) {
         openai: {
             type: "http",
             behavior: "classical",
-            url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/OpenAI/OpenAI.yaml",
+            url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/OpenAI/OpenAI.yaml",
             path: "./ruleset/custom/openai.yaml"
         },
         claude: {
             type: "http",
             behavior: "classical",
-            url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Claude/Claude.yaml",
+            url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Claude/Claude.yaml",
             path: "./ruleset/custom/Claude.yaml"
         },
         spotify: {
             type: "http",
             behavior: "classical",
-            url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Spotify/Spotify.yaml",
+            url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Spotify/Spotify.yaml",
             path: "./ruleset/custom/Spotify.yaml"
         },
         telegramcidr: {

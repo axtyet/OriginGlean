@@ -1,6 +1,6 @@
 # Egern自用配置
 # 注意事项: 以下内容中，带“#”开头的行都是注释，去掉注释符号该行才有效
-# 文件地址：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Egern/config/Egern_iOS.yaml
+# 文件地址：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Egern/config/Egern_iOS.yaml
 # 发布频道：https://t.me/inaisi
 # 更新时间: 2026-06-16 20:00:00
 # 配置作者: 奶思
@@ -62,7 +62,7 @@ policy_groups:
     - 台湾节点
     - 韩国节点
     flatten: false
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/flag/CN_02.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/flag/CN_02.png
     hidden: false
 - select:
     name: 兜底策略
@@ -74,14 +74,14 @@ policy_groups:
     - 台湾节点
     - DIRECT
     flatten: false
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Egern_00.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Egern_00.png
     hidden: false
 - auto_test:
     name: 代理节点
     policies:
     - 我的机场
     flatten: true
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Proxy.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Proxy.png
     hidden: false
 - select:
     name: 电报消息
@@ -90,7 +90,7 @@ policy_groups:
     - 狮城节点
     - 香港节点
     flatten: false
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Telegram_01.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Telegram_01.png
     hidden: false
 - select:
     name: 微信消息
@@ -101,7 +101,7 @@ policy_groups:
     - 狮城节点
     - 美国节点
     flatten: false
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/wechat.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/wechat.png
     hidden: false
 - select:
     name: 微博服务
@@ -114,7 +114,7 @@ policy_groups:
     - 美国节点
     - DIRECT
     flatten: false
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Weibo-01.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Weibo-01.png
     hidden: false
 - select:
     name: 大陆抖音
@@ -126,7 +126,7 @@ policy_groups:
     - 美国节点
     - DIRECT
     flatten: false
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Tiktok_09.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Tiktok_09.png
     hidden: false
 - select:
     name: 海外抖音
@@ -138,7 +138,7 @@ policy_groups:
     - 狮城节点
     - 美国节点
     flatten: false
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Tiktok_06.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Tiktok_06.png
     hidden: false
 - select:
     name: 人工智能
@@ -150,7 +150,7 @@ policy_groups:
     - 狮城节点
     - 香港节点
     flatten: false
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/ChatGPT7.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/ChatGPT7.png
     hidden: false
 - select:
     name: 苹果服务
@@ -160,7 +160,7 @@ policy_groups:
     - 狮城节点
     - 美国节点
     flatten: false
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Apple_02.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Apple_02.png
     hidden: false
 - select:
     name: 谷歌服务
@@ -172,7 +172,7 @@ policy_groups:
     - 韩国节点
     - 狮城节点
     flatten: false
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Google.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Google.png
     hidden: false
 - select:
     name: 油管视频
@@ -184,7 +184,7 @@ policy_groups:
     - 狮城节点
     - 美国节点
     flatten: false
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/YouTube_01.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/YouTube_01.png
     hidden: false
 - smart:
     name: 香港节点
@@ -192,7 +192,7 @@ policy_groups:
     - 代理节点
     flatten: true
     filter: (?i)🇭🇰|香港|(\b(HK|Hong)\b)
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/flag/HK_03.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/flag/HK_03.png
     hidden: false
 - smart:
     name: 台湾节点
@@ -200,7 +200,7 @@ policy_groups:
     - 代理节点
     flatten: true
     filter: (?i)🇨🇳|🇹🇼|台湾|(\b(TW|Tai|Taiwan)\b)
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/flag/TW_02.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/flag/TW_02.png
     hidden: false
 - smart:
     name: 狮城节点
@@ -208,7 +208,7 @@ policy_groups:
     - 代理节点
     flatten: true
     filter: (?i)🇸🇬|新加坡|狮|(\b(SG|Singapore)\b)
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/flag/SG_02.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/flag/SG_02.png
     hidden: false
 - smart:
     name: 美国节点
@@ -216,7 +216,7 @@ policy_groups:
     - 代理节点
     flatten: true
     filter: (?i)🇺🇸|美国|洛杉矶|圣何塞|(\b(US|United States)\b)
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/flag/US_02.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/flag/US_02.png
     hidden: false
 - smart:
     name: 日本节点
@@ -224,7 +224,7 @@ policy_groups:
     - 代理节点
     flatten: true
     filter: (?i)🇯🇵|日本|东京|(\b(JP|Japan)\b)
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/flag/JP_02.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/flag/JP_02.png
     hidden: false
 - smart:
     name: 韩国节点
@@ -232,14 +232,14 @@ policy_groups:
     - 代理节点
     flatten: true
     filter: (?i)🇰🇷|韩国|首尔|(\b(KR|Korea)\b)
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/flag/KR_02.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/flag/KR_02.png
     hidden: false
 - external:
     name: 我的机场
     type: auto_test
     urls:
     - https://sub.store/download/local
-    icon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/SubStore.png
+    icon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/SubStore.png
     hidden: false
 rules:
 - domain_suffix:
@@ -252,123 +252,123 @@ rules:
     disabled: false
 - rule_set:
     name: AI分流合集@奶思
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/AI.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/AI.list
     policy: 人工智能
     disabled: false
 - rule_set:
     name: 抖音IP@奶思
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/Douyin.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/Douyin.list
     policy: 大陆抖音
     disabled: false
 - rule_set:
     name: 小红书IP@奶思
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/RedBook.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/RedBook.list
     policy: 狮城节点
     disabled: false
 - rule_set:
     name: 快手IP@奶思
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/KuaiShou.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/KuaiShou.list
     policy: 狮城节点
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/WeChat/WeChat.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/WeChat/WeChat.list
     policy: 微信消息
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/Weibo/Weibo.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/Weibo/Weibo.list
     policy: 微博服务
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/BiliBili/BiliBili.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/BiliBili/BiliBili.list
     policy: 香港节点
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/Soul.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/Soul.list
     policy: 台湾节点
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/TikTok/TikTok.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/TikTok/TikTok.list
     policy: 海外抖音
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/Telegram/Telegram.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/Telegram/Telegram.list
     policy: 电报消息
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/TestFlight/TestFlight.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/TestFlight/TestFlight.list
     policy: 苹果服务
     disabled: false
 - rule_set:
     name: Apple合集
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/AppleAll.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/AppleAll.list
     policy: 苹果服务
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/Spotify/Spotify.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/Spotify/Spotify.list
     policy: 狮城节点
     disabled: false
 - rule_set:
     name: Twitter
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/Twitter.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/Twitter.list
     policy: 美国节点
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/YouTube/YouTube.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/YouTube/YouTube.list
     policy: 油管视频
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/GoogleVoice/GoogleVoice.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/GoogleVoice/GoogleVoice.list
     policy: 美国节点
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/Google/Google.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/Google/Google.list
     policy: 谷歌服务
     disabled: false
 - rule_set:
     name: Facebook
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/Facebook.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/Facebook.list
     policy: 香港节点
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/Line/Line.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/Line/Line.list
     policy: 香港节点
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/KakaoTalk/KakaoTalk.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/KakaoTalk/KakaoTalk.list
     policy: 台湾节点
     disabled: false
 - rule_set:
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/Talkatone.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/Talkatone.list
     policy: 美国自建
     disabled: false
 - rule_set:
     name: LinkedIn@bm7
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/LinkedIn/LinkedIn.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/LinkedIn/LinkedIn.list
     policy: 美国节点
     disabled: false
 - rule_set:
     name: GitHub@bm7
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/GitHub/GitHub.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/GitHub/GitHub.list
     policy: 兜底策略
     disabled: false
 - rule_set:
     name: 欧易分流@奶思
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/OKX.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/OKX.list
     policy: 美国节点
     disabled: false
 - rule_set:
     name: 币安分流@奶思
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/Binance.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/Binance.list
     policy: 美国节点
     disabled: false
 - rule_set:
     name: LAN@奶思
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/LAN.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/LAN.list
     policy: 大陆网址
     disabled: false
 - rule_set:
     name: GeoIP_CN@奶思
-    match: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/GeoIP_CN.list
+    match: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/GeoIP_CN.list
     policy: 大陆网址
     disabled: false
 - default:
@@ -417,12 +417,12 @@ mitm:
     - github.com
 modules:
 - name: 广告拦截&净化合集
-  url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Surge/module/blockAds.module
+  url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Surge/module/blockAds.module
   enabled: true
-- url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Surge/module/RedditTranslation.module
+- url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Surge/module/RedditTranslation.module
   enabled: true
 - name: 获取cookie&token合集
-  url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Surge/module/cookies.module
+  url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Surge/module/cookies.module
   enabled: false
 - url: http://script.hub/file/_start_/https://raw.githubusercontent.com/Tartarus2014/Loon-Script/refs/heads/master/Plugin/skip-proxy.lpx/_end_/skip-proxy.sgmodule?type=loon-plugin&target=surge-module&del=true&jqEnabled=true
   enabled: true
@@ -433,7 +433,7 @@ modules:
   url: https://raw.githubusercontent.com/sub-store-org/Sub-Store/refs/heads/master/config/Egern.yaml
   enabled: true
 - name: BoxJs
-  url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule
+  url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule
   enabled: true
 - name: 节假日信息
   url: https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Timecard/Moore/Timecard.sgmodule

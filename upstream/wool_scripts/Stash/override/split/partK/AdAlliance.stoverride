@@ -11,7 +11,7 @@ category: |-
 homepage: |-
   https://github.com/fmz200/wool_scripts
 raw-url: |-
-  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Surge/module/split/partK/AdAlliance.sgmodule
+  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Surge/module/split/partK/AdAlliance.sgmodule
 tg-channel: |-
   https://t.me/inaisi
 date: |-
@@ -33,6 +33,6 @@ http:
 
 script-providers:
   "快手联盟,优量汇,穿山甲「广告联盟」_11":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/adsense.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/adsense.js
     interval: 86400
 

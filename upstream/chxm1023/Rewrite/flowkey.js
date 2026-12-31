@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/graphql\.flowkey\.com\.cn\/graphql url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/flowkey.js
+^https?:\/\/graphql\.flowkey\.com\.cn\/graphql url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/flowkey.js
 
 [mitm]
 hostname = graphql.flowkey.com.cn

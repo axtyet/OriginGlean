@@ -46,27 +46,27 @@ AdGuard DNS Filter 规则！！
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter.yaml
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter.yaml
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter_Classical.yaml
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter_Classical.yaml
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter_Domain.txt
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter_Domain.txt
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter.yaml
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter.yaml
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter_Classical.yaml
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter_Classical.yaml
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter_Domain.txt
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter_Domain.txt
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter_Classical.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter_Classical.yaml
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter_Domain.txt
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/AdGuardSDNSFilter/AdGuardSDNSFilter_Domain.txt
 
 **RELEASE分支 (不定时更新)**
 

@@ -20,9 +20,9 @@ out_fname2='./rtmp/OutsideTmp.list'
 
 def download():
     DATA_URL='https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Outside.list'
-    DATA_URL2='https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/Global/Global.list'
-    DATA_URL3='https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/Proxy/Proxy.list'
-    DATA_URL4='https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/Telegram/Telegram.list'
+    DATA_URL2='https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/Global/Global.list'
+    DATA_URL3='https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/Proxy/Proxy.list'
+    DATA_URL4='https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/Telegram/Telegram.list'
     if os.path.exists(in_fname):
         os.remove(in_fname)
         print("Outside.list临时文件存在，已执行删除")

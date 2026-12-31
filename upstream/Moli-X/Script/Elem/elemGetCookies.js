@@ -12,8 +12,8 @@
 h5.ele.me
 
 [Script]
-http-request ^https:\/\/h5\.ele\.me\/restapi\/eus\/v\d\/current_user$ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Elem/elemGetCookies.js
-cron "0 5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Elem/elemSign.js
+http-request ^https:\/\/h5\.ele\.me\/restapi\/eus\/v\d\/current_user$ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Elem/elemGetCookies.js
+cron "0 5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Elem/elemSign.js
 ```
 
 ## 配置 (QuanX)
@@ -24,13 +24,13 @@ h5.ele.me
 
 [rewrite_local]
 
-^https:\/\/h5\.ele\.me\/restapi\/eus\/v\d\/current_user$ url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Elem/elemGetCookies.js
+^https:\/\/h5\.ele\.me\/restapi\/eus\/v\d\/current_user$ url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Elem/elemGetCookies.js
 
 
 
 
 [task_local]
-5 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Elem/elemSign.js
+5 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Elem/elemSign.js
 ```
 
 ## 说明

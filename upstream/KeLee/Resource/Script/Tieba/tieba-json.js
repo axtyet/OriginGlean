@@ -1,5 +1,5 @@
 /*
-脚本引用 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/tieba-json.js
+脚本引用 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/tieba-json.js
 */
 const url = $request.url;
 const method = $request.method;

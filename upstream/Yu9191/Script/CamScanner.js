@@ -8,7 +8,7 @@
 
 [rewrite_local]
 
-^https:\/\/.*\.(intsig\.net|camscanner\.com) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/CamScanner.js
+^https:\/\/.*\.(intsig\.net|camscanner\.com) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/CamScanner.js
 
 [mitm]
 

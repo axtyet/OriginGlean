@@ -4,7 +4,7 @@
 3. 将`APPID`填写到插件的`Appid`项；
 4. 将`密钥`填写到插件的`SecretKey`项。
 
-<a href="[https://t.me/GodMoliibot](https://www.nsloon.com/openloon/import?plugin=https://github.com/Moli-X/Resources/edit/main/Loon/Spotify/Spotify_Lyrics.plugin)"><img src="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Other/Spotify-1.png" width="70%" height="70%"></a>
+<a href="[https://t.me/GodMoliibot](https://www.nsloon.com/openloon/import?plugin=https://github.com/Moli-X/Resources/edit/main/Loon/Spotify/Spotify_Lyrics.plugin)"><img src="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Other/Spotify-1.png" width="70%" height="70%"></a>
 
 ### 翻译接口版本说明
 1. 百度翻译接口有标准版和高级版，建议申请高级版；

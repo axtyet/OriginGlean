@@ -1,4 +1,4 @@
-// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/AlohaVPNbrowser.js
+// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/AlohaVPNbrowser.js
 // Surge/Shadowrocket 模块地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Surge/AlohaVPNbrowser.sgmodule
 // Loon 插件地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Loon/AlohaVPNbrowser.plugin
 // Stash 覆写地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Stash/AlohaVPNbrowser.stoverride
@@ -11,7 +11,7 @@
 使用声明： 仅供个人参考学习交流，勿用于其它用途
 
 [rewrite_local]
-https://api.alohaprofile.com/v1/profile_info url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/AlohaVPNbrowser.js
+https://api.alohaprofile.com/v1/profile_info url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/AlohaVPNbrowser.js
 
 [mitm]
 hostname = api.alohaprofile.com

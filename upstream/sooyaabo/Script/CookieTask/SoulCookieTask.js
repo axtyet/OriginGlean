@@ -9,7 +9,7 @@
 ^https:\/\/increase-openapi\.soulapp\.cn\/increase\/sign\/userSign url script-request-header https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/SoulSing.js
 
 [task_local]
-50 9 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/SoulSing.js, tag=Soul金币签到, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Soul.png, enabled=true
+50 9 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/SoulSing.js, tag=Soul金币签到, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Soul.png, enabled=true
 
 [MITM]
 hostname = increase-openapi.soulapp.cn

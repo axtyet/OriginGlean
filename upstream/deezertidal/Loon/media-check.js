@@ -1,6 +1,6 @@
 /**
  * Thanks to & modified from 
- * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/streaming-ui-check.js
+ * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/streaming-ui-check.js
  * 
  * 脚本功能：检查节点是否支持以下流媒体服务：NetFlix、Disney、YouTuBe、Dazn、Param
  * For Loon 373+ Only, 小于373版本会有bug

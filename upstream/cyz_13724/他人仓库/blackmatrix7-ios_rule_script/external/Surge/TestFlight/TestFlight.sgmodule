@@ -14,6 +14,6 @@ skip-proxy = %APPEND% iosapps.itunes.apple.com
 
 
 [Script]
-TestFlight_下载修正 = type=http-request,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/source/javascript/94e30f41890b0534a28ac4e45edb8c76.js,pattern="^https?:\/\/testflight\.apple\.com\/v\d\/accounts\/.+?\/install$",requires-body=1,argument="\d+-\d+,\d+->143441-19,29"
+TestFlight_下载修正 = type=http-request,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/source/javascript/94e30f41890b0534a28ac4e45edb8c76.js,pattern="^https?:\/\/testflight\.apple\.com\/v\d\/accounts\/.+?\/install$",requires-body=1,argument="\d+-\d+,\d+->143441-19,29"
 [MITM]
 hostname = %APPEND% testflight.apple.com

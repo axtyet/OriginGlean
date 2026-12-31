@@ -91,7 +91,7 @@ function mockGuestSafeBody(method) {
 // ---------- 业务净化表 ----------
 const HEAD = IS_SURGE
   ? "https://web.xinyifm.cn/oss/xc-app-assets/xc_pure_head.gif"
-  : "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Hey-sayiwanna/Xiaocan/head.gif"; // 750x150 纯色 #ff1633
+  : "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Hey-sayiwanna/Xiaocan/head.gif"; // 750x150 纯色 #ff1633
 const HEAD_W = 750, HEAD_H = 150, HEAD_COLOR = "#ff1633";
 const DEFAULT_JG = "美团红包/淘宝红包/京东红包";
 

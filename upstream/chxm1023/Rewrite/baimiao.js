@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/baimiao\.uzero\.cn\/api\/.+\/(appLaunchWithUser|getAnnouncement|checkLoginClient) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/baimiao.js
+^https?:\/\/baimiao\.uzero\.cn\/api\/.+\/(appLaunchWithUser|getAnnouncement|checkLoginClient) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/baimiao.js
 
 [mitm]
 hostname = baimiao.uzero.cn
@@ -26,13 +26,13 @@ const Data = {"id":102366,"boughtType":"new","createdTime":1555777247,"levelSeq"
 if(user.test($request.url)){
   ddm.value = {
     ...ddm.value,
-    "largeAvatar" : "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/ddm.png",
+    "largeAvatar" : "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/ddm.png",
     "nickname" : "叮当猫の分享频道",
-    "smallAvatar" : "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/ddm.png",
+    "smallAvatar" : "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/ddm.png",
     "vips" : [Data],
     "id" : 45038072,
-    "mediumAvatar" : "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/ddm.png",
-    "avatar" : "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/ddm.png",
+    "mediumAvatar" : "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/ddm.png",
+    "avatar" : "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/ddm.png",
     "vip" : Data
   };
   ddm.value.bindings = [{

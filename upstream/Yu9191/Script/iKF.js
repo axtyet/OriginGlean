@@ -4,7 +4,7 @@ iKF去广告
 
 [rewrite_local]
 
-^https:\/\/app\.ikeepfun\.com\/(discover\/digestList|adv\/startPage) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/iKF.js
+^https:\/\/app\.ikeepfun\.com\/(discover\/digestList|adv\/startPage) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/iKF.js
 
 [mitm] 
 

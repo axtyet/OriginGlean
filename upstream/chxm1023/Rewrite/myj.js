@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/ink\.timerecord\.cn\/apis\/app\/trace\/get.*UserInfo url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/myj.js
+^https?:\/\/ink\.timerecord\.cn\/apis\/app\/trace\/get.*UserInfo url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/myj.js
 
 [mitm]
 hostname = ink.timerecord.cn

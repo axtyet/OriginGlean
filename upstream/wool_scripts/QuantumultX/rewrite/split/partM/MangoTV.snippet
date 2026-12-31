@@ -2,8 +2,8 @@
 #!desc=某些APP要清除缓存或者重新安装拦截广告才会生效！
 #!author=奶思
 #!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/MangoTV.png
-#!raw-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/rewrite/split/partM/MangoTV.snippet
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/MangoTV.png
+#!raw-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/rewrite/split/partM/MangoTV.snippet
 #!tg-group=https://t.me/QuantumultXCommunity
 #!date=2026-11-11 21:17:23
 #############################################
@@ -48,19 +48,19 @@ host-suffix, da.mgtv.com, reject
 # 播放器界面
 ^https?:\/\/hb-boom\.api\.mgtv\.com\/release\/pullReleaseInfo url reject-dict
 # 我的页面
-^https?:\/\/me\.bz\.mgtv\.com\/v3\/module\/list\? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js
+^https?:\/\/me\.bz\.mgtv\.com\/v3\/module\/list\? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js
 # 首页信息流,顶部tab
-^https?:\/\/mob-st\.bz\.mgtv\.com\/odin\/c1\/channel\/index\? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js
-^https?:\/\/dc2?\.bz\.mgtv\.com\/dynamic\/v1\/channel\/(index|vrsList)\/\w url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js
+^https?:\/\/mob-st\.bz\.mgtv\.com\/odin\/c1\/channel\/index\? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js
+^https?:\/\/dc2?\.bz\.mgtv\.com\/dynamic\/v1\/channel\/(index|vrsList)\/\w url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js
 # 底部tab
-^https?:\/\/mobile\.api\.mgtv\.com\/mobile\/config\? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js
+^https?:\/\/mobile\.api\.mgtv\.com\/mobile\/config\? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js
 # 升级弹窗
 ^https?:\/\/mobile\.api\.mgtv\.com\/v2\/mobile\/checkUpdate\? url reject-dict
 # 播放详情页
-^https?:\/\/mobile\.api\.mgtv\.com\/v10\/video\/info\? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js
-^https?:\/\/mobile-thor\.api\.mgtv\.com\/v1\/vod\/info\? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js
+^https?:\/\/mobile\.api\.mgtv\.com\/v10\/video\/info\? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js
+^https?:\/\/mobile-thor\.api\.mgtv\.com\/v1\/vod\/info\? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js
 # 搜索框填充词
 ^https?:\/\/mobileso\.bz\.mgtv\.com\/spotlight\/search\/v1\? url reject-dict
-^https?:\/\/mobileso\.bz\.mgtv\.com\/mobile\/recommend\/v2\? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js
+^https?:\/\/mobileso\.bz\.mgtv\.com\/mobile\/recommend\/v2\? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js
 
 hostname = *.mgtv.com

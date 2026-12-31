@@ -1,4 +1,4 @@
-// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/Al Photo Generator.js
+// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/Al Photo Generator.js
 // Surge/Shadowrocket 模块地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Surge/Al Photo Generator.sgmodule
 // Loon 插件地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Loon/Al Photo Generator.plugin
 // Stash 覆写地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Stash/Al Photo Generator.stoverride
@@ -11,7 +11,7 @@
 使用声明： 仅供个人参考学习交流，勿用于其它用途
 
 [rewrite_local]
-^https:\/\/iap\.etm\.tech\/receipts url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/Al Photo Generator.js
+^https:\/\/iap\.etm\.tech\/receipts url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/Al Photo Generator.js
 
 [mitm]
 hostname = hostname = iap.etm.tech

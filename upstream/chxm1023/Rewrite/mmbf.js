@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/www\.luyaolab\.cn\/api\/investment\/user\/info url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/mmbf.js
+^https?:\/\/www\.luyaolab\.cn\/api\/investment\/user\/info url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/mmbf.js
 
 [mitm]
 hostname = www.luyaolab.cn

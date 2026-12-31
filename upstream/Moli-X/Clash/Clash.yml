@@ -1,5 +1,5 @@
 #Clash莫离配置
-#配置地址：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Clash.yml
+#配置地址：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Clash.yml
 # GitHub仓库地址：https://github.com/Moli-X  发现BUG请反馈: @GodMoliibot  
 # 相关频道: https://t.me/QuantX  
 # 相关群组：https://t.me/Skill_XX
@@ -227,7 +227,7 @@ rule-providers:
     type: http
     behavior: classical
     path: ./RuleSet/Direct.yaml
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Direct/Direct.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Direct/Direct.yaml
     interval: 86400
 
 
@@ -235,7 +235,7 @@ rule-providers:
     type: http
     behavior: classical
     path: ./RuleSet/Lan.yaml
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Lan/Lan.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Lan/Lan.yaml
     interval: 86400
 
   Unbreak:
@@ -249,28 +249,28 @@ rule-providers:
     type: http
     behavior: classical
     path: ./RuleSet/OpenAI.yaml
-    url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/OpenAI.yaml"
+    url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/OpenAI.yaml"
     interval: 86400
 
   Bing:
     type: http
     behavior: classical
     path: ./RuleSet/Bing.yaml
-    url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Bing.yaml"
+    url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Bing.yaml"
     interval: 86400
 
   Google:
     type: http
     behavior: classical
     path: ./RuleSet/Google.yaml
-    url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Google.yaml"
+    url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Google.yaml"
     interval: 86400
 
   Microsoft:
     type: http
     behavior: classical
     path: ./RuleSet/Microsoft.yaml
-    url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Microsoft.yaml"
+    url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Microsoft.yaml"
     interval: 86400 
 
   Github:
@@ -284,7 +284,7 @@ rule-providers:
     type: http
     behavior: classical
     path: ./RuleSet/Video.yaml
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Video.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Video.yaml
     interval: 86400
 
   Telegram:
@@ -305,14 +305,14 @@ rule-providers:
     type: http
     behavior: classical
     path: ./RuleSet/Discord.yaml
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Discord.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Discord.yaml
     interval: 86400
 
   Global:
     type: http
     behavior: classical
     path: ./RuleSet/Global.yaml
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Global.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Global.yaml
     interval: 86400
 
   China:
@@ -333,7 +333,7 @@ rule-providers:
     type: http
     behavior: classical
     path: ./RuleSet/Guard/Advertising.yaml
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Advertising/Advertising.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Advertising/Advertising.yaml
     interval: 86400
 
 
@@ -341,21 +341,21 @@ rule-providers:
     type: http
     behavior: classical
     path: ./RuleSet/Guard/Privacy.yaml
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Hijacking/Hijacking.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Hijacking/Hijacking.yaml
     interval: 86400
 
   HKlist:
     type: http
     behavior: classical
     path: ./RuleSet/HKlist.yaml
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/HKlist.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/HKlist.yaml
     interval: 86400
 
   Reject:
     type: http
     behavior: classical
     path: ./RuleSet/Reject.yaml
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Reject.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Reject.yaml
     interval: 86400
 
 

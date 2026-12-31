@@ -1,8 +1,8 @@
 /**********************************
 
 [rewrite_local]
-^https://cat-match\.easygame2021.com/sheep/v1/game/map(.*) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Sheep.js
-^https:\/\/.+\.easygame2021\.com\/.+ url script-response-body  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Sheep.js
+^https://cat-match\.easygame2021.com/sheep/v1/game/map(.*) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Sheep.js
+^https:\/\/.+\.easygame2021\.com\/.+ url script-response-body  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Sheep.js
 
 hostname = *.easygame2021.com
 **************************************/

@@ -3,10 +3,10 @@
 #!author=奶思
 #!category=奶思的模块
 #!homepage=https://github.com/fmz200/wool_scripts
-#!raw-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Shadowrocket/module/split/partX/BananaIsAFruit.srmodule
+#!raw-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Shadowrocket/module/split/partX/BananaIsAFruit.srmodule
 #!tg-channel=https://t.me/inaisi
 #!date=2026-11-11 21:17:23
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/BananaIsAFruit.png
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/BananaIsAFruit.png
 #############################################
 
 
@@ -14,7 +14,7 @@
 #!arguments-desc=xljnuiyivsuvgo_enable: xljnuiyivsuvgo_enable
 
 [Script]
-香蕉是一种水果 = type=http-response, pattern=^https?:\/\/.+?\.(pipi|fuli|xiang(jiao|xiang))apps\.com\/(ucp\/index|getGlobalData|(\/|)vod\/reqplay\/), script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/File/xjsp.js, requires-body=true, timeout=60
+香蕉是一种水果 = type=http-response, pattern=^https?:\/\/.+?\.(pipi|fuli|xiang(jiao|xiang))apps\.com\/(ucp\/index|getGlobalData|(\/|)vod\/reqplay\/), script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/File/xjsp.js, requires-body=true, timeout=60
 
 
 [MITM]

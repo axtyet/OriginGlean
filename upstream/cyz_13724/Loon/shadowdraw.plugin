@@ -13,4 +13,4 @@
 [MITM]
 hostname = api.revenuecat.com
 [Script]
-http-response ^https?:\/\/api\.revenuecat\.com\/v1\/(subscribers\/[^\/]+$|receipts$),script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/shadowdraw.js, requires-body=true, timeout=60, tag=ShadowDraw: Learn How to Draw（only iPad）
+http-response ^https?:\/\/api\.revenuecat\.com\/v1\/(subscribers\/[^\/]+$|receipts$),script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/shadowdraw.js, requires-body=true, timeout=60, tag=ShadowDraw: Learn How to Draw（only iPad）

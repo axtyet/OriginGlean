@@ -4,10 +4,10 @@
 下载地址：https://t.cn/A6oDCwJ6
 Script Origin：@ios151 
 Script author: @chxm1023
-特别说明：需要登录 这个js不能用就用https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/iTunes/xiaozujianhezi.js
+特别说明：需要登录 这个js不能用就用https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/iTunes/xiaozujianhezi.js
 
 [rewrite_local]
-^https:\/\/api\.widgetbox\.top\/v1\/users\/me url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/xzj.js
+^https:\/\/api\.widgetbox\.top\/v1\/users\/me url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/xzj.js
 [mitm]
 
 hostname = api.widgetbox.top

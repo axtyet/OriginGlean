@@ -4,7 +4,7 @@
  @date 2026-10-29 20:20:00
 
  定时任务
- 30 * * * * ? https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/TestFlight/AutoMonitorTF.js
+ 30 * * * * ? https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/TestFlight/AutoMonitorTF.js
 */
 
 const $ = new Env('监控TestFlight是否可加入');
@@ -111,7 +111,7 @@ function autoPost(appId, appName, appIdInfo) {
             const subMsg = appName || appId;
             await sendMsg(`[${subMsg}]可加入,点击此通知可直接跳转加入`, {
               "open-url": url,
-              "media-url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/TestFlight_01.png"
+              "media-url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/TestFlight_01.png"
             });
           }
           resolve();

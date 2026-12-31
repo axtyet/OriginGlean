@@ -3,8 +3,8 @@
  *
  * 🧭 配置
  * 【一】
- * Loon 使用插件：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/PersistentPolicy/persistent-policy.plugin
- * Surge 使用模块：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/PersistentPolicy/persistent-policy.sgmodule
+ * Loon 使用插件：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/PersistentPolicy/persistent-policy.plugin
+ * Surge 使用模块：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/PersistentPolicy/persistent-policy.sgmodule
  *
  * 【二】
  * 下载配套捷径：https://www.icloud.com/shortcuts/d7412ca47c5e4335a8308a99901cf0c4

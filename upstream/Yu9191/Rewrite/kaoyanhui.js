@@ -5,7 +5,7 @@
 
 [rewrite_local]
 
-^https:\/\/newapi\.kaoyanhui\.com\.cn\/index\.php url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/kaoyanhui.js
+^https:\/\/newapi\.kaoyanhui\.com\.cn\/index\.php url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/kaoyanhui.js
 
 [mitm] 
 hostname = newapi.kaoyanhui.com.cn

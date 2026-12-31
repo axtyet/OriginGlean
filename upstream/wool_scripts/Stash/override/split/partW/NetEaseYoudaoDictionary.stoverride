@@ -11,7 +11,7 @@ category: |-
 homepage: |-
   https://github.com/fmz200/wool_scripts
 raw-url: |-
-  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Surge/module/split/partW/NetEaseYoudaoDictionary.sgmodule
+  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Surge/module/split/partW/NetEaseYoudaoDictionary.sgmodule
 tg-channel: |-
   https://t.me/inaisi
 date: |-
@@ -64,6 +64,6 @@ http:
 
 script-providers:
   "网易有道词典_34":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/youdao/dict-youdao-ad.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/youdao/dict-youdao-ad.js
     interval: 86400
 

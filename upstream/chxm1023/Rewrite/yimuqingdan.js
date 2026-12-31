@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https:\/\/yimutodo\.com\/api\/v\/mtop\/user\/info url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yimuqingdan.js
+^https:\/\/yimutodo\.com\/api\/v\/mtop\/user\/info url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yimuqingdan.js
 
 [mitm]
 hostname = yimutodo.com

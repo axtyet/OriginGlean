@@ -25,7 +25,7 @@ chxm1023.results = [
     "loginType": 1,
     "nickName": "叮当猫の分享频道",
     "isVIP": 1,
-    "headImageUrl": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/ddm.png",
+    "headImageUrl": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/ddm.png",
     "objectId": "6666fcda5a17e66bd666c666",
     "createdAt": "2023-11-17T23:52:58.783Z",
     "coin": 0

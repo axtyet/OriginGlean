@@ -8,7 +8,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/api\.shuashuati\.com url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/shuashuati.js
+^https?:\/\/api\.shuashuati\.com url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/shuashuati.js
 
 [mitm]
 hostname = api.shuashuati.com

@@ -36,9 +36,9 @@ const CONFIG = {
   // 输出文件
   outputPath: path.join(baseDir, 'Shadowrocket', 'module', 'blockAds.srmodule'),
   // 聚合文件提交到远端后的 raw 链接（写入文件头）
-  rawUrl: 'https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Shadowrocket/module/blockAds.srmodule',
+  rawUrl: 'https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Shadowrocket/module/blockAds.srmodule',
   dbPath: path.join(baseDir, 'db', 'inaisi.db'),
-  repoRawBase: 'https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Shadowrocket/module/split',
+  repoRawBase: 'https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Shadowrocket/module/split',
   splitRelPath: 'Shadowrocket/module/split',
   rawCol: 'shadowrocket_url',
   importCol: 'shadowrocket_import_url'
@@ -72,7 +72,7 @@ function buildHeader() {
     '#!name=广告拦截&净化合集',
     '#!desc=(支持约730款APP/小程序)针对部分APP和小程序广告进行拦截，某些APP要清除缓存或者重新安装拦截广告才会生效！规则明细可以查看本插件的注释',
     '#!author=奶思[https://github.com/fmz200]',
-    '#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/AdblockPlus.png',
+    '#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/AdblockPlus.png',
     '#!category=奶思的模块',
     '#!homepage=https://github.com/fmz200/wool_scripts',
     `#!raw-url=${CONFIG.rawUrl}`,

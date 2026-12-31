@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/cn\.iflypix\.com\/api\/user\/user\/info url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/chaojizhitu.js
+^https?:\/\/cn\.iflypix\.com\/api\/user\/user\/info url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/chaojizhitu.js
 
 [mitm]
 hostname = cn.iflypix.com

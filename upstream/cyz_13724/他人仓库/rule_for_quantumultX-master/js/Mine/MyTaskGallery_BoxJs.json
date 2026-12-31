@@ -49,7 +49,7 @@
         "https://raw.githubusercontent.com/58xinian/icon/master/flow_mini.png",
         "https://raw.githubusercontent.com/58xinian/icon/master/flow.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/subInfo-bityun/subInfoForBY.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/subInfo-bityun/subInfoForBY.js"
     },
     {
       "id": "njtechAutoLogin",
@@ -104,7 +104,7 @@
         "https://raw.githubusercontent.com/zqzess/pichouse/master/pic/njtech.png",
         "https://raw.githubusercontent.com/zqzess/pichouse/master/pic/njtech.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/NjtechAutoLogin/NjtechAutoLogin.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/NjtechAutoLogin/NjtechAutoLogin.js"
     },
     {
       "id": "Caiyun",
@@ -163,13 +163,13 @@
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/caiyun.png",
         "https://raw.githubusercontent.com/Orz-3/task/master/caiyun.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/caiyun.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/caiyun.js"
     },
     {
       "id": "BiliRegion",
       "name": "哔哩番剧自动地区",
       "descs_html": [
-        "<h4 align=\"center\">脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/Bili_Auto_Regions.js\">脚本注释</a></h4>"
+        "<h4 align=\"center\">脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/Bili_Auto_Regions.js\">脚本注释</a></h4>"
       ],
       "keys": [
         "BiliArea_Policy",
@@ -226,7 +226,7 @@
         }
       ],
       "author": "@NobyDa",
-      "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/Bili_Auto_Regions.js",
+      "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/Bili_Auto_Regions.js",
       "icons": [
         "https://raw.githubusercontent.com/NobyDa/mini/master/Alpha/bilibili.png",
         "https://raw.githubusercontent.com/NobyDa/mini/master/Color/bilibili.png"
@@ -235,35 +235,35 @@
   ],
   "task": [
     {
-      "config": "30 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bilibili/bilibili.js, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/bilibili.png, tag=bilibili签到, enabled=true",
-      "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
+      "config": "30 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bilibili/bilibili.js, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/bilibili.png, tag=bilibili签到, enabled=true",
+      "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
     },
     {
       "config": "35 5 0 * * * https://raw.githubusercontent.com/GoodHolidays/Scripts/master/Task/youth.js, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/youth.png, tag=中青看点, enabled=true",
-      "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
+      "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
     },
     {
       "config": "35 5 8 * * * https://raw.githubusercontent.com/GoodHolidays/Scripts/master/Task/youth_gain.js, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/youth.png, tag=中青看点浏览赚, enabled=true",
-      "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
+      "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
     },
     {
       "config": "0 8 * * * https://raw.githubusercontent.com/GoodHolidays/Scripts/master/Task/youth.js, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/iQIYI.png, tag=爱奇艺会员签到, enabled=true",
-      "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
+      "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
     },
     {
-      "config": "30 1 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/videoqq/videoqq.js, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/videoqq.png, tag=腾讯视频会员签到, enabled=true",
-      "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
+      "config": "30 1 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/videoqq/videoqq.js, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/videoqq.png, tag=腾讯视频会员签到, enabled=true",
+      "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
     },
     {
-      "config": "10 7-19/3 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/caiyun.js, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/caiyun.png, tag=彩云天气, enabled=true",
-      "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
+      "config": "10 7-19/3 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/caiyun.js, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/caiyun.png, tag=彩云天气, enabled=true",
+      "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
     },
     {
-      "config": "0 9 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/buguake/buguake.js, tag=不挂科签到拿爱奇艺, enabled=false",
-      "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
+      "config": "0 9 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/buguake/buguake.js, tag=不挂科签到拿爱奇艺, enabled=false",
+      "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/Mycookie.conf,tag=自用cookie获取"
     },
     {
-      "config": "0 7 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/NjtechAutoLogin/NjtechAutoLogin.js, img-url=https://raw.githubusercontent.com/zqzess/pichouse/master/pic/njtech.png, tag=南京工业大学校园网自动登录, enabled=false",
+      "config": "0 7 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/NjtechAutoLogin/NjtechAutoLogin.js, img-url=https://raw.githubusercontent.com/zqzess/pichouse/master/pic/njtech.png, tag=南京工业大学校园网自动登录, enabled=false",
     }
   ]
 }

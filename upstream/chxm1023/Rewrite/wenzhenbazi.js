@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/bzpp3\.iwzbz\.com\/api\/.+\/user\/getvipinfo url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/wenzhenbazi.js
+^https?:\/\/bzpp3\.iwzbz\.com\/api\/.+\/user\/getvipinfo url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/wenzhenbazi.js
 
 [mitm]
 hostname = bzpp3.iwzbz.com

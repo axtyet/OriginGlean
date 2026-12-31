@@ -4,7 +4,7 @@
 
 [rewrite_local]
 
-https://user.linglan.com/api/personCenter/getMyUser url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/linglanzhongyi.js
+https://user.linglan.com/api/personCenter/getMyUser url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/linglanzhongyi.js
 
 
 [mitm]

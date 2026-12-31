@@ -81,7 +81,7 @@
 			],
 			"author": "@DualSubs",
 			"repo": "https://github.com/DualSubs/Universal",
-			"icons": ["https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/DualSubs/Universal/src/assets/icon.png", "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/DualSubs/Universal/src/assets/icon.png"]
+			"icons": ["https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/DualSubs/Universal/src/assets/icon.png", "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/DualSubs/Universal/src/assets/icon.png"]
 		},
 		{
 			"id": "DualSubs.YouTube",
@@ -125,7 +125,7 @@
 			],
 			"author": "@DualSubs",
 			"repo": "https://github.com/DualSubs/YouTube",
-			"icons": ["https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/DualSubs/YouTube/src/assets/icon.png", "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/DualSubs/YouTube/src/assets/icon.png"]
+			"icons": ["https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/DualSubs/YouTube/src/assets/icon.png", "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/DualSubs/YouTube/src/assets/icon.png"]
 		},
 		{
 			"id": "DualSubs.Netflix",

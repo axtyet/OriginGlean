@@ -12,9 +12,9 @@
 
 [rewrite_local]
 # VIP信息
-^https?:\/\/(biz|wrapper|starplucker)\.(cyapi|caiyunapp)\.(cn|com)\/(.+\/(user\?app_name|activity\?app_name|visitors|operation\/banners|ai\/weather|operation\/homefeatures)|p\/v\d\/(vip_info|user_info|entries|privileges)) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/caiyun.js
+^https?:\/\/(biz|wrapper|starplucker)\.(cyapi|caiyunapp)\.(cn|com)\/(.+\/(user\?app_name|activity\?app_name|visitors|operation\/banners|ai\/weather|operation\/homefeatures)|p\/v\d\/(vip_info|user_info|entries|privileges)) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/caiyun.js
 # SVIP地图-48小时预报(方法来源:苍井灰灰)
-^https?:\/\/(api|wrapper)\.(cyapi|caiyunapp)\.(cn|com)\/v\d\/(satellite|nafp\/origin_images) url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/caiyun.js
+^https?:\/\/(api|wrapper)\.(cyapi|caiyunapp)\.(cn|com)\/v\d\/(satellite|nafp\/origin_images) url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/caiyun.js
 
 [mitm]
 hostname = *.cyapi.cn, *.caiyunapp.com
@@ -72,7 +72,7 @@ if (typeof $response == "undefined") {
       chxm1023["privileges"] = [{  "vip_type" : "svip",  "subscription_chat_quota" : 999  }];
       break;
     case topUrl.test(url):
-      chxm1023["data"] = [{  "badge_type" : "",  "title" : "叮当猫",  "url" : "https://t.me/chxm1023",  "feature_type" : "",  "avatar" : "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/ddm2.png"  },...chxm1023.data];
+      chxm1023["data"] = [{  "badge_type" : "",  "title" : "叮当猫",  "url" : "https://t.me/chxm1023",  "feature_type" : "",  "avatar" : "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/ddm2.png"  },...chxm1023.data];
       break;
     }
   chxm1024.body = JSON.stringify(chxm1023);

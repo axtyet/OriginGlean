@@ -24,7 +24,7 @@ Safari浏览器打开登录 https://home.m.jd.com/myJd/newhome.action 点击"我
 由于cookie的有效性(经测试网页Cookie有效周期最长31天)，如果脚本后续弹出cookie无效的通知，则需要重复上述步骤。 
 签到脚本将在每天的凌晨0:05执行, 您可以修改执行时间。 因部分接口京豆限量领取, 建议调整为凌晨签到。
 
-BoxJs或QX Gallery订阅地址: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/NobyDa_BoxJs.json
+BoxJs或QX Gallery订阅地址: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/NobyDa_BoxJs.json
 
 *************************
 【 配置多京东账号签到说明 】 : 
@@ -68,9 +68,9 @@ var OtherKey = `[{
 *************************
 
 [Script]
-京东多合一签到 = type=cron,cronexp=5 0 * * *,wake-system=1,timeout=60,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
+京东多合一签到 = type=cron,cronexp=5 0 * * *,wake-system=1,timeout=60,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
 
-获取京东Cookie = type=http-request,requires-body=1,pattern=^https:\/\/(api\.m|me-api|ms\.jr)\.jd\.com\/(client\.action\?functionId=signBean|user_new\/info\/GetJDUserInfoUnion\?|gw\/generic\/hy\/h5\/m\/appSign\?),script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
+获取京东Cookie = type=http-request,requires-body=1,pattern=^https:\/\/(api\.m|me-api|ms\.jr)\.jd\.com\/(client\.action\?functionId=signBean|user_new\/info\/GetJDUserInfoUnion\?|gw\/generic\/hy\/h5\/m\/appSign\?),script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
 
 [MITM]
 hostname = ms.jr.jd.com, me-api.jd.com, api.m.jd.com
@@ -80,9 +80,9 @@ hostname = ms.jr.jd.com, me-api.jd.com, api.m.jd.com
 *************************
 
 [Script]
-cron "5 0 * * *" tag=京东多合一签到, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
+cron "5 0 * * *" tag=京东多合一签到, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
 
-http-request ^https:\/\/(api\.m|me-api|ms\.jr)\.jd\.com\/(client\.action\?functionId=signBean|user_new\/info\/GetJDUserInfoUnion\?|gw\/generic\/hy\/h5\/m\/appSign\?) tag=获取京东Cookie, requires-body=true, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
+http-request ^https:\/\/(api\.m|me-api|ms\.jr)\.jd\.com\/(client\.action\?functionId=signBean|user_new\/info\/GetJDUserInfoUnion\?|gw\/generic\/hy\/h5\/m\/appSign\?) tag=获取京东Cookie, requires-body=true, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
 
 [MITM]
 hostname = ms.jr.jd.com, me-api.jd.com, api.m.jd.com
@@ -93,14 +93,14 @@ hostname = ms.jr.jd.com, me-api.jd.com, api.m.jd.com
 
 [task_local]
 # 京东多合一签到
-5 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js, tag=京东多合一签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/jd.png,enabled=true
+5 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js, tag=京东多合一签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/jd.png,enabled=true
 
 [rewrite_local]
 # 获取京东Cookie. 
-^https:\/\/(api\.m|me-api)\.jd\.com\/(client\.action\?functionId=signBean|user_new\/info\/GetJDUserInfoUnion\?) url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
+^https:\/\/(api\.m|me-api)\.jd\.com\/(client\.action\?functionId=signBean|user_new\/info\/GetJDUserInfoUnion\?) url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
 
 # 获取钢镚签到body. 
-^https:\/\/ms\.jr\.jd\.com\/gw\/generic\/hy\/h5\/m\/appSign\? url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
+^https:\/\/ms\.jr\.jd\.com\/gw\/generic\/hy\/h5\/m\/appSign\? url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
 
 [mitm]
 hostname = ms.jr.jd.com, me-api.jd.com, api.m.jd.com
@@ -1757,7 +1757,7 @@ function nobyda() {
     }
   })()
   const notify = (title, subtitle, message, rawopts) => {
-    const Opts = (rawopts) => { //Modified from https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/Env.js
+    const Opts = (rawopts) => { //Modified from https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/Env.js
       if (!rawopts) return rawopts
       if (typeof rawopts === 'string') {
         if (isLoon) return rawopts

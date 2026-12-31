@@ -9,7 +9,7 @@
 *******************************
 [rewrite_local]
 # > AISE 解锁永久会员
-^https?:\/\/bmall\.camera360\.com\/api\/iap\/check-receipt$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/FaceProForeverVipCrack.js
+^https?:\/\/bmall\.camera360\.com\/api\/iap\/check-receipt$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/FaceProForeverVipCrack.js
 [mitm] 
 hostname = bmall.camera360.com
 

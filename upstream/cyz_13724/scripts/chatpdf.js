@@ -1,4 +1,4 @@
-// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/chatpdf.js
+// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/chatpdf.js
 // Surge/Shadowrocket 模块地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Surge/chatpdf.sgmodule
 // Loon 插件地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Loon/chatpdf.plugin
 // Stash 覆写地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Stash/chatpdf.stoverride
@@ -11,7 +11,7 @@
 使用声明： 仅供个人参考学习交流，勿用于其它用途
 
 [rewrite_local]
-^https?:\/\/api\.revenuecat\.com\/v1\/(subscribers\/[^\/]+$|receipts$) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/chatpdf.js
+^https?:\/\/api\.revenuecat\.com\/v1\/(subscribers\/[^\/]+$|receipts$) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/chatpdf.js
 
 [mitm]
 hostname = api.revenuecat.com

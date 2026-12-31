@@ -3,7 +3,7 @@
 // 转自https://raw.githubusercontent.com/RS0485/network-rules/main/scripts/gas-price.js
 // 只兼容loon
 // [Script]
-// cron "0 6 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/OilPrice.js, timeout=300, tag=今日油价, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/OilPrice.png, enabled=true
+// cron "0 6 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/OilPrice.js, timeout=300, tag=今日油价, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/OilPrice.png, enabled=true
 
 var region = "shanghai";
 

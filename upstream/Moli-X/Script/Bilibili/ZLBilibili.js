@@ -1,7 +1,7 @@
 [rewrite_local]
 
 # 直连模式
-^https?:\/\/app\.bilibili\.com\/x\/resource\/domain url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Bilibili/ZLBilibili.js 
+^https?:\/\/app\.bilibili\.com\/x\/resource\/domain url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Bilibili/ZLBilibili.js 
 
 [mitm] 
 

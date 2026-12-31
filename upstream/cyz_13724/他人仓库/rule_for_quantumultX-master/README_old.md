@@ -38,7 +38,7 @@ Qsearchddg是DuckDuckgo的，需要更改为DuckDuckgo搜索
  > - [ ] 更多
 
 ***ps:***
--->[详细广告屏蔽列表](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/AdBlockList.md)
+-->[详细广告屏蔽列表](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/AdBlockList.md)
 ## 项目地址
 
 ---------------------
@@ -67,7 +67,7 @@ Qsearchddg是DuckDuckgo的，需要更改为DuckDuckgo搜索
 ### Boxjs
 [--> 文档](https://github.com/chavyleung/boxjs-doc)
 
-[--> boxjs](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/boxjs.json)
+[--> boxjs](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/boxjs.json)
 
 ### QuantumultX配置文件
 
@@ -77,17 +77,17 @@ Qsearchddg是DuckDuckgo的，需要更改为DuckDuckgo搜索
 
 ```
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/MyRewrite.conf, tag=zqzess自用rewrite, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/MyRewrite.conf, tag=zqzess自用rewrite, update-interval=86400, opt-parser=false, enabled=true
 ```
 youtube 广告屏蔽单文件订阅，已修复短视频无法加载问题
 ```
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/youtube.qxrewrite, tag=youtube广告屏蔽, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/youtube.qxrewrite, tag=youtube广告屏蔽, update-interval=86400, opt-parser=false, enabled=true
 ```
 谷歌重定向
 ```
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/googleRedirect.qxrewrite, tag=谷歌重定向, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/googleRedirect.qxrewrite, tag=谷歌重定向, update-interval=86400, opt-parser=false, enabled=true
 ```
 
 **完整配置文件**
@@ -95,50 +95,50 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Quantumul
 两个版本配置文件均无定时任务
 ```
 
-- [简洁版 -->](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/zqzess_lite.conf)
+- [简洁版 -->](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/zqzess_lite.conf)
 
-- [策略组复杂带节点地区分类 -->](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/zqzess.conf)
+- [策略组复杂带节点地区分类 -->](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/zqzess.conf)
 
     --------------------
 ### Loon配置文件
-- [完整配置文件](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Loon/zqzess_Loon.conf)
-- [脚本订阅](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Loon/js/js.conf)
-- [复写订阅](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Loon/Rewrite/zqzess_Rewrite.conf)
-- [广告屏蔽插件](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Loon/Plugin/AdBlock.plugin)
-- [哔哩哔哩增强插件搬运整合](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Loon/Plugin/bilibili.plugin)
-- [酷我增强插件整合](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Loon/Plugin/kuwo.plugin)
-- [知乎增强插件搬运整合](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Loon/Plugin/zhihu.plugin)
-- [百度系广告屏蔽](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Loon/Plugin/BaiduAdBlock.plugin)
-- [波点音乐mv屏蔽](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Loon/Plugin/bodianMusic.plugin)
-- [youtube广告屏蔽](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Loon/Plugin/YouTubeAd.plugin)
-- [spotify会员解锁 by app2smile](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/plugin/spotify.plugin)
-- [covid19插件订阅 -->](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Loon/Plugin/COVID19.plugin)
+- [完整配置文件](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Loon/zqzess_Loon.conf)
+- [脚本订阅](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Loon/js/js.conf)
+- [复写订阅](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Loon/Rewrite/zqzess_Rewrite.conf)
+- [广告屏蔽插件](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Loon/Plugin/AdBlock.plugin)
+- [哔哩哔哩增强插件搬运整合](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Loon/Plugin/bilibili.plugin)
+- [酷我增强插件整合](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Loon/Plugin/kuwo.plugin)
+- [知乎增强插件搬运整合](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Loon/Plugin/zhihu.plugin)
+- [百度系广告屏蔽](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Loon/Plugin/BaiduAdBlock.plugin)
+- [波点音乐mv屏蔽](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Loon/Plugin/bodianMusic.plugin)
+- [youtube广告屏蔽](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Loon/Plugin/YouTubeAd.plugin)
+- [spotify会员解锁 by app2smile](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/plugin/spotify.plugin)
+- [covid19插件订阅 -->](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Loon/Plugin/COVID19.plugin)
 
     -----------------
 ### Surge配置文件
 ```ruby
  配置文件仅供参考，导入后须自行修改才能正常使用
 ```
-- [完整配置文件](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Surge/zqzess_surge.conf)
-- [广告屏蔽模组](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Surge/Module/AdBlock.sgmodule)
-- [哔哩哔哩增强插件搬运整合](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Surge/Module/bilibili.sgmodule)
-- [酷我增强插件整合](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Surge/Module/kuwo.sgmodule)
-- [知乎增强插件搬运整合](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Surge/Module/zhihu.sgmodule)
-- [百度系广告屏蔽](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Surge/Module/BaiduAdBlock.sgmodule)
-- [波点音乐mv屏蔽](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Surge/Module/bodianMusic.sgmodule)
-- [safari全能聚合搜索-百度搜索引擎版](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Surge/Module/Qsearch.sgmodule)
-- [聚合搜索mac版-适配多浏览器](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Surge/Module/QsearchMac.sgmodule)
-- [youtube广告屏蔽](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Surge/Module/YouTubeAd.sgmodule)
-- [南京工大学校园网自动登录](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Surge/Module/NjtechAutoLogin.sgmodule) 
-- [covid19模块订阅 -->](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Surge/Module/COVID19.sgmodule)
+- [完整配置文件](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Surge/zqzess_surge.conf)
+- [广告屏蔽模组](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Surge/Module/AdBlock.sgmodule)
+- [哔哩哔哩增强插件搬运整合](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Surge/Module/bilibili.sgmodule)
+- [酷我增强插件整合](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Surge/Module/kuwo.sgmodule)
+- [知乎增强插件搬运整合](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Surge/Module/zhihu.sgmodule)
+- [百度系广告屏蔽](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Surge/Module/BaiduAdBlock.sgmodule)
+- [波点音乐mv屏蔽](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Surge/Module/bodianMusic.sgmodule)
+- [safari全能聚合搜索-百度搜索引擎版](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Surge/Module/Qsearch.sgmodule)
+- [聚合搜索mac版-适配多浏览器](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Surge/Module/QsearchMac.sgmodule)
+- [youtube广告屏蔽](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Surge/Module/YouTubeAd.sgmodule)
+- [南京工大学校园网自动登录](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Surge/Module/NjtechAutoLogin.sgmodule) 
+- [covid19模块订阅 -->](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Surge/Module/COVID19.sgmodule)
 
 surge搬运：
 - [高级订阅管理工具-必装](https://raw.githubusercontent.com/Peng-YM/Sub-Store/master/config/Surge.sgmodule)
 - [NetFlix显示IMDB评分](https://kinta.ma/surge/netflix_rating.sgmodule)
-- [BoxJs](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule)
-- [TextFight区域限制解除](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/Module/TestFlightDownload.sgmodule)
-- [多个app广告屏蔽合集](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/module/ad.sgmodule)
-- [spotify会员解锁](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/module/spotify.module)
+- [BoxJs](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule)
+- [TextFight区域限制解除](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/Module/TestFlightDownload.sgmodule)
+- [多个app广告屏蔽合集](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/module/ad.sgmodule)
+- [spotify会员解锁](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/module/spotify.module)
 ### 自制脚本
 
 - [目录地址 -->](https://github.com/zqzess/rule_for_quantumultX/tree/master/js/Mine)

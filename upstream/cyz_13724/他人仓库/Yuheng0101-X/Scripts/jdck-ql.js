@@ -16,7 +16,7 @@
 
 > 使用该脚本前务必需要在 👉 [Boxjs](https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/boxjs.json)👈 中配置青龙面板的相关参数。
 
-> 由于该脚本使用 [NobyDa 大佬的京东签到脚本](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js)获取 CK 的方式进行抓取并同步到青龙面板,所以跟签到脚本不冲突，使用同一组缓存变量。
+> 由于该脚本使用 [NobyDa 大佬的京东签到脚本](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js)获取 CK 的方式进行抓取并同步到青龙面板,所以跟签到脚本不冲突，使用同一组缓存变量。
 
 > Safari 浏览器登录 https://home.m.jd.com/myJd/newhome.action 点击个人中心页面后, 打开app抓包, 提示成功后即可关闭。
 
@@ -52,7 +52,7 @@ let isSync = QL_HOST && QL_CLIENT_ID && QL_CLIENT_SECRET
     .catch((e) => $.log('', `❌ ${$.name}, 失败! 原因: ${e}!`, ''))
     .finally(() => $.done())
 
-// https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js#L1582
+// https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js#L1582
 function checkFormat(value) {
     //check format and delete duplicates
     let n,

@@ -5,11 +5,11 @@ Vista看天下+解锁VIP
 
 [rewrite_local]
 #我的photo
-https://open3.vistastory.com/v3/api/poster/share_poster? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/Vista.js
+https://open3.vistastory.com/v3/api/poster/share_poster? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/Vista.js
 #我的
-https://open3.vistastory.com/v3/api/my/home/get_home_center? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/Vistamy.js
+https://open3.vistastory.com/v3/api/my/home/get_home_center? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/Vistamy.js
 #vip
-https://open3.vistastory.com/v3/api url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/Vistavip.js
+https://open3.vistastory.com/v3/api url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/Vistavip.js
 ^https:\/\/open3\.vistastory\.com\/v3\/api\/notice\/need_read_notice_number? url reject
 
 ^https:\/\/open3\.vistastory\.com\/v3\/api\/index\/loading_ad2? url reject

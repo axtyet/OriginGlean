@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/qifu\.pro\/bapi\/user\/info url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/qifu.js
+^https?:\/\/qifu\.pro\/bapi\/user\/info url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/qifu.js
 
 [mitm]
 hostname = qifu.pro

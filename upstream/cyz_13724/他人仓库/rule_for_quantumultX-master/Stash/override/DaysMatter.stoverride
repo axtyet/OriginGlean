@@ -11,5 +11,5 @@ tiles:
 
 script-providers:
   DaysMatter:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/wnCalendar/DaysMatter.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/wnCalendar/DaysMatter.js
     interval: 86400

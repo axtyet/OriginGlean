@@ -13,4 +13,4 @@
 [MITM]
 hostname = youxifanyizhushou.com
 [Script]
-http-response ^https:\/\/youxifanyizhushou\.com\/ios\/api\/product\/user\/remain\/ios$,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/CerealTrans.js, requires-body=true, timeout=60, tag=cereal-translator
+http-response ^https:\/\/youxifanyizhushou\.com\/ios\/api\/product\/user\/remain\/ios$,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/CerealTrans.js, requires-body=true, timeout=60, tag=cereal-translator

@@ -48,15 +48,15 @@ China规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Surge/China/China.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Surge/China/China.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Surge/China/China.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Surge/China/China.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Surge/China/China.list
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Surge/China/China.list
 
 **RELEASE分支 (不定时更新)**
 
@@ -85,11 +85,11 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 《China》的数据来自以下链接，如与本项目的《China》规则混合使用，可能会造成规则大量重复。
 
 - https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/source/rule/China/China.list
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/source/rule/China/China.list
 - https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list
 - https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list
 - https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/Mainland.list
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/Mainland.list
 
 
 感谢以上规则作者的辛勤付出（排名不分先后）。

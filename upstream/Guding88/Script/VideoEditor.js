@@ -3,7 +3,7 @@
 Video Editor：https://apps.apple.com/app/id1403688344
 
 [rewrite_local]
-^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Guding88/Script/VideoEditor.js
+^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Guding88/Script/VideoEditor.js
 
 [MITM]
 hostname = buy.itunes.apple.com

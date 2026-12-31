@@ -5,7 +5,7 @@
 QuantumultX:
 
 [rewrite_local]
-^https:\/\/api-use\.intsvs\.com\/api\/rest\/u\/vipVerifyReceipt url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/vivavideo.js
+^https:\/\/api-use\.intsvs\.com\/api\/rest\/u\/vipVerifyReceipt url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/vivavideo.js
 
 [mitm]
 hostname = api-use.intsvs.com
@@ -14,7 +14,7 @@ hostname = api-use.intsvs.com
 Surge4 or Loon:
 
 [Script]
-http-response ^https:\/\/api-use\.intsvs\.com\/api\/rest\/u\/vipVerifyReceipt requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/vivavideo.js
+http-response ^https:\/\/api-use\.intsvs\.com\/api\/rest\/u\/vipVerifyReceipt requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/vivavideo.js
 
 [MITM]
 hostname = api-use.intsvs.com

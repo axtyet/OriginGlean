@@ -19,6 +19,6 @@ http:
 
 script-providers:
   "傲软投屏_8":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/artp.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/artp.js
     interval: 86400
 

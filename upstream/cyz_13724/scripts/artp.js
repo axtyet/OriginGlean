@@ -1,4 +1,4 @@
-// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/artp.js
+// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/artp.js
 // Surge/Shadowrocket 模块地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Surge/artp.sgmodule
 // Loon 插件地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Loon/artp.plugin
 // Stash 覆写地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Stash/artp.stoverride
@@ -11,7 +11,7 @@
 使用声明： 仅供个人参考学习交流，勿用于其它用途
 
 [rewrite_local]
-^https:\/\/gw\.aoscdn\.com\/base\/vip\/v2\/vips$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/artp.js
+^https:\/\/gw\.aoscdn\.com\/base\/vip\/v2\/vips$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/artp.js
 
 [mitm]
 hostname = gw.aoscdn.com

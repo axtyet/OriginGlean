@@ -1,7 +1,7 @@
 /**
  * OpenAPI
  * @author: Peng-YM
- * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/OpenAPI/README.md
+ * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/OpenAPI/README.md
  */
 
 function ENV() {

@@ -8,7 +8,7 @@
 **************************************
 
 [rewrite_local]
-^https?://.*\/client\/.*\/(my_info|user_vip)$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/yiqilianqin.js
+^https?://.*\/client\/.*\/(my_info|user_vip)$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/yiqilianqin.js
 
 [mitm]
 hostname = *

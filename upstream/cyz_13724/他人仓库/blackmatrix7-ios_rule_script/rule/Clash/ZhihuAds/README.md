@@ -37,15 +37,15 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/ZhihuAds/ZhihuAds.yaml
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/ZhihuAds/ZhihuAds.yaml
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/ZhihuAds/ZhihuAds.yaml
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/ZhihuAds/ZhihuAds.yaml
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/ZhihuAds/ZhihuAds.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/ZhihuAds/ZhihuAds.yaml
 
 **RELEASE分支 (不定时更新)**
 

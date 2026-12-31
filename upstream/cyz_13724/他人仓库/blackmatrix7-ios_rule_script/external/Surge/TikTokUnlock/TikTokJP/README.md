@@ -33,15 +33,15 @@ TikTok 解锁，来自于Semporia的https://github.com/Semporia/TikTok-Unlock。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/external/Surge/TikTokUnlock/TikTokJP/TikTokJP.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/external/Surge/TikTokUnlock/TikTokJP/TikTokJP.sgmodule
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/external/Surge/TikTokUnlock/TikTokJP/TikTokJP.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/external/Surge/TikTokUnlock/TikTokJP/TikTokJP.sgmodule
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/external/Surge/TikTokUnlock/TikTokJP/TikTokJP.sgmodule
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/external/Surge/TikTokUnlock/TikTokJP/TikTokJP.sgmodule
 
 **RELEASE分支 (不定时更新)**
 

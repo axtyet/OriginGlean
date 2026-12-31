@@ -20,7 +20,7 @@ Detail: /cell/detail
 QuantumultX:
 
 [rewrite_local]
-^https?://.*\.snssdk\.com/bds/(feed/stream|comment/cell_reply|cell/cell_comment|cell/detail|ward/list|user/favorite|user/cell_coment|user/cell_userfeed|user/publish_list) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/Super.js
+^https?://.*\.snssdk\.com/bds/(feed/stream|comment/cell_reply|cell/cell_comment|cell/detail|ward/list|user/favorite|user/cell_coment|user/cell_userfeed|user/publish_list) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/Super.js
 
 [mitm]
 hostname = *.snssdk.com
@@ -29,7 +29,7 @@ hostname = *.snssdk.com
 Surge4 or Loon:
 
 [Script]
-http-response ^https?://.*\.snssdk\.com/bds/(feed/stream|comment/cell_reply|cell/cell_comment|cell/detail|ward/list|user/favorite|user/cell_coment|user/cell_userfeed|user/publish_list) requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/Super.js
+http-response ^https?://.*\.snssdk\.com/bds/(feed/stream|comment/cell_reply|cell/cell_comment|cell/detail|ward/list|user/favorite|user/cell_coment|user/cell_userfeed|user/publish_list) requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/Super.js
 
 [MITM]
 hostname = *.snssdk.com

@@ -3,7 +3,7 @@
 易截图2：https://apps.apple.com/app/id1633186528
 
 [rewrite_local]
-^https?:\/\/(jietu6|1jietu|superjietu)\.com\/apiv2\/user url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/yijietu2.js
+^https?:\/\/(jietu6|1jietu|superjietu)\.com\/apiv2\/user url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/yijietu2.js
 
 [MITM]
 hostname = superjietu.com, jietu6.com, 1jietu.com

@@ -33,23 +33,23 @@ box订阅链接：https://raw.githubusercontent.com/toulanboy/scripts/master/tou
 *************************
 【Surge 4.2+ 脚本配置】
 *************************
-微博超话cookie获取 = type=http-request,pattern=^https?://m?api\.weibo\.c(n|om)\/2\/(flowlist|page\/button),requires-body=true,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibotalk.cookie.js
-微博超话 = type=cron,cronexp="5 0  * * *",script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibotalk_signin.js,wake-system=true,timeout=600
+微博超话cookie获取 = type=http-request,pattern=^https?://m?api\.weibo\.c(n|om)\/2\/(flowlist|page\/button),requires-body=true,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibotalk.cookie.js
+微博超话 = type=cron,cronexp="5 0  * * *",script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibotalk_signin.js,wake-system=true,timeout=600
 
 *************************
 【Loon 2.1+ 脚本配置】
 *************************
 [script]
-cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibotalk_signin.js, timeout=600, tag=微博超话
-http-request ^https?://m?api\.weibo\.c(n|om)\/2\/(flowlist|page\/button) script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibotalk.cookie.js,requires-body=true, tag=微博超话cookie获取
+cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibotalk_signin.js, timeout=600, tag=微博超话
+http-request ^https?://m?api\.weibo\.c(n|om)\/2\/(flowlist|page\/button) script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibotalk.cookie.js,requires-body=true, tag=微博超话cookie获取
 
 *************************
 【 QX 1.0.10+ 脚本配置 】
 *************************
 [rewrite_local]
-^https?://m?api\.weibo\.c(n|om)\/2\/(flowlist|page\/button) url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibotalk.cookie.js
+^https?://m?api\.weibo\.c(n|om)\/2\/(flowlist|page\/button) url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibotalk.cookie.js
 [task]
-5 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibotalk_signin.js, tag=微博超话
+5 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibotalk_signin.js, tag=微博超话
 
 
 [MITM]
@@ -59,8 +59,8 @@ hostname = api.weibo.cn, mapi.weibo.com
 【Shadowrocket 脚本配置】
 *************************
 [Script]
-微博超话cookie获取 = type=http-request,pattern=^https?://m?api\.weibo\.c(n|om)\/2\/(flowlist|page\/button),requires-body=true,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibotalk.cookie.js
-微博超话 = type=cron,cronexp="5 0  * * *",script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibotalk_signin.js,wake-system=true,timeout=600
+微博超话cookie获取 = type=http-request,pattern=^https?://m?api\.weibo\.c(n|om)\/2\/(flowlist|page\/button),requires-body=true,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibotalk.cookie.js
+微博超话 = type=cron,cronexp="5 0  * * *",script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibotalk_signin.js,wake-system=true,timeout=600
 
 [MITM]
 hostname = api.weibo.cn, mapi.weibo.com

@@ -10,8 +10,8 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/api\.smartgymapp\.com\/.+\/explore\/trialWorkouts url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/SmartGym.js
-^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/iTunes.js
+^https?:\/\/api\.smartgymapp\.com\/.+\/explore\/trialWorkouts url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/SmartGym.js
+^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/iTunes.js
 
 [mitm]
 hostname = api.smartgymapp.com, buy.itunes.apple.com

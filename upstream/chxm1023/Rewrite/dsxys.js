@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/43\.248\.103\.10:\d+\/(auth\/(register|me)|bpi_w) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/dsxys.js
+^https?:\/\/43\.248\.103\.10:\d+\/(auth\/(register|me)|bpi_w) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/dsxys.js
 
 [mitm]
 hostname = 43.248.103.10

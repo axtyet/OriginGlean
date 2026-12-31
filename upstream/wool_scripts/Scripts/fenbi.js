@@ -2,7 +2,7 @@
 
 /**
  [rewrite_local]
- ^https:\/\/tiku\.fenbi\.com\/activity\/app\/launcher\? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/fenbi.js
+ ^https:\/\/tiku\.fenbi\.com\/activity\/app\/launcher\? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/fenbi.js
 
  [mitm]
  hostname = tiku.fenbi.com

@@ -29,15 +29,15 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/MeiTu/MeiTu.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/MeiTu/MeiTu.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/MeiTu/MeiTu.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/MeiTu/MeiTu.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/MeiTu/MeiTu.list
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/MeiTu/MeiTu.list
 
 **RELEASE分支 (不定时更新)**
 
@@ -60,8 +60,8 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 
 《美图》的数据来自以下链接，如与本项目的《美图》规则混合使用，可能会造成规则大量重复。
 
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ACL4SSR/Clash/Ruleset/Meitu.list
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ACL4SSR/Clash/Providers/Ruleset/Meitu.yaml
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ACL4SSR/Clash/Ruleset/Meitu.list
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ACL4SSR/Clash/Providers/Ruleset/Meitu.yaml
 
 
 感谢以上规则作者的辛勤付出（排名不分先后）。

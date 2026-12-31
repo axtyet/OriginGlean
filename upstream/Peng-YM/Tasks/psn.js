@@ -1,7 +1,7 @@
 /**
  * 每月PSN会员限免游戏提醒
  * @author: Peng-YM
- * 更新地址：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/psn.js
+ * 更新地址：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/psn.js
  */
 
 const $ = API("psn");

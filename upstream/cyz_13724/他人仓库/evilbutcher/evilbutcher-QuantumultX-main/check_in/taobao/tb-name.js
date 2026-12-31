@@ -3,7 +3,7 @@
 
 【仓库地址】https://github.com/evilbutcher/QuantumultX/tree/master（欢迎star🌟）
 
-【BoxJs】https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/evilbutcher.boxjs.json
+【BoxJs】https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/evilbutcher.boxjs.json
 
 【致谢】
 感谢Peng-YM的OpenAPI.js！
@@ -25,29 +25,29 @@
 【Surge】
 -----------------
 [Script]
-淘宝监控获取Cookie = http-request, pattern = https:\/\/h5api.m.taobao.com\/h5\/mtop.taobao.detail.getdetail, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/taobao/tb-name.js, requires-body=false
-淘宝监控-标题版 = type=cron,cronexp=5 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/taobao/tb-name.js
+淘宝监控获取Cookie = http-request, pattern = https:\/\/h5api.m.taobao.com\/h5\/mtop.taobao.detail.getdetail, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/taobao/tb-name.js, requires-body=false
+淘宝监控-标题版 = type=cron,cronexp=5 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/taobao/tb-name.js
 
 【Loon】
 -----------------
 [Script]
-http-request https:\/\/h5api.m.taobao.com\/h5\/mtop.taobao.detail.getdetail tag=淘宝监控获取Cookie, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/taobao/tb-name.js, requires-body=false
-cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/hzh/taobao/tb-name.js, tag=淘宝监控-标题版
+http-request https:\/\/h5api.m.taobao.com\/h5\/mtop.taobao.detail.getdetail tag=淘宝监控获取Cookie, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/taobao/tb-name.js, requires-body=false
+cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/hzh/taobao/tb-name.js, tag=淘宝监控-标题版
 
 【Quantumult X】
 -----------------
 [rewrite_local]
-https:\/\/h5api.m.taobao.com\/h5\/mtop.taobao.detail.getdetail url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/taobao/tb-name.js
+https:\/\/h5api.m.taobao.com\/h5\/mtop.taobao.detail.getdetail url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/taobao/tb-name.js
 
 [task_local]
-5 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/taobao/tb-name.js, tag=淘宝监控-标题版
+5 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/taobao/tb-name.js, tag=淘宝监控-标题版
 
 【All App MitM】
 hostname =h5api.m.taobao.com
 
 【Icon】
-透明：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/tb_tran.png
-彩色：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/tb.png
+透明：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/tb_tran.png
+彩色：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/tb.png
 */
 
 const $ = new API("taobao-name", true);
@@ -169,7 +169,7 @@ function MYERR() {
 /**
  * OpenAPI
  * @author: Peng-YM
- * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/OpenAPI/README.md
+ * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/OpenAPI/README.md
  */
 function ENV() {
   const isQX = typeof $task !== "undefined";

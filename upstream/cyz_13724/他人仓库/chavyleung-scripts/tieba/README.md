@@ -17,8 +17,8 @@
 tieba.baidu.com
 
 [Script]
-http-request ^https?:\/\/tieba\.baidu\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/tieba/tieba.cookie.js
-cron "10 0 0 * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/tieba/tieba.js
+http-request ^https?:\/\/tieba\.baidu\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/tieba/tieba.cookie.js
+cron "10 0 0 * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/tieba/tieba.js
 ```
 
 ## 配置 (QuanX)

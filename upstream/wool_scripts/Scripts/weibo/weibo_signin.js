@@ -5,7 +5,7 @@
  * 
  * Loon：
  * [Script]
- * cron "0 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibo_signin.js, timeout=60, tag=微博每日签到, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Weibo-00.png
+ * cron "0 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibo_signin.js, timeout=60, tag=微博每日签到, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Weibo-00.png
  */
 
 const $ = new Env("微博签到");

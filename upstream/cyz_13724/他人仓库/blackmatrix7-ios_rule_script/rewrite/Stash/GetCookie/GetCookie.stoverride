@@ -80,21 +80,21 @@ http:
 
 script-providers:
   dingdong_checkin.js_03462fc2:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/dingdong/dingdong_checkin.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/dingdong/dingdong_checkin.js
     interval: 86400
   famijia_checkin.js_515b8868:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/famijia/famijia_checkin.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/famijia/famijia_checkin.js
     interval: 86400
   luka_signin.js_b550a422:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/luka/luka_signin.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/luka/luka_signin.js
     interval: 86400
   manmanbuy_checkin.js_d03e4443:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/manmanbuy/manmanbuy_checkin.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/manmanbuy/manmanbuy_checkin.js
     interval: 86400
   smzdm_daily.js_7fcabffe:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/smzdm/smzdm_daily.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/smzdm/smzdm_daily.js
     interval: 86400
   tieba_signin.js_999f9ef4:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/tieba/tieba_signin.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/tieba/tieba_signin.js
     interval: 86400
 

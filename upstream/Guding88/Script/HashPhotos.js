@@ -3,7 +3,7 @@
 HashPhotos：https://apps.apple.com/app/id685784609
 
 [rewrite_local]
-^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Guding88/Script/HashPhotos.js
+^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Guding88/Script/HashPhotos.js
 
 [MITM]
 hostname = buy.itunes.apple.com

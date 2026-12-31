@@ -3,7 +3,7 @@
 阅己
 
 [rewrite_local]
-https://great.starsdsea.com:12502/zx/home/user/info url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/yueji.js
+https://great.starsdsea.com:12502/zx/home/user/info url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/yueji.js
 
 [mitm] 
 

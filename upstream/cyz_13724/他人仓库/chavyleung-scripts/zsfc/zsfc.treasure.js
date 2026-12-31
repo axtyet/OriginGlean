@@ -7,24 +7,24 @@
  *
  * type: http-request
  * regex: ^https?://bang\.qq\.com/app/speed/treasure/index\?*
- * script-path: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.treasure.js
+ * script-path: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.treasure.js
  * requests-body: 1
  *
  * type: cron
  * cron: 0 0 11-16/1 * * *
- * script-path: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.treasure.js
+ * script-path: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.treasure.js
  *
  * =============== Surge ===============
- * 掌飞寻宝Cookie = type=http-request, pattern=^https?://bang\.qq\.com/app/speed/treasure/index\?*, requires-body=true, max-size=-1, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.treasure.js, script-update-interval=0, timeout=60
- * 掌飞寻宝 =type=cron, cronexp="0 0 11-16/1 * * *", wake-system=1, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.treasure.js, script-update-interval=0, timeout=30
+ * 掌飞寻宝Cookie = type=http-request, pattern=^https?://bang\.qq\.com/app/speed/treasure/index\?*, requires-body=true, max-size=-1, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.treasure.js, script-update-interval=0, timeout=60
+ * 掌飞寻宝 =type=cron, cronexp="0 0 11-16/1 * * *", wake-system=1, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.treasure.js, script-update-interval=0, timeout=30
  *
  * =============== Loon ===============
- * http-request ^https?://bang\.qq\.com/app/speed/treasure/index\?* script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.treasure.js, requires-body=true, timeout=60, tag=掌飞寻宝Cookie
- * cron "0 0 11-16/1 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.treasure.js, tag=掌飞寻宝
+ * http-request ^https?://bang\.qq\.com/app/speed/treasure/index\?* script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.treasure.js, requires-body=true, timeout=60, tag=掌飞寻宝Cookie
+ * cron "0 0 11-16/1 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.treasure.js, tag=掌飞寻宝
  *
  * =============== Quan X ===============
- * ^https?://bang\.qq\.com/app/speed/treasure/index\?* url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.treasure.js
- * 0 0 11-16/1 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.treasure.js, tag=掌飞寻宝, enabled=true
+ * ^https?://bang\.qq\.com/app/speed/treasure/index\?* url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.treasure.js
+ * 0 0 11-16/1 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.treasure.js, tag=掌飞寻宝, enabled=true
  *
  */
 

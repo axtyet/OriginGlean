@@ -3,10 +3,10 @@
 #!author=奶思
 #!category=奶思的模块
 #!homepage=https://github.com/fmz200/wool_scripts
-#!raw-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Shadowrocket/module/split/partJ/JD.com.srmodule
+#!raw-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Shadowrocket/module/split/partJ/JD.com.srmodule
 #!tg-channel=https://t.me/inaisi
 #!date=2026-11-11 21:17:23
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/JD.com.png
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/JD.com.png
 #############################################
 
 
@@ -37,7 +37,7 @@ IP-CIDR6,2402:db40:5100:1011::5/128,REJECT,no-resolve
 ^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=getWidgetV1052 - reject
 
 [Script]
-京东 = type=http-response, pattern=^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=(deliverLayer|getTabHomeInfo|myOrderInfo|orderTrackBusiness|personinfoBusiness|start|welcomeHome), script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/jingdong/jingdong.js, requires-body=true, timeout=60
+京东 = type=http-response, pattern=^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=(deliverLayer|getTabHomeInfo|myOrderInfo|orderTrackBusiness|personinfoBusiness|start|welcomeHome), script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/jingdong/jingdong.js, requires-body=true, timeout=60
 
 [MITM]
 hostname = %APPEND% api.m.jd.com, dns.jd.com

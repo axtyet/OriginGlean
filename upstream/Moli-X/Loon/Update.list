@@ -1,8 +1,8 @@
 #!name = 阻止 iOS 系统更新
 #!desc= 屏蔽 iOS 系统更新
 #!author=莫离
-#!homepage=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/Update.list
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/Update.png
+#!homepage=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/Update.list
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/Update.png
 #!edit=https://github.com/Moli-X/Resources/edit/main/Loon/Update.list
 
 

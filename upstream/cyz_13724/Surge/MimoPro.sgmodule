@@ -14,4 +14,4 @@
 [MITM]
 hostname = %APPEND% api.getmimo.com
 [Script]
-Mimo = type=http-response, pattern=https://api.getmimo.com/v1/subscriptions, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/MimoPro.js, requires-body=true, max-size=-1, timeout=60
+Mimo = type=http-response, pattern=https://api.getmimo.com/v1/subscriptions, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/MimoPro.js, requires-body=true, max-size=-1, timeout=60

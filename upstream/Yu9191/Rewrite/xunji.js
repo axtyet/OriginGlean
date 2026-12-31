@@ -6,8 +6,8 @@
 特别说明：不显示会员 直接用功能 
 重要强调： ！！！！！自己使用微信账号登陆 ！！！！！
 [rewrite_local]
-https://api.xunjiapp.cn/whole_user_info_checks_2 url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/xunji.js
-^https:\/\/xunji\.gxzckj\.com\/after310\/ios url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/xunji_no_update.js
+https://api.xunjiapp.cn/whole_user_info_checks_2 url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/xunji.js
+^https:\/\/xunji\.gxzckj\.com\/after310\/ios url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/xunji_no_update.js
 [mitm]
 hostname = api.xunjiapp.cn
 */

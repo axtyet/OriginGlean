@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Adblock4limbo.X
-// @namespace    https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/Adblock4limbo.user.js
+// @namespace    https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/Adblock4limbo.user.js
 // @version      0.4.01.16
 // @license      CC BY-NC-SA 4.0
 // @description  毒奶去广告计划油猴版；新增导航按钮；通过 JavaScript 移除Pornhub/搜索引擎（Bing/Google）广告及内容农场结果清除/泥巴影视/低端影视（可避免PC端10秒广告倒计时）/欧乐影院/独播库/ibvio/Jable（包含M3U8文件提取）/MissAv（禁止离开激活窗口视频自动暂停播放）/禁漫天堂/紳士漫畫/91porn/哔滴影视（加速跳过视频广告/避免反查）/555电影网（o8tv）等视频网站上的视频广告和图片广告，保持界面清爽干净无打扰！其他：优化PC端未登录状态访问知乎浏览体验（动态移除登录窗口/永远不会跳转至首页登录页面）；
@@ -142,69 +142,69 @@ var uBlockOrigin = {
     */
 
   chn0abortcurrentscript:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/chn-0.abort-current-script.js", // chn-0.abort-current-script.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/chn-0.abort-current-script.js", // chn-0.abort-current-script.js
   chn0setconstant:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/chn-0.set-constant.js", // chn-0.set-constant.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/chn-0.set-constant.js", // chn-0.set-constant.js
   abortcurrentscript:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.abort-current-script.js", // abort-current-script
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.abort-current-script.js", // abort-current-script
   abortonpropertyread:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.abort-on-property-read.js", // default.abort-on-property-read.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.abort-on-property-read.js", // default.abort-on-property-read.js
   abortonpropertywrite:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.abort-on-property-write.js", // default.abort-on-property-write.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.abort-on-property-write.js", // default.abort-on-property-write.js
   abortonstacktrace:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.abort-on-stack-trace.js", // abort-on-stack-trace.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.abort-on-stack-trace.js", // abort-on-stack-trace.js
   addEventListenerdefuser:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.addEventListener-defuser.js", // default.addEventListener-defuser.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.addEventListener-defuser.js", // default.addEventListener-defuser.js
   alertbuster:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.alert-buster.js", // default.alert-buster.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.alert-buster.js", // default.alert-buster.js
   cookieremover:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.cookie-remover.js", // default.cookie-remover.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.cookie-remover.js", // default.cookie-remover.js
   disablenewtablinks:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.disable-newtab-links.js", // default.disable-newtab-links.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.disable-newtab-links.js", // default.disable-newtab-links.js
   evaldataprune:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.evaldata-prune.js", // default.evaldata-prune.js
-  jsonprune: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.json-prune.js", // default.json-prune.js
-  m3uprune: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.m3u-prune.js", // default.m3u-prune.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.evaldata-prune.js", // default.evaldata-prune.js
+  jsonprune: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.json-prune.js", // default.json-prune.js
+  m3uprune: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.m3u-prune.js", // default.m3u-prune.js
   nanosetIntervalbooster:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.nano-setInterval-booster.js", // default.nano-setInterval-booster.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.nano-setInterval-booster.js", // default.nano-setInterval-booster.js
   nanosetTimeoutbooster:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.nano-setTimeout-booster.js", // default.nano-setTimeout-booster.js
-  noevalif: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.noeval-if.js", // default.noeval-if.js
-  nofetchif: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.no-fetch-if.js", // default.no-fetch-if.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.nano-setTimeout-booster.js", // default.nano-setTimeout-booster.js
+  noevalif: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.noeval-if.js", // default.noeval-if.js
+  nofetchif: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.no-fetch-if.js", // default.no-fetch-if.js
   norequestAnimationFrameif:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.no-requestAnimationFrame-if.js", // default.no-requestAnimationFrame-if.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.no-requestAnimationFrame-if.js", // default.no-requestAnimationFrame-if.js
   nosetIntervalif:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.no-setInterval-if.js", // default.no-setInterval-if.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.no-setInterval-if.js", // default.no-setInterval-if.js
   nosetTimeoutif:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.no-setTimeout-if.js", // default.no-setTimeout-if.js
-  nowebrtc: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.nowebrtc.js", // default.nowebrtc.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.no-setTimeout-if.js", // default.no-setTimeout-if.js
+  nowebrtc: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.nowebrtc.js", // default.nowebrtc.js
   nowindowopenif:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.no-window-open-if.js", // default.no-window-open-if.js
-  noxhrif: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.no-xhr-if.js", // default.no-xhr-if.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.no-window-open-if.js", // default.no-window-open-if.js
+  noxhrif: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.no-xhr-if.js", // default.no-xhr-if.js
   refreshdefuser:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.refresh-defuser.js", // default.refresh-defuser.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.refresh-defuser.js", // default.refresh-defuser.js
   removeattr:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.remove-attr.js", // default.remove-attr.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.remove-attr.js", // default.remove-attr.js
   removeclass:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.remove-class.js", // default.remove-class.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.remove-class.js", // default.remove-class.js
   removenodetext:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.remove-node-text.js", // default.remove-node-text.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.remove-node-text.js", // default.remove-node-text.js
   replacenodetext:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.replace-node-text.js", // default.replace-node-text.js
-  setattr: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.set-attr.js", // default.set-attr.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.replace-node-text.js", // default.replace-node-text.js
+  setattr: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.set-attr.js", // default.set-attr.js
   setconstant:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.set-constant.js", // default.set-constant.js
-  setcookie: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.set-cookie.js", // default.set-cookie.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.set-constant.js", // default.set-constant.js
+  setcookie: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.set-cookie.js", // default.set-cookie.js
   setlocalstorageitem:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.set-local-storage-item.js", // set-local-storage-item.js
-  spoofcss: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.spoof-css.js", // default.spoof-css.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.set-local-storage-item.js", // set-local-storage-item.js
+  spoofcss: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.spoof-css.js", // default.spoof-css.js
   trustedsetconstant:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.trusted-set-constant.js", // default.trusted-set-constant.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.trusted-set-constant.js", // default.trusted-set-constant.js
   trustedsetcookie:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.trusted-set-cookie.js", // default.trusted-set-cookie.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.trusted-set-cookie.js", // default.trusted-set-cookie.js
   windowcloseif:
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.window-close-if.js", // default.window-close-if.js
-  xmlprune: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/scripting/scriptlet/default.xml-prune.js" // default.xml-prune.js
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.window-close-if.js", // default.window-close-if.js
+  xmlprune: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/scripting/scriptlet/default.xml-prune.js" // default.xml-prune.js
 };
 
 var js_common = {
@@ -216,7 +216,7 @@ var css_common = {
   /*如若需同步至 https://greasyfork.org/zh-CN 则需将本常量删除；
      这将导致审核不通过且脚本有被 GreasyFork 管理员 删除的风险；
     */
-  gehr: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/CSS/Adblock4limbo.user.css"
+  gehr: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/CSS/Adblock4limbo.user.css"
 };
 
 // 暂时 third_party_fileX('link', css_common.gehr, 'head'); // 动态引入 ublcok origin 通用去广告样式；

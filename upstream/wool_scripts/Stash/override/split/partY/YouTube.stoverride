@@ -11,7 +11,7 @@ category: |-
 homepage: |-
   https://github.com/fmz200/wool_scripts
 raw-url: |-
-  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Stash/override/split/partY/YouTube.stoverride
+  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Stash/override/split/partY/YouTube.stoverride
 tg-channel: |-
   https://t.me/inaisi
 date: |-
@@ -53,8 +53,8 @@ http:
 
 script-providers:
   "youtube.response_13":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Maasea/Script/Youtube/youtube.response.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Maasea/Script/Youtube/youtube.response.js
     interval: 86400
   "youtube.request.init_14":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Maasea/Script/Youtube/youtube.request.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Maasea/Script/Youtube/youtube.request.js
     interval: 86400

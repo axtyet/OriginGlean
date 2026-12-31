@@ -4,7 +4,7 @@ https://raw.githubusercontent.com/zZPiglet/Task/master/asset/UnblockURLinWeChat.
 
 hostname = weixin110.qq.com, security.wechat.com
 
-^https\:\/\/(weixin110\.qq|security.wechat)\.com\/cgi-bin\/mmspamsupport-bin\/newredirectconfirmcgi\? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/weixin110.js
+^https\:\/\/(weixin110\.qq|security.wechat)\.com\/cgi-bin\/mmspamsupport-bin\/newredirectconfirmcgi\? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/weixin110.js
 
 */
 

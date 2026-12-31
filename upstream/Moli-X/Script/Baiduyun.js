@@ -1,7 +1,7 @@
 /*************
 [rewrite_remote]
 # > 百度云倍速
-^https:\/\/pan\.baidu\.com\/rest\/2\.0\/membership\/user url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Baiduyun.js
+^https:\/\/pan\.baidu\.com\/rest\/2\.0\/membership\/user url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Baiduyun.js
 
 [mitm]
 hostname = pan.baidu.com

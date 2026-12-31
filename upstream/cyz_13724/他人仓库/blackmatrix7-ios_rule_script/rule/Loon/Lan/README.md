@@ -36,15 +36,15 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/Lan/Lan.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/Lan/Lan.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/Lan/Lan.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/Lan/Lan.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/Lan/Lan.list
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/Lan/Lan.list
 
 **RELEASE分支 (不定时更新)**
 
@@ -67,7 +67,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 
 《本地局域网地址》的数据来自以下链接，如与本项目的《本地局域网地址》规则混合使用，可能会造成规则大量重复。
 
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ACL4SSR/Clash/LocalAreaNetwork.list
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ACL4SSR/Clash/LocalAreaNetwork.list
 - https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/LAN.list
 - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/lancidr.txt
 - https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/private.txt

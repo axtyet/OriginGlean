@@ -3,7 +3,7 @@
 解锁会员 支持无水印下载 无水印保存 
 部分功能未测试
 [rewrite_local]
-https:\/\/api\.mindyushu\.com\/user\/(get-apple-member|me|storage-info) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/xunjian.js
+https:\/\/api\.mindyushu\.com\/user\/(get-apple-member|me|storage-info) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/xunjian.js
 
 
 [mitm] 

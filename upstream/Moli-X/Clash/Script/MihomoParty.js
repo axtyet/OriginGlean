@@ -1,5 +1,5 @@
 /************** 参考 Verge Rev 示例 Script 配置***************************************
- * 链  接 :https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Script/MihomoParty.js            
+ * 链  接 :https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Script/MihomoParty.js            
  * Clash Verge Rev (Version ≥ 17.2) & Mihomo-Party (Version ≥ 0.5.8)
  * 最后更新时间:   2024-01-04 23:21
  **********************************************************************************/
@@ -140,7 +140,7 @@ function DNSLeaksMain(settings) {
     interval: 86400,
     behavior: "domain",
     format: "text",
-    url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Filter/DNSLeaks.list"
+    url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Filter/DNSLeaks.list"
   };
   settings['rule-providers']['DNSLeaks'] = newProvider;
 

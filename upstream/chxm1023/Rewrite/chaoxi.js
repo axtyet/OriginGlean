@@ -9,7 +9,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/tide-api\.moreless\.io\/v\d\/users\/self url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/chaoxi.js
+^https?:\/\/tide-api\.moreless\.io\/v\d\/users\/self url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/chaoxi.js
 
 [mitm]
 hostname = tide-api.moreless.io

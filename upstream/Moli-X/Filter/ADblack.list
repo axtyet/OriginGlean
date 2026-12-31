@@ -324,7 +324,7 @@ HOST,log.51wnl-cq.com, reject
 HOST,r.51wnl-cq.com, reject
 
 # > 屏蔽苹果系统更新 已经拿出去单独配置
-# https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/filter/apple.conf
+# https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/filter/apple.conf
 
 # > 优酷
 HOST-SUFFIX,atm.youku.com, reject

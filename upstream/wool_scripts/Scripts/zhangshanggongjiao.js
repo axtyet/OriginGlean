@@ -7,7 +7,7 @@
 
  [rewrite_local]
  # 掌上公交微信小程序去除广告（2022-03-01）
- https?:\/\/wx\.mygolbs\.com\/WxBusServer\/ApiData\.do url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/zhangshanggongjiao.js
+ https?:\/\/wx\.mygolbs\.com\/WxBusServer\/ApiData\.do url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/zhangshanggongjiao.js
 
  [mitm]
  hostname=wx.mygolbs.com

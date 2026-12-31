@@ -35,7 +35,7 @@
         "https://raw.githubusercontent.com/Orz-3/mini/master/github.png",
         "https://raw.githubusercontent.com/Orz-3/task/master/github.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/github.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/github.js"
     },
     {
       "id": "Flow",
@@ -60,7 +60,7 @@
         "https://raw.githubusercontent.com/58xinian/icon/master/flow_mini.png",
         "https://raw.githubusercontent.com/58xinian/icon/master/flow.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/flow.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/flow.js"
     },
     {
       "id": "Steam",
@@ -85,7 +85,7 @@
         "https://raw.githubusercontent.com/Orz-3/mini/master/steam.png",
         "https://raw.githubusercontent.com/Orz-3/task/master/steam.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/steam.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/steam.js"
     },
     {
       "id": "Zongheng",
@@ -110,7 +110,7 @@
         "https://raw.githubusercontent.com/Orz-3/mini/master/zongheng.png",
         "https://raw.githubusercontent.com/Orz-3/task/master/zongheng.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/zongheng.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/zongheng.js"
     },
     {
       "id": "Telegram",
@@ -144,7 +144,7 @@
         "https://raw.githubusercontent.com/58xinian/icon/master/telegram_mini.png",
         "https://raw.githubusercontent.com/58xinian/icon/master/telegram.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/telegram.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/telegram.js"
     },
     {
       "id": "Caiyun",
@@ -203,7 +203,7 @@
         "https://raw.githubusercontent.com/Orz-3/mini/master/caiyun.png",
         "https://raw.githubusercontent.com/Orz-3/task/master/caiyun.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/caiyun.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/caiyun.js"
     },
     {
       "id": "running-mode",
@@ -283,8 +283,8 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/assets/icons/Surge_run_transparent1.png?raw=true",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/assets/icons/Surge_run1.png?raw=true"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/assets/icons/Surge_run_transparent1.png?raw=true",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/assets/icons/Surge_run1.png?raw=true"
       ]
     },
     {
@@ -389,8 +389,8 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/assets/icons/Surge_run_transparent.png?raw=true",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/assets/icons/Surge_run.png?raw=true"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/assets/icons/Surge_run_transparent.png?raw=true",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/assets/icons/Surge_run.png?raw=true"
       ]
     },
     {
@@ -473,7 +473,7 @@
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/COVID-19.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/nCov.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/nCov.js"
     }
   ]
 }

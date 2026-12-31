@@ -2,8 +2,8 @@
 #!desc = 若解锁地区没有可手动输入
 #!openUrl = 
 #!author = 莫离
-#!homepage = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/TikTok.plugin
-#!icon = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/Tiktok.png
+#!homepage = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/TikTok.plugin
+#!icon = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/Tiktok.png
 #!select = TikTok解锁地区,日本,韩国,英国,美国,台湾,香港,新加坡,法国,马来西亚,菲律宾,泰国,手动输入
 #!input = 手动输入地区代码[可选]
 #!edit=https://github.com/Moli-X/Resources/edit/main/Loon/TikTok.plugin

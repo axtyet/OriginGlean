@@ -11,7 +11,7 @@
 DOMAIN-SUFFIX,gongkaoleida.com,DIRECT
 
 [Script]
-http-response ^https?:\/\/api\.gongkaoleida\.com\/api\/(?:v[\d_]+\/(?:ad\/info|getGlobalPopupInfo|getUserOpenCreenAdStatus|index\/operate|my\/index|faq\/remind\/index|remind\/examDynamic)|home\/v[\d_]+\/(?:index|enterprise\/header))(?:\?|$) script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Hey-sayiwanna/Gongkaoleida/GongkaoleidaPure.v6.js, requires-body=true, timeout=10, tag=Hey公考雷达！
+http-response ^https?:\/\/api\.gongkaoleida\.com\/api\/(?:v[\d_]+\/(?:ad\/info|getGlobalPopupInfo|getUserOpenCreenAdStatus|index\/operate|my\/index|faq\/remind\/index|remind\/examDynamic)|home\/v[\d_]+\/(?:index|enterprise\/header))(?:\?|$) script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Hey-sayiwanna/Gongkaoleida/GongkaoleidaPure.v6.js, requires-body=true, timeout=10, tag=Hey公考雷达！
 
 [Mitm]
 hostname = api.gongkaoleida.com

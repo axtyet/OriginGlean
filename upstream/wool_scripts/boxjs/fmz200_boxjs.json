@@ -45,8 +45,8 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/xiaohongshu.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/xiaohongshu.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/xiaohongshu.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/xiaohongshu.png"
       ],
       "author": "@fmz200",
       "repo": "https://github.com/fmz200/wool_scripts"
@@ -72,8 +72,8 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/AliYunDrive.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/AliYunDrive.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/AliYunDrive.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/AliYunDrive.png"
       ],
       "author": "@fmz200",
       "repo": "https://github.com/fmz200/wool_scripts"
@@ -99,8 +99,8 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/dalanshu.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/dalanshu.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/dalanshu.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/dalanshu.png"
       ],
       "author": "@fmz200",
       "repo": "https://github.com/fmz200/wool_scripts"
@@ -136,8 +136,8 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/smzdm.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/smzdm.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/smzdm.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/smzdm.png"
       ],
       "author": "@fmz200",
       "repo": "https://github.com/fmz200/wool_scripts"
@@ -163,8 +163,8 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/oil.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/oil.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/oil.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/oil.png"
       ],
       "author": "@fmz200",
       "repo": "https://github.com/fmz200/wool_scripts"
@@ -200,8 +200,8 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/didi.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/didi.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/didi.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/didi.png"
       ],
       "author": "@passerby-b",
       "repo": "https://github.com/fmz200/wool_scripts",
@@ -256,12 +256,12 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/kuaishou.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/kuaishou.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/kuaishou.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/kuaishou.png"
       ],
       "author": "@passerby-b",
       "repo": "https://github.com/fmz200/wool_scripts",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/kuaishou/ks_fruit.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/kuaishou/ks_fruit.js"
     },
     {
       "id": "fmz200_pdd_fruit",
@@ -295,10 +295,10 @@
       ],
       "author": "@fmz200",
       "repo": "https://github.com/fmz200/wool_scripts",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/pinduoduo/pdd_guoyuan.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/pinduoduo/pdd_guoyuan.js",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/pinduoduo.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/pinduoduo.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/pinduoduo.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/pinduoduo.png"
       ]
     },
     {
@@ -334,8 +334,8 @@
       "author": "@fmz200",
       "repo": "https://github.com/fmz200/wool_scripts",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/meituan.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/meituan.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/meituan.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/meituan.png"
       ]
     },
     {
@@ -373,12 +373,12 @@
       "scripts": [
         {
           "name": "晓晓优选每日任务",
-          "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/xxyx/xxyx_signin.js"
+          "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/xxyx/xxyx_signin.js"
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/xxyx_01.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/xxyx_01.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/xxyx_01.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/xxyx_01.png"
       ]
     },
     {
@@ -410,8 +410,8 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/wmbwc.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/wmbwc.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/wmbwc.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/wmbwc.png"
       ]
     },
     {
@@ -439,12 +439,12 @@
       "scripts": [
         {
           "name": "奇瑞汽车App签到",
-          "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/chery/cheryAppSignin.js"
+          "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/chery/cheryAppSignin.js"
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/chery.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/chery.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/chery.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/chery.png"
       ]
     },{
       "id": "fmz200_PingMe",
@@ -471,12 +471,12 @@
       "scripts": [
         {
           "name": "PingMe每日签到",
-          "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/PingMe/PingMeSignin.js"
+          "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/PingMe/PingMeSignin.js"
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/PingMe.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/PingMe.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/PingMe.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/PingMe.png"
       ]
     },
     {
@@ -522,10 +522,10 @@
       "author": "@fmz200",
       "repo": "https://github.com/fmz200/wool_scripts",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/airport/airport.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/airport/airport.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/airport/airport.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/airport/airport.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/scripts/airport_fetch_notice.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/scripts/airport_fetch_notice.js"
     },
     {
       "id": "fmz200_testflight",
@@ -563,10 +563,10 @@
         }
       ],
       "author": "@fmz200",
-      "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/TestFlight/AutoJoinTF.js",
+      "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/TestFlight/AutoJoinTF.js",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/TestFlight_03.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/TestFlight_03.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/TestFlight_03.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/TestFlight_03.png"
       ]
     },
     {
@@ -576,7 +576,7 @@
         "TESTFLIGHT-ACCOUNT"
       ],
       "descs_html": [
-        "<h4 align=\"center\">脚本说明以及配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/TestFlight/TestFlightAccount.js\">脚本注释</a></h4>"
+        "<h4 align=\"center\">脚本说明以及配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/TestFlight/TestFlightAccount.js\">脚本注释</a></h4>"
       ],
       "settings": [
         {
@@ -596,10 +596,10 @@
         }
       ],
       "author": "@NobyDa",
-      "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/TestFlight/TestFlightAccount.js",
+      "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/TestFlight/TestFlightAccount.js",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/TestFlight_01.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/TestFlight_01.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/TestFlight_01.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/TestFlight_01.png"
       ]
     },
     {
@@ -622,8 +622,8 @@
       "author": "@fmz200",
       "repo": "https://github.com/fmz200/wool_scripts",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Macat.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Macat.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Macat.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Macat.png"
       ]
     },
     {
@@ -685,18 +685,18 @@
       "scripts": [
         {
           "name": "建行生活签到",
-          "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/jhsh_checkIn.js"
+          "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/jhsh_checkIn.js"
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/ccbLife.jpg",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/ccbLife.jpg"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/ccbLife.jpg",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/ccbLife.jpg"
       ]
     },
     {
       "id": "fmz200_douyuYubaSign",
       "name": "斗鱼鱼吧签到",
-      "desc_html": "⚠️使用说明</br>详情【<a href='https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/douyu/yubaSign.js'><font class='red--text'>点我查看</font></a>】",
+      "desc_html": "⚠️使用说明</br>详情【<a href='https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/douyu/yubaSign.js'><font class='red--text'>点我查看</font></a>】",
       "keys": [
         "CookieDY",
         "GroupDY"
@@ -751,10 +751,10 @@
       ],
       "author": "@demo2099, @lowking, @fmz200",
       "repo": "https://github.com/fmz200/wool_scripts",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/douyu/yubaSign.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/douyu/yubaSign.js",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/douyu.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/douyu.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/douyu.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/douyu.png"
       ]
     },
     {
@@ -782,12 +782,12 @@
       "scripts": [
         {
           "name": "微博每日签到",
-          "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibo_signin.js"
+          "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibo_signin.js"
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Weibo-00.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Weibo-00.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Weibo-00.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Weibo-00.png"
       ]
     },
     {
@@ -835,8 +835,8 @@
       "repo": "https://github.com/fmz200/wool_scripts",
       "script": "https://github.com/toulanboy/scripts/raw/master/weibo/weibotalk.js",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/WeiboTalk.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/WeiboTalk.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/WeiboTalk.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/WeiboTalk.png"
       ]
     },
     {
@@ -932,8 +932,8 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/X.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/X.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/X.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/X.png"
       ],
       "author": "@fmz200",
       "repo": "https://github.com/fmz200/wool_scripts"

@@ -8,7 +8,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/(api|member)\.aliyundrive\.com url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/AliYun/AliYun_Vip.js
+^https?:\/\/(api|member)\.aliyundrive\.com url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/AliYun/AliYun_Vip.js
 
 [mitm]
 hostname = *.aliyundrive.com

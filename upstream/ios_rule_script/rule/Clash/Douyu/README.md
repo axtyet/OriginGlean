@@ -34,15 +34,15 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Douyu/Douyu.yaml
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Douyu/Douyu.yaml
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Douyu/Douyu.yaml
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Douyu/Douyu.yaml
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Douyu/Douyu.yaml
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Douyu/Douyu.yaml
 
 **RELEASE分支 (不定时更新)**
 
@@ -65,9 +65,9 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 
 《斗鱼》的数据来自以下链接，如与本项目的《斗鱼》规则混合使用，可能会造成规则大量重复。
 
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ACL4SSR/Clash/Ruleset/Douyu.list
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ACL4SSR/Clash/Ruleset/Douyu.list
 - https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/DouYu.list
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ACL4SSR/Clash/Providers/Ruleset/Douyu.yaml
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ACL4SSR/Clash/Providers/Ruleset/Douyu.yaml
 
 
 感谢以上规则作者的辛勤付出（排名不分先后）。

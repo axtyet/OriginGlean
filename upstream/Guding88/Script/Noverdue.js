@@ -3,8 +3,8 @@
 ‎Noverdue：https://apps.apple.com/app/id1492210816
 
 [rewrite_local]
-^https?:\/\/api\.revenuecat\.com\/v1\/(subscribers\/[^\/]+$|receipts$) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Guding88/Script/Noverdue.js
-^https?:\/\/api\.revenuecat\.com\/v1\/(subscribers\/[^\/]+$|receipts$) url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Guding88/Script/Noverdue.js
+^https?:\/\/api\.revenuecat\.com\/v1\/(subscribers\/[^\/]+$|receipts$) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Guding88/Script/Noverdue.js
+^https?:\/\/api\.revenuecat\.com\/v1\/(subscribers\/[^\/]+$|receipts$) url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Guding88/Script/Noverdue.js
 
 [MITM]
 hostname = api.revenuecat.com

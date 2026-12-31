@@ -29,15 +29,15 @@ KKBOX规则由《RULE GENERATOR 规则生成器》自动生成。
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/KKBOX/KKBOX.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/KKBOX/KKBOX.list
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/KKBOX/KKBOX.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/KKBOX/KKBOX.list
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Loon/KKBOX/KKBOX.list
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Loon/KKBOX/KKBOX.list
 
 **RELEASE分支 (不定时更新)**
 
@@ -62,9 +62,9 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 
 - https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/KKBOX.list
 - https://raw.githubusercontent.com/DivineEngine/Profiles/master/Surge/Ruleset/StreamingMedia/Music/KKBOX.list
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ACL4SSR/Clash/Ruleset/KKBOX.list
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ACL4SSR/Clash/Ruleset/KKBOX.list
 - https://rules.kr328.app/kkbox.yaml
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ACL4SSR/Clash/Providers/Ruleset/KKBOX.yaml
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ACL4SSR/Clash/Providers/Ruleset/KKBOX.yaml
 
 
 感谢以上规则作者的辛勤付出（排名不分先后）。

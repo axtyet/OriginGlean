@@ -4,7 +4,7 @@
 
 [rewrite_local]
 
-https://teleprompter-api.quthing.com/vip/state url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/lgtcq.js
+https://teleprompter-api.quthing.com/vip/state url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/lgtcq.js
 
 
 [mitm]

@@ -38,7 +38,7 @@ const CONFIG = {
   // 唯一目标文件：重写与分流统一写入 rewrite.snippet
   outputFile: path.join(baseDir, 'QuantumultX', 'rewrite', 'rewrite.snippet'),
   dbPath: path.join(baseDir, 'db', 'inaisi.db'),
-  repoRawBase: 'https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/rewrite/split',
+  repoRawBase: 'https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/rewrite/split',
   splitRelPath: 'QuantumultX/rewrite/split',
   rawCol: 'quanx_raw_url',
   importCol: 'quanx_import_url',
@@ -53,8 +53,8 @@ const CONFIG = {
     '#!desc=(支持约730款APP/小程序)针对部分APP和小程序广告进行拦截，某些APP要清除缓存或者重新安装拦截广告才会生效！',
     '#!author=奶思',
     '#!homepage=https://github.com/fmz200/wool_scripts',
-    '#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/gif/naisi-01.gif',
-    '#!raw-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/rewrite/rewrite.snippet',
+    '#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/gif/naisi-01.gif',
+    '#!raw-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/rewrite/rewrite.snippet',
     '#!tg-channel=https://t.me/inaisi',
     '#!date={date}'
   ]

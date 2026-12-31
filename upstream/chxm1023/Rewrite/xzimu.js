@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-http:\/\/apps\.tltgame\.com\/api\/user\/(updateStatus|randomRegister) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/xzimu.js
+http:\/\/apps\.tltgame\.com\/api\/user\/(updateStatus|randomRegister) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/xzimu.js
 
 [mitm]
 hostname = apps.tltgame.com

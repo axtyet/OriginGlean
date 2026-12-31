@@ -11,7 +11,7 @@ category: |-
 homepage: |-
   https://github.com/fmz200/wool_scripts
 raw-url: |-
-  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Surge/module/split/partF/FeiKeChaGuan.sgmodule
+  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Surge/module/split/partF/FeiKeChaGuan.sgmodule
 tg-channel: |-
   https://t.me/inaisi
 date: |-
@@ -53,7 +53,7 @@ http:
 
 script-providers:
   "飞客茶馆_21":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/fly.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/fly.js
     interval: 86400
   "飞客茶馆_22":
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/flyert.js

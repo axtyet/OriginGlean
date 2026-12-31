@@ -19,6 +19,6 @@ http:
 
 script-providers:
   "cereal-translator_90":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/CerealTrans.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/CerealTrans.js
     interval: 86400
 

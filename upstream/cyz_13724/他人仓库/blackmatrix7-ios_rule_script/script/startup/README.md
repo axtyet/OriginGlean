@@ -13,24 +13,24 @@
 ## 模块
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/startup/startup.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/startup/startup.sgmodule
 ```
 
 ## 插件
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/startup/startup.lnplugin
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/startup/startup.lnplugin
 ```
 
 ## 重写
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/startup/startup.snippet
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/startup/startup.snippet
 ```
 
 ## 覆写
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/startup/startup.stoverride
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/startup/startup.stoverride
 ```
 

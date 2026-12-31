@@ -1,5 +1,5 @@
 /***
-引用地址 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/streaming-ui-check.js
+引用地址 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/streaming-ui-check.js
 
 For Quantumult-X 598+ ONLY!!
 2022-12-16
@@ -19,7 +19,7 @@ const BASE_URL_Discovery_token =
 const BASE_URL_Discovery = "https://us1-prod-direct.discoveryplus.com/users/me";
 const link = {
   "media-url":
-    "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/img/southpark/7.png"
+    "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/img/southpark/7.png"
 };
 const policy_name = "Netflix"; //填入你的 netflix 策略组名
 const arrow = " ➟ ";

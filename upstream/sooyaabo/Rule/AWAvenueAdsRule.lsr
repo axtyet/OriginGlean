@@ -1,10 +1,10 @@
-# 原始链接：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list
+# 原始链接：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list
 # Title: AWAvenue Ads Rule
 # Total lines: 902
 # Version: 1.6.9-release
 # Update time: 2025-12-23 20:06:33 UTC+8
 # Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
-# License: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/LICENSE
+# License: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/LICENSE
 DOMAIN, 1500020991.vodplayer.wxamedia.com
 DOMAIN, 1500022744.vodplayer.wxamedia.com
 DOMAIN, 1500026601.vodplayer.wxamedia.com

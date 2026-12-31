@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/chongrichang-api-new\.eveningperson\.com\/v\d+\/User\/getUserInfo url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/chongrichang.js
+^https?:\/\/chongrichang-api-new\.eveningperson\.com\/v\d+\/User\/getUserInfo url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/chongrichang.js
 
 [mitm]
 hostname = chongrichang-api-new.eveningperson.com

@@ -7,7 +7,7 @@
 **************************************
 
 [rewrite_local]
-https://jk.dmzgame.com/users/info url script-echo-response https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/sanzhanzhan.js
+https://jk.dmzgame.com/users/info url script-echo-response https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/sanzhanzhan.js
 
 
 [mitm]

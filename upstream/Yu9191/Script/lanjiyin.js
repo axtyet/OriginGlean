@@ -3,7 +3,7 @@
 TG：ios151
 
 [rewrite_local]
-^https?:\/\/tk\.lanjiyin\.com\.cn\/tiku\/get_question_new_media.*? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/lanjiyin.js
+^https?:\/\/tk\.lanjiyin\.com\.cn\/tiku\/get_question_new_media.*? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/lanjiyin.js
 
 
 [mitm]

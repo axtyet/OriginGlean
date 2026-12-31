@@ -14,7 +14,7 @@ in_fname='./rtmp/Netflix.list'
 out_fname='../QuantumultX/rules/Netflix.list'
 
 def download():
-    DATA_URL='https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/Netflix/Netflix.list'
+    DATA_URL='https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/Netflix/Netflix.list'
     if os.path.exists(in_fname):
         os.remove(in_fname)
         print("Netflix.list临时文件存在，已执行删除")

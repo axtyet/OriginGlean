@@ -30,15 +30,15 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Stash/AdvertisingScript/AdvertisingScript.stoverride
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Stash/AdvertisingScript/AdvertisingScript.stoverride
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Stash/AdvertisingScript/AdvertisingScript.stoverride
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Stash/AdvertisingScript/AdvertisingScript.stoverride
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Stash/AdvertisingScript/AdvertisingScript.stoverride
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Stash/AdvertisingScript/AdvertisingScript.stoverride
 
 **RELEASE分支 (不定时更新)**
 
@@ -61,8 +61,8 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 
 《脚本去广告》的数据来自以下链接，如与本项目的《脚本去广告》规则混合使用，可能造成部分重写重复。
 
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/zheye/zheye.lnplugin
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/startup/startup.lnplugin
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/zheye/zheye.lnplugin
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/startup/startup.lnplugin
 
 
 感谢以上规则作者的辛勤付出（排名不分先后）。

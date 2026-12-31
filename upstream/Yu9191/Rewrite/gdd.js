@@ -5,7 +5,7 @@
 
 [rewrite_local]
 
-https:\/\/gdd\.aixuexi\.com\/fox\/pad\/lesson\/(detail\/ispart|list) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/gdd.js
+https:\/\/gdd\.aixuexi\.com\/fox\/pad\/lesson\/(detail\/ispart|list) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/gdd.js
 [mitm]
 hostname = gdd.aixuexi.com
 

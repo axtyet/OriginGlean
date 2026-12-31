@@ -10,9 +10,9 @@ promotion.waimai.meituan.com
 
 [Script]
 # 注意获取Cookie有两条脚本
-http-request ^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/entry script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js
-http-request ^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/doaction script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js,requires-body=true
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wmmeituan/wmmeituan.js
+http-request ^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/entry script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js
+http-request ^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/doaction script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js,requires-body=true
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wmmeituan/wmmeituan.js
 ```
 
 ## 配置 (QuanX)

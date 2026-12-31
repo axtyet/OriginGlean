@@ -3,7 +3,7 @@
 
 【仓库地址】https://github.com/evilbutcher/QuantumultX/tree/master（欢迎star🌟）
 
-【BoxJs】https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/evilbutcher.boxjs.json
+【BoxJs】https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/evilbutcher.boxjs.json
 
 【致谢】
 感谢Peng-YM的OpenAPI.js！
@@ -25,29 +25,29 @@
 【Surge】
 -----------------
 [Script]
-华住会获取签到Cookie = type=http-request, pattern = https:\/\/hweb-mbf\.huazhu\.com\/api\/signIn, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/hzh/hzh.js, requires-body=false
-华住会 = type=cron,cronexp=5 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/hzh/hzh.js
+华住会获取签到Cookie = type=http-request, pattern = https:\/\/hweb-mbf\.huazhu\.com\/api\/signIn, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/hzh/hzh.js, requires-body=false
+华住会 = type=cron,cronexp=5 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/hzh/hzh.js
 
 【Loon】
 -----------------
 [Script]
-http-request https:\/\/hweb-mbf\.huazhu\.com\/api\/signIn tag=华住会获取签到Cookie, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/hzh/hzh.js, requires-body=false
-cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/hzh/hzh.js, tag=华住会
+http-request https:\/\/hweb-mbf\.huazhu\.com\/api\/signIn tag=华住会获取签到Cookie, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/hzh/hzh.js, requires-body=false
+cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/hzh/hzh.js, tag=华住会
 
 【Quantumult X】
 -----------------
 [rewrite_local]
-https:\/\/hweb-mbf\.huazhu\.com\/api\/signIn url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/hzh/hzh.js
+https:\/\/hweb-mbf\.huazhu\.com\/api\/signIn url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/hzh/hzh.js
 
 [task_local]
-5 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/hzh/hzh.js, tag=华住会
+5 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/hzh/hzh.js, tag=华住会
 
 【All App MitM】
 hostname = hweb-mbf.huazhu.com
 
 【Icon】
-透明：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/hzh_tran.png
-彩色：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/hzh.png
+透明：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/hzh_tran.png
+彩色：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/hzh.png
 */
 
 const $ = new API("hzh", true);
@@ -216,7 +216,7 @@ function getCookie() {
 /**
  * OpenAPI
  * @author: Peng-YM
- * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/OpenAPI/README.md
+ * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/OpenAPI/README.md
  */
 function ENV() {
   const isQX = typeof $task !== "undefined";

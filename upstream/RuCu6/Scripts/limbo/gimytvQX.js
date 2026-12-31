@@ -1,4 +1,4 @@
-// 引用地址 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/surge_gimy.js
+// 引用地址 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/surge_gimy.js
 
 let Old = "</body>";
 let New =

@@ -5,4 +5,4 @@
 hostname = %APPEND% sweixin.hisense.com
 
 [Script]
-海信数据 = type=http-response,pattern=^https:\/\/sweixin\.hisense\.com\/ecrp\/member\/initMember,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/Hisense.js
+海信数据 = type=http-response,pattern=^https:\/\/sweixin\.hisense\.com\/ecrp\/member\/initMember,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/Hisense.js

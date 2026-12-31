@@ -11,13 +11,13 @@
  * IPA文件长按分享至IPA-Installer快捷指令(iOS14跳过)，完成后再分享至Jsbox/pythonista分享扩展. 
  * 
  * 
- * QuanX重写: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/IPA-Installer.snippet
+ * QuanX重写: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/IPA-Installer.snippet
  * 
- * Surge模块: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/Module/IPA_install.sgmodule
+ * Surge模块: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/Module/IPA_install.sgmodule
  * 
- * loon插件: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Loon/Loon_IPA_Installer.plugin
+ * loon插件: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Loon/Loon_IPA_Installer.plugin
  * 
- * Stash覆写: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Stash/IPA-Installer.stoverride
+ * Stash覆写: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Stash/IPA-Installer.stoverride
  * 
  * 快捷指令(iOS15+): https://www.icloud.com/shortcuts/4a121aa54cae4619a952baa29e044e30
  * 
@@ -25,7 +25,7 @@
  * 
  * JSBox脚本: https://xteko.com/redir?url=https%3A%2F%2Fraw.githubusercontent.com%2FNobyDa%2FScript%2Fmaster%2FIPA-Installer%2FIPA-Installer-JSBox.js&name=IPA%20Installer%20%28NobyDa%29
  * 
- * Pythonista脚本: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/IPA-Installer/IPA-Installer-Pythonista.py
+ * Pythonista脚本: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/IPA-Installer/IPA-Installer-Pythonista.py
  */
 
 const $ = new compatible_tool();

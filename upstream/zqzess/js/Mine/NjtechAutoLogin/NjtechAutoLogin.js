@@ -2,7 +2,7 @@
 【南京工业大学校园网自动登录】@zqzess
 【仓库地址】https://github.com/zqzess/rule_for_quantumultX（欢迎star🌟）
 【仓库地址】https://github.com/zqzess/Njtech-AutoLogin（欢迎star🌟）
-【BoxJs】https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/boxjs.json
+【BoxJs】https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/boxjs.json
 【更新时间】2022-7-1
 【致谢】
 感谢Peng-YM的OpenAPI.js！
@@ -30,12 +30,12 @@
 **模块安装的脚本需要借助boxjs填写或者在surge $persistentStore内添加字段**
 - > $persistentStore 添加字段njtechAutoLogin,填入 {"njtech_id":"学号","njtech_pwd":"密码","njtech_option":"@telecom"}
 - > [BoxJs说明文档](https://github.com/chavyleung/boxjs-doc)
-- > [BoxJs模块](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule)
+- > [BoxJs模块](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule)
 - > boxjs模块开启后访问`http://boxjs.com`,添加下面的链接订阅boxjs应用
-- > [boxjs内订阅](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/boxjs.json)
+- > [boxjs内订阅](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/boxjs.json)
 
 [Script]
-NjetchAutologin = type=event,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/NjtechAutoLogin/NjtechAutoLogin.js,event-name=network-changed,timeout=6
+NjetchAutologin = type=event,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/NjtechAutoLogin/NjtechAutoLogin.js,event-name=network-changed,timeout=6
 
 ########################
 
@@ -49,15 +49,15 @@ QuantumultX的好处就是可以不用启动QuantumultX就可以运行脚本，�
 **本地存放脚本的可以把学号密码写死脚本内，远程的需要订阅boxjs配置文件填写账户密码**
 
 - > [BoxJs说明文档](https://github.com/chavyleung/boxjs-doc)
-- > [BoxJs重写订阅](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.quanx.conf)
+- > [BoxJs重写订阅](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.quanx.conf)
 - > boxjs模块开启后访问`http://boxjs.com`,添加下面的链接订阅boxjs应用
-- > [boxjs内订阅](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/boxjs.json)
+- > [boxjs内订阅](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/boxjs.json)
 
 
 QuantumultX配置文件`[task_local]`   添加以下链接
 
 [task_local]
-0 7 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/NjtechAutoLogin/NjtechAutoLogin.js, tag=南京工业大学校园网自动登录
+0 7 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/NjtechAutoLogin/NjtechAutoLogin.js, tag=南京工业大学校园网自动登录
 
 ##########################
 
@@ -264,7 +264,7 @@ function startLogin() {
 /**
  * OpenAPI
  * @author: Peng-YM
- * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/OpenAPI/README.md
+ * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/OpenAPI/README.md
  */
 function ENV() {
     const isQX = typeof $task !== "undefined";

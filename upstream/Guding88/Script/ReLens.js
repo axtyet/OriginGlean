@@ -3,7 +3,7 @@
 ReLens：https://apps.apple.com/app/id1638027598
 
 [rewrite_local]
-^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Guding88/Script/ReLens.js
+^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Guding88/Script/ReLens.js
 
 [MITM]
 hostname = buy.itunes.apple.com

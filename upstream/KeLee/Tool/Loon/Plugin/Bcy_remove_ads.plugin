@@ -8,7 +8,7 @@
 
 [Script]
 # 移除图片视频水印
-http-response ^https:\/\/api\.bcy\.net\/apiv2\/item\/detail\? script-path = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KeLee/Resource/Script/Bcy/Bcy_remove_ads.js, requires-body = true, tag = 移除图片视频水印
+http-response ^https:\/\/api\.bcy\.net\/apiv2\/item\/detail\? script-path = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KeLee/Resource/Script/Bcy/Bcy_remove_ads.js, requires-body = true, tag = 移除图片视频水印
 
 [Mitm]
 hostname = api.bcy.net

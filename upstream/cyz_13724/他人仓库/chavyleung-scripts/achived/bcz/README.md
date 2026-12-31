@@ -15,9 +15,9 @@
 group.baicizhan.com
 
 [Script]
-http-request ^https://group\.baicizhan\.com/group/rewards? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bcz/bcz.cookie.js
+http-request ^https://group\.baicizhan\.com/group/rewards? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bcz/bcz.cookie.js
 
-cron "0 50 23 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bcz/bcz.js
+cron "0 50 23 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bcz/bcz.js
 ```
 
 ## 配置 (QuanX)

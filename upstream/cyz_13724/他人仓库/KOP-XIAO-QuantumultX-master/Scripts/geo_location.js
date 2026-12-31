@@ -1,6 +1,6 @@
  /***
   [task_local]
-  event-interaction https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/geo_location.js, tag=GeoIP 查询, img-url=location.fill.viewfinder.system
+  event-interaction https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/geo_location.js, tag=GeoIP 查询, img-url=location.fill.viewfinder.system
   
   @XIAO_KOP
 

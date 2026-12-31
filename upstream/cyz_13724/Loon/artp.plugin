@@ -13,4 +13,4 @@
 [MITM]
 hostname = gw.aoscdn.com
 [Script]
-http-response ^https:\/\/gw\.aoscdn\.com\/base\/vip\/v2\/vips$,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/artp.js, requires-body=true, timeout=60, tag=傲软投屏
+http-response ^https:\/\/gw\.aoscdn\.com\/base\/vip\/v2\/vips$,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/artp.js, requires-body=true, timeout=60, tag=傲软投屏

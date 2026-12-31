@@ -7,15 +7,15 @@
 脚本配置:
 -----------Surge------------
 [Script]
-捷径策略切换 = type=http-request,pattern=^http:\/\/nobyda\.policy,requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Shortcuts/PolicySwitch.js
+捷径策略切换 = type=http-request,pattern=^http:\/\/nobyda\.policy,requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Shortcuts/PolicySwitch.js
 
 --------QuantumuitX---------
 [rewrite_local]
-^http:\/\/nobyda\.policy url script-analyze-echo-response https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Shortcuts/PolicySwitch.js
+^http:\/\/nobyda\.policy url script-analyze-echo-response https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Shortcuts/PolicySwitch.js
 
 ------------Loon------------
 [Script]
-http-request ^http:\/\/nobyda\.policy script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Shortcuts/PolicySwitch.js, requires-body=true, tag=捷径策略切换
+http-request ^http:\/\/nobyda\.policy script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Shortcuts/PolicySwitch.js, requires-body=true, tag=捷径策略切换
 
 ----------------------------
 */

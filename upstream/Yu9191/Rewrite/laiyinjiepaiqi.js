@@ -4,7 +4,7 @@
 [rewrite_local]
 
 
-https://metronome-api\.quthing\.com/(login/mobile|vip/state) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/laiyinjiepaiqi.js
+https://metronome-api\.quthing\.com/(login/mobile|vip/state) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/laiyinjiepaiqi.js
 
 [mitm] 
 

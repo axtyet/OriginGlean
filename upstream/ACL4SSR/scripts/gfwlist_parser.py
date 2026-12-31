@@ -317,7 +317,7 @@ def generate_acl_file(domain_list, ip_list, filename, title="GFWList Rules"):
 # {title}
 # Generated from GFWList
 #
-# 更新记录 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ACL4SSR/more/New.md
+# 更新记录 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ACL4SSR/more/New.md
 #
 #**********************************************************************
 

@@ -2,7 +2,7 @@
   "id": "BoxSetting.lowking",
   "name": "偏好设置(lowking)",
   "author": "@lowking",
-  "icon": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/icons/BoxSetting.png",
+  "icon": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/icons/BoxSetting.png",
   "repo": "https://github.com/lowking/Scripts/",
   "apps": [
     {
@@ -21,8 +21,8 @@
       "author": "@lowking",
       "repo": "https://github.com/lowking/Scripts",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/icons/BoxSetting.mini.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/icons/BoxSetting.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/icons/BoxSetting.mini.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/icons/BoxSetting.png"
       ]
     }
   ]

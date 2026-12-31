@@ -1,6 +1,6 @@
  /***
   [task_local]
-  event-interaction https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/server-info-plus.js, tag=节点信息Plus, img-url=info.bubble.system.system  
+  event-interaction https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/server-info-plus.js, tag=节点信息Plus, img-url=info.bubble.system.system  
   @XIAO_KOP
   2023-04-14
   **/

@@ -5,7 +5,7 @@
 [rewrite_local]
 
 #正则
-^(https:\/\/api\.fzxhmy\.com\/(?:unique\/backgrounds|image\/fetch|avatar\/landing|background\/overview|member\/details|unique\/landinginitialize|creator\/newcomers|np\/overview)) url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/zmbz.js
+^(https:\/\/api\.fzxhmy\.com\/(?:unique\/backgrounds|image\/fetch|avatar\/landing|background\/overview|member\/details|unique\/landinginitialize|creator\/newcomers|np\/overview)) url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/zmbz.js
 
 hostname = api.fzxhmy.com
 

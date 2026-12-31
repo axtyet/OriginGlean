@@ -7,7 +7,7 @@
 
  hostname = api.aliyundrive.com , member.aliyundrive.com
  正则表达式: ^https:\/\/(api|member)\.aliyundrive\.com\/(adrive|v1|v2|business|databox)\/.+\/(me|vip|feature|info|get_personal_info|driveCapacityDetails)
- 脚本：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/debug/aDriveCrack/aDriveCrack_test.js
+ 脚本：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/debug/aDriveCrack/aDriveCrack_test.js
 
  */
 let $zqzess = zqzess(true)
@@ -129,7 +129,7 @@ function zqzess(isTrue) {
         }
     })()
     const notify = (title, subtitle, message, rawopts) => {
-        const Opts = (rawopts) => { //Modified from https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/Env.js
+        const Opts = (rawopts) => { //Modified from https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/Env.js
             if (!rawopts) return rawopts
             if (typeof rawopts === 'string') {
                 if (isLoon) return rawopts

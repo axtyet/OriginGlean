@@ -3,7 +3,7 @@
 高级服装设计：https://apps.apple.com/app/id1413710253
 
 [rewrite_local]
-^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Guding88/Script/gaojifuzhuangsheji.js
+^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Guding88/Script/gaojifuzhuangsheji.js
 
 [MITM]
 hostname = buy.itunes.apple.com

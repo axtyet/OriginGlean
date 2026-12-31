@@ -3,7 +3,7 @@
 
 [rewrite_local]
 
-http://bz.metshow.cn/api/userminivip/myminivipinfo url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/ssbs.js
+http://bz.metshow.cn/api/userminivip/myminivipinfo url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/ssbs.js
 
 [mitm]
 hostname = bz.metshow.cn

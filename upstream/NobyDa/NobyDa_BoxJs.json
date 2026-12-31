@@ -13,7 +13,7 @@
                 "CookiesJD"
             ],
             "descs_html": [
-                "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js\">脚本注释</a></h4>",
+                "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js\">脚本注释</a></h4>",
                 "<h4 align=\"center\">如需修改Cookie列表请严格按照<a href=\"https://www.bejson.com/json/format\">JSON格式</a>修改</h4>",
                 "<h4 align=\"center\">建议通过脚本获取Cookie</h4>",
                 "<br />",
@@ -236,7 +236,7 @@
             "scripts": [
                 {
                     "name": "京东签到",
-                    "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js"
+                    "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js"
                 },
                 {
                     "name": "初始化设置",
@@ -257,7 +257,7 @@
                 "CookieQY"
             ],
             "descs_html": [
-                "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js\">脚本注释</a></h4>"
+                "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js\">脚本注释</a></h4>"
             ],
             "settings": [
                 {
@@ -268,9 +268,9 @@
                     "desc": ""
                 }
             ],
-            "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js",
+            "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js",
             "author": "@NobyDa",
-            "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js",
+            "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js",
             "icons": [
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Alpha/iQIYI.png",
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Color/iQIYI.png"
@@ -283,11 +283,11 @@
                 "BILI_COMICS_CHECKIN"
             ],
             "descs_html": [
-                "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js\">脚本注释</a></h4>"
+                "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js\">脚本注释</a></h4>"
             ],
-            "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js",
+            "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js",
             "author": "@NobyDa",
-            "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js",
+            "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js",
             "icons": [
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Alpha/manga.png",
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Color/manga.png"
@@ -297,7 +297,7 @@
             "id": "BiliMangaPoints",
             "name": "哔哩漫画抢券",
             "descs_html": [
-                "<h4 align=\"center\">脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bilibili-DailyBonus/ExchangePoints.js\">脚本注释</a></h4>"
+                "<h4 align=\"center\">脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bilibili-DailyBonus/ExchangePoints.js\">脚本注释</a></h4>"
             ],
             "keys": [
                 "BM_ProductName",
@@ -330,9 +330,9 @@
                     "desc": "默认暴力抢购100次"
                 }
             ],
-            "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bilibili-DailyBonus/ExchangePoints.js",
+            "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bilibili-DailyBonus/ExchangePoints.js",
             "author": "@NobyDa",
-            "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bilibili-DailyBonus/ExchangePoints.js",
+            "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bilibili-DailyBonus/ExchangePoints.js",
             "icons": [
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Alpha/manga.png",
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Color/manga.png"
@@ -345,7 +345,7 @@
                 "CookieTB"
             ],
             "descs_html": [
-                "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js\">脚本注释</a></h4>"
+                "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js\">脚本注释</a></h4>"
             ],
             "settings": [
                 {
@@ -378,7 +378,7 @@
                     "desc": "想签到几个汇总到一个通知里, 这里就填几个(比如我有13个要签到的, 这里填了5, 就会分三次推送通知)"
                 }
             ],
-            "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js",
+            "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js",
             "author": "@sazs34, @NobyDa",
             "repo": "https://github.com/sazs34/TaskConfig/blob/master/task/sign_baidu_tieba_v2.js",
             "icons": [
@@ -393,11 +393,11 @@
                 "nobyda_52pojie"
             ],
             "descs_html": [
-                "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js\">脚本注释</a></h4>"
+                "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js\">脚本注释</a></h4>"
             ],
-            "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js",
+            "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js",
             "author": "@NobyDa",
-            "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js",
+            "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js",
             "icons": [
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Alpha/52pj.png",
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Color/52pj.png"
@@ -413,7 +413,7 @@
                 "@KKMH.DATE"
             ],
             "descs_html": [
-                "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js\">脚本注释</a></h4>"
+                "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js\">脚本注释</a></h4>"
             ],
             "settings": [
                 {
@@ -424,9 +424,9 @@
                     "desc": "打印原始签到结果, 用于调试脚本, 一般用户建议关闭."
                 }
             ],
-            "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js",
+            "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js",
             "author": "@NobyDa",
-            "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js",
+            "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js",
             "icons": [
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Alpha/KuaiKan.png",
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Color/KuaiKan.png"
@@ -444,7 +444,7 @@
                 "@ND_BAHA.ADS"
             ],
             "descs_html": [
-                "<h4 align=\"center\">脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bahamut/BahamutDailyBonus.js\">脚本注释</a></h4>"
+                "<h4 align=\"center\">脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bahamut/BahamutDailyBonus.js\">脚本注释</a></h4>"
             ],
             "settings": [
                 {
@@ -493,9 +493,9 @@
                     "desc": "输入网站生成的16位令牌, 如未设置两步验证, 请留空"
                 }
             ],
-            "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bahamut/BahamutDailyBonus.js",
+            "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bahamut/BahamutDailyBonus.js",
             "author": "@NobyDa",
-            "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bahamut/BahamutDailyBonus.js",
+            "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bahamut/BahamutDailyBonus.js",
             "icons": [
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Alpha/bahamutGame.png",
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Color/bahamutGame.png"
@@ -505,7 +505,7 @@
             "id": "BiliRegion",
             "name": "哔哩番剧自动地区",
             "descs_html": [
-                "<h4 align=\"center\">脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/Bili_Auto_Regions.js\">脚本注释</a></h4>"
+                "<h4 align=\"center\">脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/Bili_Auto_Regions.js\">脚本注释</a></h4>"
             ],
             "keys": [
                 "BiliArea_Policy",
@@ -580,7 +580,7 @@
                 }
             ],
             "author": "@NobyDa",
-            "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/Bili_Auto_Regions.js",
+            "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/Bili_Auto_Regions.js",
             "icons": [
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Alpha/bilibili.png",
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Color/bilibili.png"
@@ -593,7 +593,7 @@
                 "TESTFLIGHT-ACCOUNT"
             ],
             "descs_html": [
-                "<h4 align=\"center\">脚本说明以及配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/TestFlight/TestFlightAccount.js\">脚本注释</a></h4>"
+                "<h4 align=\"center\">脚本说明以及配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/TestFlight/TestFlightAccount.js\">脚本注释</a></h4>"
             ],
             "settings": [
                 {
@@ -633,7 +633,7 @@
                 }
             ],
             "author": "@NobyDa",
-            "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/TestFlight/TestFlightAccount.js",
+            "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/TestFlight/TestFlightAccount.js",
             "icons": [
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Alpha/testflight.png",
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Color/testflight.png"
@@ -646,7 +646,7 @@
                 "CTRIP_DAILY_BONUS"
             ],
             "descs_html": [
-                "<h4 align=\"center\">脚本说明以及配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Ctrip-DailyBonus/Ctrip.js\">脚本注释</a></h4>"
+                "<h4 align=\"center\">脚本说明以及配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Ctrip-DailyBonus/Ctrip.js\">脚本注释</a></h4>"
             ],
             "settings": [
                 {
@@ -657,9 +657,9 @@
                     "desc": "用于调试脚本, 一般用户请勿开启."
                 }
             ],
-            "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Ctrip-DailyBonus/Ctrip.js",
+            "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Ctrip-DailyBonus/Ctrip.js",
             "author": "@NobyDa",
-            "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Ctrip-DailyBonus/Ctrip.js",
+            "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Ctrip-DailyBonus/Ctrip.js",
             "icons": [
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Alpha/ctrip.png",
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Color/ctrip.png"
@@ -672,7 +672,7 @@
                 "GOOGLE_CAPTCHA"
             ],
             "descs_html": [
-                "<h4 align=\"center\">脚本说明以及配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/Google_CAPTCHA.js\">脚本注释</a></h4>"
+                "<h4 align=\"center\">脚本说明以及配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/Google_CAPTCHA.js\">脚本注释</a></h4>"
             ],
             "settings": [
                 {
@@ -699,7 +699,7 @@
                 }
             ],
             "author": "@NobyDa",
-            "repo": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/Google_CAPTCHA.js",
+            "repo": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/Google_CAPTCHA.js",
             "icons": [
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Alpha/Google.png",
                 "https://raw.githubusercontent.com/NobyDa/mini/master/Color/Google.png"
@@ -708,31 +708,31 @@
     ],
     "task": [
         {
-            "config": "30 8 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Ctrip-DailyBonus/Ctrip.js, tag=携程旅行签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/ctrip.png",
-            "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/Snippet/CtripAuth.snippet, tag=携程旅行(获取授权)"
+            "config": "30 8 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Ctrip-DailyBonus/Ctrip.js, tag=携程旅行签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/ctrip.png",
+            "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/Snippet/CtripAuth.snippet, tag=携程旅行(获取授权)"
         },
         {
-            "config": "5 8 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js, tag=爱奇艺签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/iQIYI.png",
-            "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/Snippet/iQiYiCookie.snippet, tag=爱奇艺(获取Cookie)"
+            "config": "5 8 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js, tag=爱奇艺签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/iQIYI.png",
+            "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/Snippet/iQiYiCookie.snippet, tag=爱奇艺(获取Cookie)"
         },
         {
-            "config": "10 8 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js, tag=哔哩漫画签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/manga.png",
-            "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/Snippet/BiliComicCookie.snippet, tag=哔哩漫画(获取Cookie)"
+            "config": "10 8 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js, tag=哔哩漫画签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/manga.png",
+            "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/Snippet/BiliComicCookie.snippet, tag=哔哩漫画(获取Cookie)"
         },
         {
-            "config": "10,20,30 0 12 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bilibili-DailyBonus/ExchangePoints.js, tag=哔哩漫画抢券, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/manga.png",
-            "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/Snippet/BiliComicCookie.snippet, tag=哔哩漫画(获取Cookie)"
+            "config": "10,20,30 0 12 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bilibili-DailyBonus/ExchangePoints.js, tag=哔哩漫画抢券, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/manga.png",
+            "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/Snippet/BiliComicCookie.snippet, tag=哔哩漫画(获取Cookie)"
         },
         {
-            "config": "15 8 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js, tag=百度贴吧签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/tieba.png",
-            "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/Snippet/TieBaCookie.snippet, tag=百度贴吧(获取Cookie)"
+            "config": "15 8 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js, tag=百度贴吧签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/tieba.png",
+            "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/Snippet/TieBaCookie.snippet, tag=百度贴吧(获取Cookie)"
         },
         {
-            "config": "25 8 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js, tag=快看漫画签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/KuaiKan.png",
-            "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/Snippet/KuaiKanCookie.snippet, tag=快看漫画(获取Cookie)"
+            "config": "25 8 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js, tag=快看漫画签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/KuaiKan.png",
+            "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/Snippet/KuaiKanCookie.snippet, tag=快看漫画(获取Cookie)"
         },
         {
-            "config": "0 8 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bahamut/BahamutDailyBonus.js, tag=巴哈姆特签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/bahamutGame.png"
+            "config": "0 8 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bahamut/BahamutDailyBonus.js, tag=巴哈姆特签到, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/bahamutGame.png"
         }
     ]
 }

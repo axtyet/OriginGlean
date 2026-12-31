@@ -14,7 +14,7 @@ in_fname='./rtmp/YouTube.list'
 out_fname='../QuantumultX/rules/YouTube.list'
 
 def download():
-    DATA_URL='https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/YouTube/YouTube.list'
+    DATA_URL='https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/YouTube/YouTube.list'
     if os.path.exists(in_fname):
         os.remove(in_fname)
         print("YouTube.list临时文件存在，已执行删除")

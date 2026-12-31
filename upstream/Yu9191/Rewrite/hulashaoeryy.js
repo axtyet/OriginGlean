@@ -4,7 +4,7 @@
 呼啦少儿英语
 
 [rewrite_local]
-https://apiv2.hula123.com/api/v1/me url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/hulashaoeryy.js
+https://apiv2.hula123.com/api/v1/me url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/hulashaoeryy.js
 
 [mitm]
 hostname = apiv2.hula123.com

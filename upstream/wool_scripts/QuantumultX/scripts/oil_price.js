@@ -1,11 +1,11 @@
 /**
  * 作者：fmz200，修改自Toperlock的oil_price.js
  * 作用：定时查询油价
- * 定时：QX导入订阅 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/boxjs/fmz200_gallery.json
+ * 定时：QX导入订阅 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/boxjs/fmz200_gallery.json
  * 更新：2023-06-08 20:30
- * 使用：搭配BoxJS随时更改地区 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/boxjs/fmz200.boxjs.json
+ * 使用：搭配BoxJS随时更改地区 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/boxjs/fmz200.boxjs.json
  * [task_local]
- * 0 8 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/scripts/oil_price.js, tag=今日油价, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/oil.png, enabled=true
+ * 0 8 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/scripts/oil_price.js, tag=今日油价, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/oil.png, enabled=true
  */
 
 // 默认重庆

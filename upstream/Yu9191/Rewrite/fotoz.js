@@ -3,7 +3,7 @@
 下载：https://t.cn/A60EJZOq
 
 [rewrite_local]
-^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/iTunes/fotoz.js
+^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/iTunes/fotoz.js
 
 [mitm]
 hostname = buy.itunes.apple.com

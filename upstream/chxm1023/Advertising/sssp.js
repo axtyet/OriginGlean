@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https:\/\/ssapple\.lianfa1\.com\/(?!index\/fire|api|static).* url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Advertising/sssp.js
+^https:\/\/ssapple\.lianfa1\.com\/(?!index\/fire|api|static).* url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Advertising/sssp.js
 
 [mitm]
 hostname = ssapple.lianfa1.com

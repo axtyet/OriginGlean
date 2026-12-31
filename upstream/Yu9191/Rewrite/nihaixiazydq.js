@@ -3,7 +3,7 @@
 会员权益及全课程
 [rewrite_local]
 
-https:\/\/medicine-family\.meappstore\.top\/medicineModule\/api\/(users\/iosUserLogin|family\/) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/nihaixiazydq.js
+https:\/\/medicine-family\.meappstore\.top\/medicineModule\/api\/(users\/iosUserLogin|family\/) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/nihaixiazydq.js
 
 [mitm]
 hostname = medicine-family.meappstore.top

@@ -1,6 +1,6 @@
 # Clash Verge莫离配置
 # Clash Verge下载链接:https://github.com/clash-verge-rev/clash-verge-rev/releases
-# 配置地址：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/ClashVerge.yaml
+# 配置地址：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/ClashVerge.yaml
 # GitHub仓库地址：https://github.com/Moli-X  发现BUG请反馈: @GodMoliibot  
 # 订阅频道: https://t.me/QuantX  
 # 加入群组：https://t.me/Skill_XX
@@ -130,26 +130,26 @@ proxy-groups:
   - {name: 拦截服务 , type: select, proxies: [REJECT,DIRECT] ,  icon: https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Reject.png  }
 #  > 分流规则 
 rule-providers:
-  Direct:      {<<: *D1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Direct/Direct.yaml ,             path: ./RuleSet/Direct.yaml      }
-  Lan:         {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Lan/Lan.yaml ,                   path: ./RuleSet/Lan.yaml         }
-  Download:    {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Download/Download.yaml ,         path: ./RuleSet/Download.yaml    }
-  Taida:       {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Taida.yaml ,                                  path: ./RuleSet/Taida.yaml       }
+  Direct:      {<<: *D1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Direct/Direct.yaml ,             path: ./RuleSet/Direct.yaml      }
+  Lan:         {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Lan/Lan.yaml ,                   path: ./RuleSet/Lan.yaml         }
+  Download:    {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Download/Download.yaml ,         path: ./RuleSet/Download.yaml    }
+  Taida:       {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Taida.yaml ,                                  path: ./RuleSet/Taida.yaml       }
   OpenAI:      {<<: *C1 , url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/OpenAI/OpenAI.yaml ,            path: ./RuleSet/OpenAI.yaml      }
-  GitLab:      {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/GitLab/GitLab.yaml ,             path: ./RuleSet/GitLab.yaml      }
-  Github:      {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/GitHub/GitHub.yaml ,             path: ./RuleSet/Github.yaml      }
-  Microsoft:   {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Microsoft/Microsoft.yaml ,       path: ./RuleSet/Microsoft.yaml   }
-  Google:      {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Google/Google.yaml ,             path: ./RuleSet/Google.yaml      }
-  Telegram:    {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Telegram/Telegram.yaml ,         path: ./RuleSet/Telegram.yaml    }
-  Bing:        {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Bing.yaml ,                                   path: ./RuleSet/Bing.yaml        }
+  GitLab:      {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/GitLab/GitLab.yaml ,             path: ./RuleSet/GitLab.yaml      }
+  Github:      {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/GitHub/GitHub.yaml ,             path: ./RuleSet/Github.yaml      }
+  Microsoft:   {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Microsoft/Microsoft.yaml ,       path: ./RuleSet/Microsoft.yaml   }
+  Google:      {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Google/Google.yaml ,             path: ./RuleSet/Google.yaml      }
+  Telegram:    {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Telegram/Telegram.yaml ,         path: ./RuleSet/Telegram.yaml    }
+  Bing:        {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Bing.yaml ,                                   path: ./RuleSet/Bing.yaml        }
   ChinaIP:     {<<: *I1 , url: https://cdn.jsdelivr.net/gh/soffchen/GeoIP2-CN@release/clash-rule-provider.yml ,                            path: ./RuleSet/ChinaIP.yaml     }
-  ProxyLite:   {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/ProxyLite/ProxyLite.yaml ,       path: ./RuleSet/ProxyLite.yaml   }
-  Video:       {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Video.yaml ,                                  path: ./RuleSet/Video.yaml       }
-  Discord:     {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Discord.yaml ,                                path: ./RuleSet/Discord.yaml     }
-  Global:      {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Global.yaml ,                                 path: ./RuleSet/Global.yaml      }
+  ProxyLite:   {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/ProxyLite/ProxyLite.yaml ,       path: ./RuleSet/ProxyLite.yaml   }
+  Video:       {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Video.yaml ,                                  path: ./RuleSet/Video.yaml       }
+  Discord:     {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Discord.yaml ,                                path: ./RuleSet/Discord.yaml     }
+  Global:      {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Global.yaml ,                                 path: ./RuleSet/Global.yaml      }
   China:       {<<: *C1 , url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/China/China.yaml ,              path: ./RuleSet/China.yaml       }
-  Advertising: {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Advertising/Advertising.yaml ,   path: ./RuleSet/Advertising.yaml }
-  Hijacking:   {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Hijacking/Hijacking.yaml ,       path: ./RuleSet/Hijacking.yaml   }
-  HKlist:      {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/HKlist.yaml ,                                 path: ./RuleSet/HKlist.yaml      }
+  Advertising: {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Advertising/Advertising.yaml ,   path: ./RuleSet/Advertising.yaml }
+  Hijacking:   {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Hijacking/Hijacking.yaml ,       path: ./RuleSet/Hijacking.yaml   }
+  HKlist:      {<<: *C1 , url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/HKlist.yaml ,                                 path: ./RuleSet/HKlist.yaml      }
   Anti:        {<<: *D1 , url: https://anti-ad.net/clash.yaml ,                                                                            path: ./RuleSet/Anti.yaml        }
   Streaming:   {<<: *C1 , url: https://cdn.jsdelivr.net/gh/DivineEngine/Profiles@master/Clash/RuleSet/StreamingMedia/Streaming.yaml ,      path: ./RuleSet/Streaming.yaml   }
   Unbreak:     {<<: *C1 , url: https://cdn.jsdelivr.net/gh/DivineEngine/Profiles@master/Clash/RuleSet/Unbreak.yaml ,                       path: ./RuleSet/Unbreak.yaml     }

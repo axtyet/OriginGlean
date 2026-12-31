@@ -5,7 +5,7 @@ ios151 密钥来源@三岁
 
 [rewrite_local]
 
-https://sjb-api.aizuoye100.com/api/v2/application/get_user url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/Shijuanbao.js
+https://sjb-api.aizuoye100.com/api/v2/application/get_user url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/Shijuanbao.js
 
 
 [mitm]

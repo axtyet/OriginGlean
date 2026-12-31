@@ -16,7 +16,7 @@
 [rewrite_local]
 
 # > ScannerAir解锁订阅
-^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/ScannerAirProCrack.js
+^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/ScannerAirProCrack.js
 
 [mitm] 
 

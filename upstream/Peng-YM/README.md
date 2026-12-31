@@ -3,25 +3,25 @@ Scripts for QuantumultX, Loon, Surge, JSBox and Node.
 ## Tasks
 定时任务合集
 
-boxjs订阅：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/box.js.json
+boxjs订阅：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/box.js.json
 
 
-task合集：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/task.json
+task合集：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/task.json
 
 ### 概览
 
 |                             脚本                             |              作用               |   推荐配置   | 预览 |
 | :----------------------------------------------------------: | :-----------------------------: | :----------: | ------------------------------------------------------------ |
-| [彩云天气](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/caiyun.js) | 基于彩云天气API推送实时天气 | 30 8-22 * * * | [DEMO](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/demos/caiyun.JPG) |
-| [纵横小说](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/zongheng.js) |        监测纵横小说更新         | */30 * * * * | [DEMO](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/demos/zongheng.JPG) |
-| [Github](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/github.js) | 监测Github仓库的Commit和Release |  0 9 * * *   | [DEMO](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/demos/github.JPG) |
-| [今日汇率](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/exchange.js) | 汇率监控 |  0 9 * * *   | [DEMO](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/demos/exchange.JPG) |
-| [Steam](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/steam.js) | Steam日报 | 0 9 * * * | [DEMO](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/demos/steam.JPG) |
-| [Epic](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/epic.js) | Epic周免 | 55 23 ? * THU | [DEMO](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/demos/epic.JPG) |
-| [PSN](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/psn.js) | PSN会免 | 0 9 1 * * | [DEMO](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/demos/psn.JPG) |
-| [疫情日报](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/nCov.js) | 推送当前地区疫情信息 | 0 9 * * * | [DEMO](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/demos/nCov.JPG) |
-| [✈️ 流量](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/flow.js) | 查询✈️ 流量 | 0 9 * * * | [DEMO](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/demos/flow.JPG) |
-| [TG多媒体推送](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/telegram.js) | 推送TG频道图文视频 | 0 9 * * * | [DEMO]() |
+| [彩云天气](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/caiyun.js) | 基于彩云天气API推送实时天气 | 30 8-22 * * * | [DEMO](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/demos/caiyun.JPG) |
+| [纵横小说](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/zongheng.js) |        监测纵横小说更新         | */30 * * * * | [DEMO](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/demos/zongheng.JPG) |
+| [Github](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/github.js) | 监测Github仓库的Commit和Release |  0 9 * * *   | [DEMO](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/demos/github.JPG) |
+| [今日汇率](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/exchange.js) | 汇率监控 |  0 9 * * *   | [DEMO](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/demos/exchange.JPG) |
+| [Steam](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/steam.js) | Steam日报 | 0 9 * * * | [DEMO](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/demos/steam.JPG) |
+| [Epic](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/epic.js) | Epic周免 | 55 23 ? * THU | [DEMO](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/demos/epic.JPG) |
+| [PSN](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/psn.js) | PSN会免 | 0 9 1 * * | [DEMO](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/demos/psn.JPG) |
+| [疫情日报](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/nCov.js) | 推送当前地区疫情信息 | 0 9 * * * | [DEMO](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/demos/nCov.JPG) |
+| [✈️ 流量](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/flow.js) | 查询✈️ 流量 | 0 9 * * * | [DEMO](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/demos/flow.JPG) |
+| [TG多媒体推送](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/telegram.js) | 推送TG频道图文视频 | 0 9 * * * | [DEMO]() |
 
 ## Developer
 
@@ -37,17 +37,17 @@ task合集：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Pen
 
 ### 自动定位
 
-在脚本中获取系统准确定位的可靠方法。[了解更多](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/Location/locate.js)
+在脚本中获取系统准确定位的可靠方法。[了解更多](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/Location/locate.js)
 
 ### Github私有仓库
-允许引用Github私有仓库/gist中的订阅分流，重写，脚本等配置文件。[了解更多](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Rewrites/GithubPrivate/github-private-repo.js)
+允许引用Github私有仓库/gist中的订阅分流，重写，脚本等配置文件。[了解更多](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Rewrites/GithubPrivate/github-private-repo.js)
 
 ### SSID 自动策略切换
-可能是最强的SSID脚本，适用于Surge和Loon，根据当前网络自动切换策略组。由于运行模式的全局直连下，去广告，网易云等分流也会失效，使用此脚本完全解决了此类问题。[了解更多](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/AutoPolicy/auto-policy.js)
+可能是最强的SSID脚本，适用于Surge和Loon，根据当前网络自动切换策略组。由于运行模式的全局直连下，去广告，网易云等分流也会失效，使用此脚本完全解决了此类问题。[了解更多](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/AutoPolicy/auto-policy.js)
 
 ### SSID 运行模式
 
-网络变化时自动根据设定调整当前 Surge & Loon 的代理模式。[了解更多](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/RunningMode/running-mode.js)
+网络变化时自动根据设定调整当前 Surge & Loon 的代理模式。[了解更多](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/RunningMode/running-mode.js)
 
 
 ## ❗❗❗免责声明

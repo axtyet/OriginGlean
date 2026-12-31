@@ -8,7 +8,7 @@
 
 
 [Script]
-http-response ^https:\/\/www\.google\.com(?:\.[a-z]+|)\/(?:search\?(?:|.+?&)q=|$) requires-body=1,timeout=30,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/Google_CAPTCHA.js,tag=Google人机验证
+http-response ^https:\/\/www\.google\.com(?:\.[a-z]+|)\/(?:search\?(?:|.+?&)q=|$) requires-body=1,timeout=30,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/Google_CAPTCHA.js,tag=Google人机验证
 
 [MITM]
 hostname = www.google.com*

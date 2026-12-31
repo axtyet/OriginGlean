@@ -3,7 +3,7 @@
 
 【仓库地址】https://github.com/evilbutcher/QuantumultX/tree/master（欢迎star🌟）
 
-【BoxJs】https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/evilbutcher.boxjs.json
+【BoxJs】https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/evilbutcher.boxjs.json
 
 【致谢】
 感谢Peng-YM的OpenAPI.js！
@@ -25,32 +25,32 @@
 【Surge】
 -----------------
 [Script]
-国网电费-湖南获取Cookie = type=http-request, pattern = https:\/\/wxgzpt.hn.sgcc.com.cn\/wxapp\_dlsh\/wx, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/energybill/billhn.js, requires-body=false
-国网电费-湖南获取余额Cookie = type=http-request, pattern = https:\/\/wxgzpt.hn.sgcc.com.cn\/hndlGateway\/payment\/payment\/balance, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/energybill/billhn.js, requires-body=false
-国网电费-湖南 = type=cron,cronexp=5 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/energybill/billhn.js
+国网电费-湖南获取Cookie = type=http-request, pattern = https:\/\/wxgzpt.hn.sgcc.com.cn\/wxapp\_dlsh\/wx, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/energybill/billhn.js, requires-body=false
+国网电费-湖南获取余额Cookie = type=http-request, pattern = https:\/\/wxgzpt.hn.sgcc.com.cn\/hndlGateway\/payment\/payment\/balance, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/energybill/billhn.js, requires-body=false
+国网电费-湖南 = type=cron,cronexp=5 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/energybill/billhn.js
 
 【Loon】
 -----------------
 [Script]
-http-request https:\/\/wxgzpt.hn.sgcc.com.cn\/wxapp\_dlsh\/wx tag=国网电费-湖南获取Cookie, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/energybill/billhn.js, requires-body=false
-https:\/\/wxgzpt.hn.sgcc.com.cn\/hndlGateway\/payment\/payment\/balance tag=国网电费-湖南余额Cookie, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/energybill/billhn.js, requires-body=false
-cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/energybill/billhn.js, tag=国网电费-湖南
+http-request https:\/\/wxgzpt.hn.sgcc.com.cn\/wxapp\_dlsh\/wx tag=国网电费-湖南获取Cookie, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/energybill/billhn.js, requires-body=false
+https:\/\/wxgzpt.hn.sgcc.com.cn\/hndlGateway\/payment\/payment\/balance tag=国网电费-湖南余额Cookie, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/energybill/billhn.js, requires-body=false
+cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/energybill/billhn.js, tag=国网电费-湖南
 
 【Quantumult X】
 -----------------
 [rewrite_local]
-https:\/\/wxgzpt.hn.sgcc.com.cn\/wxapp\_dlsh\/wx url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/energybill/billhn.js
-https:\/\/wxgzpt.hn.sgcc.com.cn\/hndlGateway\/payment\/payment\/balance url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/energybill/billhn.js
+https:\/\/wxgzpt.hn.sgcc.com.cn\/wxapp\_dlsh\/wx url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/energybill/billhn.js
+https:\/\/wxgzpt.hn.sgcc.com.cn\/hndlGateway\/payment\/payment\/balance url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/energybill/billhn.js
 
 [task_local]
-5 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/energybill/billhn.js, tag=国网电费-湖南
+5 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/energybill/billhn.js, tag=国网电费-湖南
 
 【All App MitM】
 hostname = wxgzpt.hn.sgcc.com.cn
 
 【Icon】
-透明：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/bill_tran.png
-彩色：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/bill.png
+透明：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/bill_tran.png
+彩色：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/bill.png
 */
 
 const $ = new API("billhn", true);
@@ -265,7 +265,7 @@ function getCookie() {
 /**
  * OpenAPI
  * @author: Peng-YM
- * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/OpenAPI/README.md
+ * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/OpenAPI/README.md
  */
 function ENV() {
     const isQX = typeof $task !== "undefined";

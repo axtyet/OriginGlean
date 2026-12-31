@@ -3,24 +3,24 @@
 ## 模块
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/zheye/zheye.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/zheye/zheye.sgmodule
 ```
 
 ## 重写
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/zheye/zheye.snippet
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/zheye/zheye.snippet
 ```
 
 ## 插件
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/zheye/zheye.lnplugin
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/zheye/zheye.lnplugin
 ```
 
 ## 覆写
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/zheye/zheye.stoverride
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/zheye/zheye.stoverride
 ```
 

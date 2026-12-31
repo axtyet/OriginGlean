@@ -9,7 +9,7 @@
 [rewrite_local]
 
 #  TopWidgets  VIP
-^https?:\/\/.*xiaozujian\.com\/api\/app\/config\/userConfig url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/TopWidgets.js
+^https?:\/\/.*xiaozujian\.com\/api\/app\/config\/userConfig url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/TopWidgets.js
 
 [mitm]
 

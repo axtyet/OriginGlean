@@ -3,24 +3,24 @@
 ## Surge
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/quora/quora.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/quora/quora.sgmodule
 ```
 
 ## Quantumult X
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/quora/quora.snippet
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/quora/quora.snippet
 ```
 
 ## Loon
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/quora/quora.lnplugin
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/quora/quora.lnplugin
 ```
 
 ## Stash
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/quora/quora.stoverride
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/quora/quora.stoverride
 ```
 

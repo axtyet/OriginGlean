@@ -1,6 +1,6 @@
 /*
 2024-09-25
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/follow/follow.js
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/follow/follow.js
 */
 const $ = new Env('Follow 每日签到')
 $.desc = []

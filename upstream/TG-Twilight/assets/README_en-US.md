@@ -4,7 +4,7 @@
 
 # AWAvenue Ads Rule
 
-<p><img src="https://img.jsdelivr.com/raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/assets/banner-film.webp" alt="AWAvenue" width="100%"></p>
+<p><img src="https://img.jsdelivr.com/raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/assets/banner-film.webp" alt="AWAvenue" width="100%"></p>
 
 <p><b>干掉所有无良广告<br>Eliminate All Malicious Ads</b></p>
 
@@ -46,7 +46,7 @@
 <p align="center"><b>Global</b> · for AdGuard and Adblock-syntax tools</p>
 
 ```
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/AWAvenue-Ads-Rule.txt
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/AWAvenue-Ads-Rule.txt
 ```
 
 <p align="center"><b>Mainland China</b> · Uura mirror, same content</p>
@@ -61,10 +61,10 @@ https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule.txt
 
 <table>
 <tr><th width="21%" nowrap>Variant</th><th width="2000">Best for</th><th width="41%">Subscribe via</th></tr>
-<tr><td align="center"><b>Full protection</b></td><td>Blocks all three categories</td><td><a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/AWAvenue-Ads-Rule.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule.txt">Uura</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/AWAvenue-Ads-Rule.txt">jsDelivr</a></td></tr>
-<tr><td align="center">Ads only</td><td>Blocks ads, nothing else</td><td><a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">Uura</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">jsDelivr</a></td></tr>
-<tr><td align="center">Ads + Unwelcome</td><td>Leaves telemetry alone</td><td><a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">Uura</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">jsDelivr</a></td></tr>
-<tr><td align="center">Ads + Privacy</td><td>Leaves updates and push alone</td><td><a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">Uura</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">jsDelivr</a></td></tr>
+<tr><td align="center"><b>Full protection</b></td><td>Blocks all three categories</td><td><a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/AWAvenue-Ads-Rule.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule.txt">Uura</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/AWAvenue-Ads-Rule.txt">jsDelivr</a></td></tr>
+<tr><td align="center">Ads only</td><td>Blocks ads, nothing else</td><td><a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">Uura</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-Only.Ads.txt">jsDelivr</a></td></tr>
+<tr><td align="center">Ads + Unwelcome</td><td>Leaves telemetry alone</td><td><a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">Uura</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Privacy.txt">jsDelivr</a></td></tr>
+<tr><td align="center">Ads + Privacy</td><td>Leaves updates and push alone</td><td><a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">GitHub</a> · <a href="https://cdn.uura.cn/AWAvenue/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">Uura</a> · <a href="https://script.cx.ms/awavenue/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">CXPLAY</a> · <a href="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/Filters/AWAvenue-Ads-Rule-Adguard-No.Unwelcome.txt">jsDelivr</a></td></tr>
 </table>
 
 <p align="center">“Unwelcome” covers forced updates, P2P/PCDN, push and cloud control; blocking may affect those features.<br>Links above are in AdGuard format. Every other format has the same four variants, in <a href="https://github.com/TG-Twilight/AWAvenue-Ads-Rule/tree/main/Filters"><code>Filters/</code></a>.</p>

@@ -43,7 +43,7 @@ if (iconStatus == "禁用"){
 	const stickerStartNum = 1001;
 const stickerSum = 100;
 let randomStickerNum = parseInt(stickerStartNum + Math.random() * stickerSum).toString();
-   icon = "#!icon=" + "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/" + iconLibrary + "/" + iconLibrary + "-" + randomStickerNum + ".png";
+   icon = "#!icon=" + "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/" + iconLibrary + "/" + iconLibrary + "-" + randomStickerNum + ".png";
 };
 const pluginIcon = icon;
 console.log(pluginIcon);

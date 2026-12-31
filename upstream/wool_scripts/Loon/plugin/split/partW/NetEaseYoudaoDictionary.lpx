@@ -2,8 +2,8 @@
 #!desc=某些APP要清除缓存或者重新安装拦截广告才会生效！
 #!author=奶思
 #!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/NetEaseYoudaoDictionary.png
-#!raw-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/plugin/split/partW/NetEaseYoudaoDictionary.lpx
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/NetEaseYoudaoDictionary.png
+#!raw-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/plugin/split/partW/NetEaseYoudaoDictionary.lpx
 #!tg-channel=https://t.me/inaisi
 #!date=2026-11-11 21:17:23
 #############################################
@@ -39,7 +39,7 @@ request if ${url} ~= /^https?:\/\/oral\.youdao\.com\/oral\/adInfo/i then reject_
 
 [Script]
 # 首页净化，学习Tab界面净化，首页听读训练净化
-response if ${url} ~= /^https?:\/\/dict\.youdao\.com\/(homepage\/promotion|course\/tab\/home|homepage\/tile)/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/youdao/dict-youdao-ad.js") with enable=${whyiyzdccidm_enable}, tag="网易有道词典", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/dict\.youdao\.com\/(homepage\/promotion|course\/tab\/home|homepage\/tile)/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/youdao/dict-youdao-ad.js") with enable=${whyiyzdccidm_enable}, tag="网易有道词典", timeout=60, requires_body=true
 
 
 [MITM]

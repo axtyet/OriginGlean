@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/api\.alar\.my\/v\d\/subscription\/sync url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/shimingshizhong.js
+^https?:\/\/api\.alar\.my\/v\d\/subscription\/sync url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/shimingshizhong.js
 
 [mitm]
 hostname = api.alar.my

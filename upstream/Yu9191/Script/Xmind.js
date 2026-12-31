@@ -7,7 +7,7 @@
 
 
 [rewrite_local]
-^https?:\/\/www\.xmind\.(cn|net|app)\/.+\/devices url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/Xmind.js
+^https?:\/\/www\.xmind\.(cn|net|app)\/.+\/devices url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/Xmind.js
 
 [mitm]
 hostname = www.xmind.*

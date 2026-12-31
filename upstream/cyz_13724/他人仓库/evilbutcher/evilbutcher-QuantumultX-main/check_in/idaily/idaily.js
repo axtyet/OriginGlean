@@ -3,7 +3,7 @@
 
 【仓库地址】https://github.com/evilbutcher/QuantumultX/tree/master（欢迎star🌟）
 
-【BoxJs】https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/evilbutcher.boxjs.json
+【BoxJs】https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/evilbutcher.boxjs.json
 
 【致谢】
 感谢Peng-YM的OpenAPI.js！
@@ -21,21 +21,21 @@
 【Surge】
 -----------------
 [Script]
-iDaily每日环球视野 = type=cron,cronexp=5 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/idaily/idaily.js
+iDaily每日环球视野 = type=cron,cronexp=5 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/idaily/idaily.js
 
 【Loon】
 -----------------
 [Script]
-cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/idaily/idaily.js, tag=iDaily每日环球视野
+cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/idaily/idaily.js, tag=iDaily每日环球视野
 
 【Quantumult X】
 -----------------
 [task_local]
-5 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/idaily/idaily.js, tag=iDaily每日环球视野
+5 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/idaily/idaily.js, tag=iDaily每日环球视野
 
 【Icon】
-透明：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/idaily_tran.png
-彩色：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/idaily.png
+透明：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/idaily_tran.png
+彩色：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/idaily.png
 */
 
 const $ = new API("iDaily");
@@ -124,7 +124,7 @@ function MYERR() {
 /**
  * OpenAPI
  * @author: Peng-YM
- * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/OpenAPI/README.md
+ * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/OpenAPI/README.md
  */
 function ENV() {
   const isQX = typeof $task !== "undefined";

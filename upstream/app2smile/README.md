@@ -17,9 +17,9 @@ qx去广告无效的解决办法:
 
 | 软件 | 链接 |
 | :-----| :---- |
-| Surge | https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/module/qidian.sgmodule |
-| Loon | https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/plugin/qidian.plugin |
-| qx | Rewrite:https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/module/qidian.conf |
+| Surge | https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/module/qidian.sgmodule |
+| Loon | https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/plugin/qidian.plugin |
+| qx | Rewrite:https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/module/qidian.conf |
 
 
 ## Spotify
@@ -28,13 +28,13 @@ qx去广告无效的解决办法:
 
 | 软件 | 链接 |
 | :-----| :---- |
-| Surge | https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/module/spotify.module |
-| Loon | https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/plugin/spotify.plugin |
-| qx | Rewrite:https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/module/spotify.conf |
+| Surge | https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/module/spotify.module |
+| Loon | https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/plugin/spotify.plugin |
+| qx | Rewrite:https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/module/spotify.conf |
 
 
 ## Spotify歌词翻译
-> https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/spotify-lyric.js
+> https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/spotify-lyric.js
 
 
 ## 哔哩哔哩
@@ -42,9 +42,9 @@ qx去广告无效的解决办法:
 
 | 软件 | 链接 |
 | :-----| :---- |
-| Surge | https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/module/bilibili.sgmodule |
-| Loon | https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/plugin/bilibili.plugin |
-| qx | Filter:https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/rule/bilibili-ad-qx.list  <br> Rewrite:https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/module/bilibili-qx.conf |
+| Surge | https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/module/bilibili.sgmodule |
+| Loon | https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/plugin/bilibili.plugin |
+| qx | Filter:https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/rule/bilibili-ad-qx.list  <br> Rewrite:https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/module/bilibili-qx.conf |
 
 
 ## 贴吧
@@ -52,6 +52,6 @@ qx去广告无效的解决办法:
 
 | 软件 | 链接 |
 | :-----| :---- |
-| Surge | https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/module/tieba.sgmodule |
-| Loon | https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/plugin/tieba.plugin |
-| qx | Filter:https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/rule/tieba-ad-qx.list  <br> Rewrite:https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/module/tieba-qx.conf |
+| Surge | https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/module/tieba.sgmodule |
+| Loon | https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/plugin/tieba.plugin |
+| qx | Filter:https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/rule/tieba-ad-qx.list  <br> Rewrite:https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/module/tieba-qx.conf |

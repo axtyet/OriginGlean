@@ -2,8 +2,8 @@
 #!desc=某些APP要清除缓存或者重新安装拦截广告才会生效！
 #!author=奶思
 #!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/YouXiAPP.png
-#!raw-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/plugin/split/partY/YouXiAPP.lpx
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/YouXiAPP.png
+#!raw-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/plugin/split/partY/YouXiAPP.lpx
 #!tg-channel=https://t.me/inaisi
 #!date=2026-11-11 21:17:23
 #############################################
@@ -22,7 +22,7 @@ request if ${url} ~= /^https?:\/\/api\.ulife\.group\/auth\/account\/entrance/i t
 
 
 [Script]
-response if ${url} ~= /^https?:\/\/api\.ulife\.group\/market\/homeIconDetail\/list\/v7/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/yx.js") with enable=${yzxiapp_enable}, tag="悠洗APP", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/api\.ulife\.group\/market\/homeIconDetail\/list\/v7/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/yx.js") with enable=${yzxiapp_enable}, tag="悠洗APP", timeout=60, requires_body=true
 
 
 

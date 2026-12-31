@@ -11,7 +11,7 @@
 
 [rewrite_local]
 
-^https?:\/\/ad\.12306\.cn\/ad\/ser\/getAdList url script-analyze-echo-response https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/12306.js
+^https?:\/\/ad\.12306\.cn\/ad\/ser\/getAdList url script-analyze-echo-response https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/12306.js
 
 [mitm]
 

@@ -5,7 +5,7 @@ MIX 解锁特权 (需恢复购买)
 QuantumultX:
 
 [rewrite_local]
-https?:\/\/cdn-bm\.camera360\.com\/api\/mix\/recovery url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/MIX.js
+https?:\/\/cdn-bm\.camera360\.com\/api\/mix\/recovery url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/MIX.js
 
 [mitm]
 hostname = cdn-bm.camera360.com
@@ -14,7 +14,7 @@ hostname = cdn-bm.camera360.com
 Surge4 or Loon:
 
 [Script]
-http-response https?:\/\/cdn-bm\.camera360\.com\/api\/mix\/recovery requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/MIX.js
+http-response https?:\/\/cdn-bm\.camera360\.com\/api\/mix\/recovery requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/MIX.js
 
 [MITM]
 hostname = cdn-bm.camera360.com

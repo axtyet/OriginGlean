@@ -1,8 +1,8 @@
 #!name=广告拦截合集
 #!desc=针对部分APP开屏广告，应用内广告进行拦截
 #!author=莫离
-#!homepage=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/AdBlock.list
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/AdBlocker.png
+#!homepage=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/AdBlock.list
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/AdBlocker.png
 #!edit=https://github.com/Moli-X/Resources/edit/main/Loon/AdBlock.list
 
 # 最后更新时间:2023.06.23

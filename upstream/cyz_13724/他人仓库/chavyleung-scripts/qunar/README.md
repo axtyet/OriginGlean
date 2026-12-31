@@ -9,8 +9,8 @@
 user.qunar.com
 
 [Script]
-http-request ^https:\/\/user.qunar.com\/webapi\/member\/signIndexV2.htm script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qunar/qunar.cookie.js
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qunar/qunar.js
+http-request ^https:\/\/user.qunar.com\/webapi\/member\/signIndexV2.htm script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qunar/qunar.cookie.js
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qunar/qunar.js
 ```
 
 ## 配置 (QuanX)

@@ -9,7 +9,7 @@ let responseBody = $response.body;
 
 let obj = JSON.parse(responseBody);
 
-// ^https:\/\/app-v1\.ecoliving168\.com\/api\/v1\/movie\/index_recommend\? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/dianyinglieshou.js
+// ^https:\/\/app-v1\.ecoliving168\.com\/api\/v1\/movie\/index_recommend\? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/dianyinglieshou.js
 // 
 // hostname = app-v1.ecoliving168.com
 if (requestUrl.includes("/api/v1/movie/index_recommend?")) {

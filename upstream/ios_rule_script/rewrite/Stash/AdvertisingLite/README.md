@@ -36,15 +36,15 @@ AdvertisingLite 不直接抽取数据源中MITM的hostname，仅用正则推导�
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Stash/AdvertisingLite/AdvertisingLite.stoverride
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Stash/AdvertisingLite/AdvertisingLite.stoverride
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Stash/AdvertisingLite/AdvertisingLite.stoverride
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Stash/AdvertisingLite/AdvertisingLite.stoverride
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Stash/AdvertisingLite/AdvertisingLite.stoverride
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Stash/AdvertisingLite/AdvertisingLite.stoverride
 
 **RELEASE分支 (不定时更新)**
 
@@ -67,11 +67,11 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 
 《复写去广告(严格版)》的数据来自以下链接，如与本项目的《复写去广告(严格版)》规则混合使用，可能造成部分重写重复。
 
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/source/rewrite/Advertising/advertising.sgmodule
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/source/rewrite/Advertising/advertising.qxrewrite
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/source/rewrite/Advertising/advertising.sgmodule
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/source/rewrite/Advertising/advertising.qxrewrite
 - https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Rewrite/Rewrite.list
 - https://raw.githubusercontent.com/GFBG-IT/QuantumultX/main/Advertising.conf
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Surge/AdvertisingLite/AdvertisingLite.list
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Surge/AdvertisingLite/AdvertisingLite.list
 
 
 感谢以上规则作者的辛勤付出（排名不分先后）。

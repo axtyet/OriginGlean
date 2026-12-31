@@ -11,7 +11,7 @@
 #!date = 2025-12-16 20:00
 
 # 2022-06-16
-# https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Loon/Loon_TF_Download.plugin
+# https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Loon/Loon_TF_Download.plugin
 
 [General]
 skip-proxy = iosapps.itunes.apple.com

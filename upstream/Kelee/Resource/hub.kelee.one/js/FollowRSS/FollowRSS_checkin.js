@@ -1,5 +1,5 @@
 /*
-脚本引用 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/follow/follow.js
+脚本引用 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/follow/follow.js
 */
 const $ = new Env('Follow每日签到')
 $.desc = []

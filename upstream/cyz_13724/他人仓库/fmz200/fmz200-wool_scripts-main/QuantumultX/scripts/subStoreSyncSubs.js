@@ -3,7 +3,7 @@
  * 作用：定时
  * 配置：可以订阅task脚本，也可以添加下方配置
  * [task_local]
- * 0 0 0/4 * * ? https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/scripts/subStoreSyncSubs.js, tag=SubStore同步订阅, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/SubStore.png, enabled=true
+ * 0 0 0/4 * * ? https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/scripts/subStoreSyncSubs.js, tag=SubStore同步订阅, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/SubStore.png, enabled=true
  * 更新：2023.03.12 21:30
  * 同步一个：https://sub.store/api/sync/artifact/yiyuan
  * 同步全部：https://sub.store/api/sync/artifact

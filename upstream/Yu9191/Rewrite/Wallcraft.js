@@ -2,7 +2,7 @@
 Wallcraft 
 
 [rewrite_local]
-^https:\/\/billing-ios\.wallpaperscraft\.com\/verify_receipt\/remove_ads$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/Wallcraft.js
+^https:\/\/billing-ios\.wallpaperscraft\.com\/verify_receipt\/remove_ads$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/Wallcraft.js
 [mitm]
 hostname = billing-ios.wallpaperscraft.com
 

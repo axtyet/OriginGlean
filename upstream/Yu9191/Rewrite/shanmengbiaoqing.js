@@ -4,7 +4,7 @@
 
 [rewrite_local]
 
-https://hi-api.weshineapp.com/v3.0/account/profile? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/shanmengbiaoqing.js
+https://hi-api.weshineapp.com/v3.0/account/profile? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/shanmengbiaoqing.js
 
 
 [mitm]

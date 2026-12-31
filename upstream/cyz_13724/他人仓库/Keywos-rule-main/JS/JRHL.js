@@ -1,5 +1,5 @@
 /*
- * 修改布局 改自:https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/wnCalendar/wnCalendar.js
+ * 修改布局 改自:https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/wnCalendar/wnCalendar.js
  * 本脚本旨在获取当日的黄历，支持Surge(Panel,Cron),Stash(Tile,Cron),Loon,QuantumultX,Shadowrocket
  * @author: zqzess
  * 仓库地址：https://github.com/zqzess/rule_for_quantumultX

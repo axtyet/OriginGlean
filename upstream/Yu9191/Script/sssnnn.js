@@ -5,7 +5,7 @@
 # 加密来源 @PayNe
 ====================================
 [rewrite_local]
-^https?:\/\/api\.x-storm\.com\/app\/(user-profile|share-code\/get)\/$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/sssnnn.js
+^https?:\/\/api\.x-storm\.com\/app\/(user-profile|share-code\/get)\/$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/sssnnn.js
 
 [mitm]
 hostname = *.x-storm.com

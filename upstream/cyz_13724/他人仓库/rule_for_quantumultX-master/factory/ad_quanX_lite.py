@@ -28,7 +28,7 @@ def Change():
     # # 1024_hosts - 1024网站和澳门皇家赌场
     # DATA_URL3 = 'https://raw.githubusercontent.com/Goooler/1024_hosts/master/hosts'
     # # 知乎
-    # DATA_URL4 = 'https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/ZhihuAds/ZhihuAds.list'
+    # DATA_URL4 = 'https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/ZhihuAds/ZhihuAds.list'
     # # AdAway Default Blocklist
     # DATA_URL5 = 'https://adaway.org/hosts.txt'
     #

@@ -12,8 +12,8 @@
 music.163.com
 
 [Script]
-http-request ^https:\/\/music.163.com\/weapi\/user\/level script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasemusic/neteasemusic.cookie.js,requires-body=true
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasemusic/neteasemusic.js
+http-request ^https:\/\/music.163.com\/weapi\/user\/level script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasemusic/neteasemusic.cookie.js,requires-body=true
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasemusic/neteasemusic.js
 ```
 
 ## 配置 （QuanX）

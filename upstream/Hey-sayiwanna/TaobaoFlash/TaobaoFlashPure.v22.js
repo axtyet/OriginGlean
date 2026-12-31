@@ -472,7 +472,7 @@ function tbpure() {
     if (LK && Array.isArray(LK.landingPageList) && !LK.landingPageList.some((x) => x && (x.bizType === "hey_search" || x.pageText === "搜索"))) {
       LK.landingPageList.unshift({
         bizType: "hey_search", isNeedCDPFeedBack: false, pageText: "搜索",
-        pageIcon: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Hey-sayiwanna/TaobaoFlash/search.png",
+        pageIcon: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Hey-sayiwanna/TaobaoFlash/search.png",
         pageUrl: "https://h5.ele.me/minisearch?uniapp_id=1100347&uniapp_page=eleme_tb_search&channel_code=20202&from=miniapp.taobao&channelInfo=%7B%22subSubChannel%22%3A%22miniapp.taobao.et%22%7D&disableNav=YES&forceThemis=true&alsc_exsrc=ES0006273380"
       });
       ch = true;

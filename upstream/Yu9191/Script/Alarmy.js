@@ -3,7 +3,7 @@
 使命闹钟
 
 [rewrite_local]
-^https://ars.alar.my/api/v2/user/sync url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/Alarmy.js
+^https://ars.alar.my/api/v2/user/sync url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/Alarmy.js
 
 [MITM]
 hostname = ars.alar.my

@@ -10,8 +10,8 @@
 *******************************
 [rewrite_local]
 # > 糖心 Vlog 破解糖友至尊卡
-^https?:\/\/tx.*\.com\/h5\/user\/info$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/TangXinVloguCrack.js
-^https?:\/\/tx.*\.com\/h5\/movie\/detail$ url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/TangXinVlogmCrack.js
+^https?:\/\/tx.*\.com\/h5\/user\/info$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/TangXinVloguCrack.js
+^https?:\/\/tx.*\.com\/h5\/movie\/detail$ url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/TangXinVlogmCrack.js
 [mitm] 
 hostname = txh*.com, txk*.com, tx*.com
 

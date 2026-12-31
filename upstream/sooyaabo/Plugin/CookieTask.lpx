@@ -11,7 +11,7 @@
 #!date = 2025-12-16 20:00
 
 # 2024-05-18
-# https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/wechat_pay_coupon.js
+# https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/wechat_pay_coupon.js
 # 2024-01-24 13:13:56
 # https://gist.githubusercontent.com/Sliverkiss/33800a98dcd029ba09f8b6fc6f0f5162/raw/aliyun.js
 # 2021-02-21 22:30
@@ -19,7 +19,7 @@
 # 2025-05-05
 # https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/SoulSing.js
 # 2024-05-15
-# https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
+# https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
 # 2025-05-07
 # https://raw.githubusercontent.com/ClydeTime/BiliBili/master/modules/BiliBiliDailyBonus.plugin
 
@@ -57,8 +57,8 @@ Cron-bilibili = input, "0 0 9 * * *", tag = [哔哩哔哩]定时参数Cron, desc
 
 [Script]
 # 微信支付有优惠 - payapp.weixin.qq.com
-http-response https:\/\/payapp\.weixin\.qq\.com\/(coupon-center-user\/home\/login|coupon-center-award\/award\/detail) script-path = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/wechat_pay_coupon.js, requires-body = true, tag = [微信支付有优惠]领金币Token, enable={Cookie-wechatpay}
-cron {Cron-wechatpay} script-path = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/wechat_pay_coupon.js, tag = [微信支付有优惠]领金币Task, enable={Task-wechatpay}
+http-response https:\/\/payapp\.weixin\.qq\.com\/(coupon-center-user\/home\/login|coupon-center-award\/award\/detail) script-path = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/wechat_pay_coupon.js, requires-body = true, tag = [微信支付有优惠]领金币Token, enable={Cookie-wechatpay}
+cron {Cron-wechatpay} script-path = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/wechat_pay_coupon.js, tag = [微信支付有优惠]领金币Task, enable={Task-wechatpay}
 
 # 阿里云盘 - auth.alipan.com, auth.aliyundrive.com
 http-request ^https:\/\/(auth|aliyundrive)\.alipan\.com\/v2\/account\/token script-path = https://gist.githubusercontent.com/Sliverkiss/33800a98dcd029ba09f8b6fc6f0f5162/raw/aliyun.js, requires-body = true, tag = [阿里云盘]每日签到Token, enable={Cookie-alipan}

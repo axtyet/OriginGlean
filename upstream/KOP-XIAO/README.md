@@ -12,7 +12,7 @@
 1⃣️ Quantumult X 资源解析器:   
 
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/resource-parser.js
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/resource-parser.js
 
 
 

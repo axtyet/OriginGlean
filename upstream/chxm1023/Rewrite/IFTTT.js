@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/ifttt\.com\/api\/v\d\/graph url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/IFTTT.js
+^https?:\/\/ifttt\.com\/api\/v\d\/graph url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/IFTTT.js
 
 [mitm]
 hostname = ifttt.com

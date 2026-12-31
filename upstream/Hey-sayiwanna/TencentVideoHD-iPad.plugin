@@ -87,7 +87,7 @@ DOMAIN-SUFFIX,miaozhen.com,REJECT-NO-DROP
 ^https?:\/\/video-(?:mobile-tech|public)-1258344701\.shiply-cdn\.qq\.com\/reshub\/qqvideo\/(?:app_cold_launch_home_splash_|ams_immediate_wns\/) reject
 
 [Script]
-http-response ^https?:\/\/(?:i\.video\.qq\.com\/|(?:t?pbaccess)\.video\.qq\.com\/(?:$|trpc\.[^?]*)|iacc\.qq\.com\/|bypass\.video\.qq\.com\/[^?]*|config\.ab\.qq\.com\/tab\/(?:GetTabRemoteConfig|GetTabToggle))(?:\?.*)?$ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Hey-sayiwanna/TencentVideo/Txvideoad.ipad.v1.25.js, requires-body=true, binary-body-mode=true, timeout=10, argument=[{drop_more}], tag=腾讯视频HD二进制去广告
+http-response ^https?:\/\/(?:i\.video\.qq\.com\/|(?:t?pbaccess)\.video\.qq\.com\/(?:$|trpc\.[^?]*)|iacc\.qq\.com\/|bypass\.video\.qq\.com\/[^?]*|config\.ab\.qq\.com\/tab\/(?:GetTabRemoteConfig|GetTabToggle))(?:\?.*)?$ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Hey-sayiwanna/TencentVideo/Txvideoad.ipad.v1.25.js, requires-body=true, binary-body-mode=true, timeout=10, argument=[{drop_more}], tag=腾讯视频HD二进制去广告
 
 [Mitm]
 hostname = i.video.qq.com, pbaccess.video.qq.com, tpbaccess.video.qq.com, iacc.qq.com, bypass.video.qq.com, config.ab.qq.com, *.l.qq.com, -fairplay.l.qq.com, ossgw.alicdn.com, video-mobile-tech-1258344701.shiply-cdn.qq.com, video-public-1258344701.shiply-cdn.qq.com

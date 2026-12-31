@@ -4,9 +4,9 @@
  * @date 2025-05-25 22:30:00
  * 
  * 获取token：
- * ^https:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/my url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cookie/get_cookie.js
+ * ^https:\/\/xxyx-client-api\.xiaoxiaoyouxuan\.com\/my url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cookie/get_cookie.js
  * QX task：
- * 16 7 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/xxyx/xxyx_signin.js, tag=晓晓优选每日任务, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/xxyx.jpeg, enabled=true
+ * 16 7 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/xxyx/xxyx_signin.js, tag=晓晓优选每日任务, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/xxyx.jpeg, enabled=true
  */
 
 const $ = new Env('晓晓优选签到');

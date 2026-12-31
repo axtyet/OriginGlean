@@ -3,16 +3,16 @@
  * hostname = api.infzm.com
  *  
  * # Surge
- * Rewrite: nfzm = type=http-request,pattern=^http:\/\/api\.infzm\.com\/mobile\/pumpkin_task\/complete?,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/nfzm/nfzm.cookie.js,debug=true
- * Tasks: nfzm-签到 = type=cron,cronexp=10 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/nfzm/nfzm.js,wake-system=true
+ * Rewrite: nfzm = type=http-request,pattern=^http:\/\/api\.infzm\.com\/mobile\/pumpkin_task\/complete?,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/nfzm/nfzm.cookie.js,debug=true
+ * Tasks: nfzm-签到 = type=cron,cronexp=10 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/nfzm/nfzm.js,wake-system=true
  *
  * # QuanX
- * ^http:\/\/api\.infzm\.com\/mobile\/pumpkin_task\/complete? url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/nfzm/nfzm.cookie.js
- * 10 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/nfzm/nfzm.js, tag=nfzm-签到
+ * ^http:\/\/api\.infzm\.com\/mobile\/pumpkin_task\/complete? url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/nfzm/nfzm.cookie.js
+ * 10 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/nfzm/nfzm.js, tag=nfzm-签到
  *
  * # Loon
- * http-response ^http:\/\/api\.infzm\.com\/mobile\/pumpkin_task\/complete? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/nfzm/nfzm.cookie.js
- * cron "10 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/nfzm/nfzm.js
+ * http-response ^http:\/\/api\.infzm\.com\/mobile\/pumpkin_task\/complete? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/nfzm/nfzm.cookie.js
+ * cron "10 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/nfzm/nfzm.js
  * 
  * # 获取方式:点击签到获取
  */

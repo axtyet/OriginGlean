@@ -45,7 +45,7 @@ node Proxy.js
 {
     "general": {
         "workspace": "/Users/pengym/Project/QuanX/Rewrites",
-        "remote": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Rewrites"
+        "remote": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Rewrites"
     },
 
     "proxy": {

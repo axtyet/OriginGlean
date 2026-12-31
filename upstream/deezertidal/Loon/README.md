@@ -31,27 +31,27 @@
 |:white_check_mark:奈飞评分|[:link:链接地址](https://whatshub.top/plugin/Ratings.plugin)|配置-插件-粘贴链接
 |:white_check_mark:番茄小说|[:link:链接地址](https://whatshub.top/plugin/fanqienovel.plugin)|配置-插件-粘贴链接
 |:white_check_mark:TestFlight|[:link:链接地址](https://whatshub.top/plugin/iRingo_TestFlight.plugin)|配置-插件-粘贴链接
-|:white_check_mark:BoxJS|[:link:链接地址](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.loon.tf.plugin)|配置-插件-粘贴链接-safari-boxjs.com-添加到主屏幕
+|:white_check_mark:BoxJS|[:link:链接地址](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.loon.tf.plugin)|配置-插件-粘贴链接-safari-boxjs.com-添加到主屏幕
 |:white_check_mark:Bili换区|[:link:链接地址](https://raw.githubusercontent.com/Coldvvater/Loon/master/Plugin/Bili_Auto_Regions.plugin)|配置-插件-粘贴链接
 |:white_check_mark:Q-Search|[:link:链接地址](https://raw.githubusercontent.com/Coldvvater/Loon/master/Plugin/Q-Search.plugin)|配置-插件-粘贴链接（需设置duckduckgo为默认搜索引擎）
 |:white_check_mark:豆瓣影视|[:link:链接地址](https://raw.githubusercontent.com/Coldvvater/Loon/master/Plugin/DouBanPlay.plugin)|配置-插件-粘贴链接
 |:white_check_mark:字幕增强双语|[:link:链接地址](https://raw.githubusercontent.com/DualSubs/DualSubs/main/plugin/DualSubs.plugin)|配置-插件-粘贴链接
 |:white_check_mark:YouTube双语|[:link:链接地址](https://raw.githubusercontent.com/DualSubs/DualSubs/main/plugin/DualSubs.YouTube.plugin)|配置-插件-粘贴链接
-|:white_check_mark:签到脚本Cookie获取|[:link:链接地址](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Loon/Loon_GetCookie.plugin)|配置-插件-粘贴链接
-|:white_check_mark:TF账户管理|[:link:链接地址](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Loon/Loon_TF_Account.plugin)|配置-插件-粘贴链接
-|:white_check_mark:巴哈姆特动画疯|[:link:链接地址](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Loon/Loon_Bahamut_ADS.plugin)|配置-插件-粘贴链接
+|:white_check_mark:签到脚本Cookie获取|[:link:链接地址](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Loon/Loon_GetCookie.plugin)|配置-插件-粘贴链接
+|:white_check_mark:TF账户管理|[:link:链接地址](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Loon/Loon_TF_Account.plugin)|配置-插件-粘贴链接
+|:white_check_mark:巴哈姆特动画疯|[:link:链接地址](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Loon/Loon_Bahamut_ADS.plugin)|配置-插件-粘贴链接
 |:white_check_mark:115网盘|[:link:链接地址](https://raw.githubusercontent.com/Tartarus2014/Loon-Script/master/Plugin/115.plugin)|配置-插件-粘贴链接
 |:white_check_mark:节点流媒体支持检测|[:link:链接地址](https://raw.githubusercontent.com/Tartarus2014/Loon-Script/master/Plugin/MediaCheck.plugin)|配置-插件-粘贴链接
 |:white_check_mark:微博去广告|[:link:链接地址](https://raw.githubusercontent.com/Tartarus2014/Loon-Script/master/Plugin/Block/WeiboAds.plugin)|配置-插件-粘贴链接
 |:white_check_mark:知乎去广告|[:link:链接地址](https://raw.githubusercontent.com/Tartarus2014/Loon-Script/master/Plugin/Block/ZhiHu.plugin)|配置-插件-粘贴链接
 |:white_check_mark:跳过代理检测|[:link:链接地址](https://raw.githubusercontent.com/Tartarus2014/Loon-Script/master/Plugin/skip-proxy.plugin)|配置-插件-粘贴链接
 |:white_check_mark:DNS解析|[:link:链接地址](https://raw.githubusercontent.com/VirgilClyne/VirgilClyne/main/modules/DNS/DNS.plugin)|配置-插件-粘贴链接
-|:white_check_mark:iOS天气|[:link:链接地址](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/VirgilClyne/plugin/Weather.plugin)|配置-插件-粘贴链接
-|:white_check_mark:iOS定位|[:link:链接地址](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/VirgilClyne/plugin/Location.plugin)|配置-插件-粘贴链接
-|:white_check_mark:iOSMitM|[:link:链接地址](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/VirgilClyne/plugin/MitM.plugin)|配置-插件-粘贴链接
-|:white_check_mark:Siri|[:link:链接地址](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/VirgilClyne/plugin/Siri.plugin)|配置-插件-粘贴链接
-|:white_check_mark:Apple News|[:link:链接地址](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/VirgilClyne/plugin/News.plugin)|配置-插件-粘贴链接
-|:white_check_mark:Apple TV|[:link:链接地址](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/VirgilClyne/plugin/TV.plugin)|配置-插件-粘贴链接
+|:white_check_mark:iOS天气|[:link:链接地址](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/VirgilClyne/plugin/Weather.plugin)|配置-插件-粘贴链接
+|:white_check_mark:iOS定位|[:link:链接地址](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/VirgilClyne/plugin/Location.plugin)|配置-插件-粘贴链接
+|:white_check_mark:iOSMitM|[:link:链接地址](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/VirgilClyne/plugin/MitM.plugin)|配置-插件-粘贴链接
+|:white_check_mark:Siri|[:link:链接地址](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/VirgilClyne/plugin/Siri.plugin)|配置-插件-粘贴链接
+|:white_check_mark:Apple News|[:link:链接地址](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/VirgilClyne/plugin/News.plugin)|配置-插件-粘贴链接
+|:white_check_mark:Apple TV|[:link:链接地址](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/VirgilClyne/plugin/TV.plugin)|配置-插件-粘贴链接
 |:white_check_mark:流利说解锁|[:link:链接地址](https://whatshub.top/plugin/lls.plugin)|配置-插件-粘贴链接
 |:white_check_mark:JibJab|[:link:链接地址](https://whatshub.top/plugin/jibjab.plugin)|配置-插件-粘贴链接
 |:white_check_mark:Mix Camera|[:link:链接地址](https://whatshub.top/plugin/mix.plugin)|配置-插件-粘贴链接

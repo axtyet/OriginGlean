@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/leancloud\.emotionwp\.com\/.+\/(classes|batch\/save) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/bizhi.js
+^https?:\/\/leancloud\.emotionwp\.com\/.+\/(classes|batch\/save) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/bizhi.js
 
 [mitm]
 hostname = leancloud.emotionwp.com
@@ -34,7 +34,7 @@ if(user.test($request.url)){
       "userId" : "A66666666_B6666666666666-C66",
       "loginType" : 1,
       "nickName" : "叮当猫の分享频道",
-      "headImageUrl" : "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/ddm.png",
+      "headImageUrl" : "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/ddm.png",
       "objectId" : "666666666666666666666666",
       "createdAt" : "2023-09-09T09:09:09Z",
       "svipEndTime" : 4092599349,

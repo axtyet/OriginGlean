@@ -3,7 +3,7 @@
 Scanner：https://apps.apple.com/app/id1291962681
 
 [rewrite_local]
-^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Guding88/Script/Scanner.js
+^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Guding88/Script/Scanner.js
 
 [MITM]
 hostname = buy.itunes.apple.com

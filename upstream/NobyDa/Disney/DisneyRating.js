@@ -8,10 +8,10 @@ Disney+ 显示IMDb评分 / 烂番茄评分 / 豆瓣评分
 脚本参考: https://github.com/yichahucha/surge/blob/master/nf_rating.js
 
 Surge模块: 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/Module/DisneyRating.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/Module/DisneyRating.sgmodule
 
 QuantumultX重写引用: 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/DisneyRating.snippet
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/DisneyRating.snippet
 
 *********************************/
 

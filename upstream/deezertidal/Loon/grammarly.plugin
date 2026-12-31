@@ -8,4 +8,4 @@
 hostname=subscription.grammarly.com
 
 [Script]
-http-response ^https?:\/\/subscription\.grammarly\.com\/api\/v1\/subscription$ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/GrammarlyPremiumCrack.js,requires-body=1,tag=Grammarly解锁订阅
+http-response ^https?:\/\/subscription\.grammarly\.com\/api\/v1\/subscription$ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/GrammarlyPremiumCrack.js,requires-body=1,tag=Grammarly解锁订阅

@@ -5,13 +5,13 @@ desc: |-
 author: |-
   奶思[https://github.com/fmz200]
 icon: |-
-  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/AdblockPlus.png
+  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/AdblockPlus.png
 category: |-
   奶思的模块
 homepage: |-
   https://github.com/fmz200/wool_scripts
 raw-url: |-
-  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Stash/override/blockAds.stoverride
+  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Stash/override/blockAds.stoverride
 tg-channel: |-
   https://t.me/inaisi
 tag: |-
@@ -4607,7 +4607,7 @@ http:
     - >-
       ^https?:\/\/acs(\.|-)m\.(taobao|freshippo)\.com\/gw\/mtop\.wdk\.mimir\.recommend\.after\.purchase\.activity - reject-dict
     - >-
-      ^https?:\/\/api\.hengdianfilm\.com\/\/cinema\/queryAvailableBannerInfo\/1 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/hengdian.json 302
+      ^https?:\/\/api\.hengdianfilm\.com\/\/cinema\/queryAvailableBannerInfo\/1 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/hengdian.json 302
     - >-
       ^https?:\/\/api\.hengdianfilm\.com\/\/cinema\/queryAvailableBannerInfo\/2\?(?:[^#?&]+&)*cid= - reject-dict
     - >-
@@ -8222,34 +8222,34 @@ script-providers:
     url: https://raw.githubusercontent.com/kokoryh/Script/master/js/12306.js
     interval: 86400
   "51信用卡管家_13":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/51card.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/51card.js
     interval: 86400
   "555影视广告_15":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/555Ad.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/555Ad.js
     interval: 86400
   "阿里巴巴广告_24":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cainiao/cainiao.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cainiao/cainiao.js
     interval: 86400
   "阿里巴巴广告_25":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/myBlockAds.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/myBlockAds.js
     interval: 86400
   "阿里云盘_14":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/adrive/adrive.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/adrive/adrive.js
     interval: 86400
   "爱奇艺首页信息流广告_67":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js
     interval: 86400
   "百度地图广告_24":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/baidumap.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/baidumap.js
     interval: 86400
   "贴吧json_15":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/tieba-json.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/tieba-json.js
     interval: 86400
   "贴吧proto_16":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/tieba-proto.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/tieba-proto.js
     interval: 86400
   "薄荷健康_25":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/bohe/bohe_ads.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/bohe/bohe_ads.js
     interval: 86400
   "echoResponse_32":
     url: https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/scripts/echo-response.js
@@ -8267,94 +8267,94 @@ script-providers:
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/bilibiliManga.js
     interval: 86400
   "blued登录后个人界面广告_17":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/blued.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/blued.js
     interval: 86400
   "财新广告_15":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/caixin/caixinAd.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/caixin/caixinAd.js
     interval: 86400
   "菜鸟裹裹_26":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/header.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/header.js
     interval: 86400
   "菜鸟裹裹_27":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cainiao/cainiao.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cainiao/cainiao.js
     interval: 86400
   "大众点评_33":
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/dianping.js
     interval: 86400
   "滴滴出行_13":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/didi/didiAds.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/didi/didiAds.js
     interval: 86400
   "电影猎手去广告_11":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/dianyinglieshou.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/dianyinglieshou.js
     interval: 86400
   "叮咚买菜_36":
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/ddxq.js
     interval: 86400
   "动画疯_14":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bahamut/BahamutAnimeAds.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bahamut/BahamutAnimeAds.js
     interval: 86400
   "飞客茶馆_21":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/fly.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/fly.js
     interval: 86400
   "飞客茶馆_22":
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/flyert.js
     interval: 86400
   "粉笔开屏广告_11":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/fenbi.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/fenbi.js
     interval: 86400
   "复游会微信小程序_10":
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/foliday.js
     interval: 86400
   "航旅纵横_15":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/umetrip/umetrip_ads.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/umetrip/umetrip_ads.js
     interval: 86400
   "盒马_19":
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/freshippo.js
     interval: 86400
   "汇付天下_12":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/huifutianxia_ads.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/huifutianxia_ads.js
     interval: 86400
   "ithome_12":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/ithome/ithome.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/ithome/ithome.js
     interval: 86400
   "A3341AB05_25":
-    url: http://script.hub/convert/_start_/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/ccbLife/A3341AB05.json/_end_/A3341AB05.json?type=mock&target-app=stash-stoverride&headers=
+    url: http://script.hub/convert/_start_/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/ccbLife/A3341AB05.json/_end_/A3341AB05.json?type=mock&target-app=stash-stoverride&headers=
     interval: 86400
   "建行生活_27":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/ccbLife/ccbLifeAds.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/ccbLife/ccbLifeAds.js
     interval: 86400
   "建行生活内置饿了么_29":
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/alicdn.js
     interval: 86400
   "京东_32":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/jingdong/jingdong.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/jingdong/jingdong.js
     interval: 86400
   "京喜_14":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/jingxiAd.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/jingxiAd.js
     interval: 86400
   "酷安_11":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/coolapk.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/coolapk.js
     interval: 86400
   "酷安URL重定向_14":
     url: https://raw.githubusercontent.com/VenenoSix24/Ivy-Script/refs/heads/main/Loon/script/Coolapk_Redirect.js
     interval: 86400
   "酷我音乐_32":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/kuwo/kuwo.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/kuwo/kuwo.js
     interval: 86400
   "夸克_11":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/quark.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/quark.js
     interval: 86400
   "快手联盟,优量汇,穿山甲「广告联盟」_11":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/adsense.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/adsense.js
     interval: 86400
   "keep_45":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/keep.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/keep.js
     interval: 86400
   "旅途随身听_14":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/lvtusuishenting/ltsst-ad.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/lvtusuishenting/ltsst-ad.js
     interval: 86400
   "罗森点点_13":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/lawson.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/lawson.js
     interval: 86400
   "马蜂窝_18":
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/mafengwo.js
@@ -8363,22 +8363,22 @@ script-providers:
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/mdb.js
     interval: 86400
   "脉脉帖子末尾_19":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/maimai/maimai_ads.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/maimai/maimai_ads.js
     interval: 86400
   "芒果TV我的页面_56":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js
     interval: 86400
   "美丽修行广告_11":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/mlxx/mlxx.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/mlxx/mlxx.js
     interval: 86400
   "美柚App净化_19":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/meiyou/meiyou_ads.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/meiyou/meiyou_ads.js
     interval: 86400
   "咪咕视频个人中心去广告_28":
     url: https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Scripts/miguvideo/miguvideo_ads.js
     interval: 86400
   "朴朴超市_32":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/PupuSplashAds.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/PupuSplashAds.js
     interval: 86400
   "企迈（挪瓦咖啡、林里柠檬茶、霸王茶姬、陈香贵）_12":
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/qmai.js
@@ -8387,58 +8387,58 @@ script-providers:
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/51job.js
     interval: 86400
   "去哒_12":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/QuDa.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/QuDa.js
     interval: 86400
   "rrtv_json_26":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/rrtv_json.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/rrtv_json.js
     interval: 86400
   "echoResponse_15":
     url: https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/scripts/echo-response.js
     interval: 86400
   "reddit_12":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/reddit.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/reddit.js
     interval: 86400
   "什么值得买去广告_25":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js
     interval: 86400
   "什么值得买去广告_30":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js
     interval: 86400
   "苏打校园APP_17":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/soda.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/soda.js
     interval: 86400
   "req_replace_body_31":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/template/req_replace_body.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/template/req_replace_body.js
     interval: 86400
   "soul_ads_33":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/soul/soul_ads.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/soul/soul_ads.js
     interval: 86400
   "Protobuf_16":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/Spotify/Spotify.Crack.Dev.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/Spotify/Spotify.Crack.Dev.js
     interval: 86400
   "淘宝_54":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/myBlockAds.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/myBlockAds.js
     interval: 86400
   "腾讯新闻_15":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/qq-news.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/qq-news.js
     interval: 86400
   "途虎养车去广告_24":
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/tuhu.js
     interval: 86400
   "vgTime_12":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/vgtime.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/vgtime.js
     interval: 86400
   "网易有道词典_34":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/youdao/dict-youdao-ad.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/youdao/dict-youdao-ad.js
     interval: 86400
   "NetEaseCloudMusic_mian_28":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/wyy/wyy.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/wyy/wyy.js
     interval: 86400
   "微博移除发现页广告_79":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibo_ads.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibo_ads.js
     interval: 86400
   "微博转发区广告_90":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibo_main.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibo_main.js
     interval: 86400
   "微博去广告以及去除各部分推广模块_92":
     url: https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_launch.js
@@ -8447,7 +8447,7 @@ script-providers:
     url: https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_main.js
     interval: 86400
   "解锁微博会员APP图标_95":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibo_vip.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibo_vip.js
     interval: 86400
   "UnblockURLinWeChat-解除微信链接限制_12":
     url: https://raw.githubusercontent.com/zZPiglet/Task/master/asset/UnblockURLinWeChat.js
@@ -8462,50 +8462,50 @@ script-providers:
     url: https://raw.githubusercontent.com/ishowshu/qx/refs/heads/main/script/goofish.js
     interval: 86400
   "香蕉是一种水果_11":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/File/xjsp.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/File/xjsp.js
     interval: 86400
   "小红书搜索页_29":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/xiaohongshu/xiaohongshu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/xiaohongshu/xiaohongshu.js
     interval: 86400
   "小芒APP主页广告_20":
     url: https://raw.githubusercontent.com/Sliverkiss/QuantumultX/main/AdBlock/xmApp/xmApp.js
     interval: 86400
   "小米商城_11":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/myBlockAds.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/myBlockAds.js
     interval: 86400
   "小兔充充_14":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/xiaotucc.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/xiaotucc.js
     interval: 86400
   "usmile_21":
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/usmile.js
     interval: 86400
   "X网页版去广告_14":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/X/X_ads.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/X/X_ads.js
     interval: 86400
   "优酷_48":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js
     interval: 86400
   "悠洗APP_18":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/yx.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/yx.js
     interval: 86400
   "youtube.response_13":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Maasea/Script/Youtube/youtube.response.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Maasea/Script/Youtube/youtube.response.js
     interval: 86400
   "youtube.request.init_14":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Maasea/Script/Youtube/youtube.request.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Maasea/Script/Youtube/youtube.request.js
     interval: 86400
   "掌上公交小程序广告_14":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/zhangshanggongjiao.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/zhangshanggongjiao.js
     interval: 86400
   "招商证券去广告_11":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cmschina/cmschina.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cmschina/cmschina.js
     interval: 86400
   "知乎移除首页推广_65":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/zhihu/zhihu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/zhihu/zhihu.js
     interval: 86400
   "中国国际航空_11":
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/airchina.js
     interval: 86400
   "转转_21":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/zhuanzhuan/zhuanzhuan.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/zhuanzhuan/zhuanzhuan.js
     interval: 86400

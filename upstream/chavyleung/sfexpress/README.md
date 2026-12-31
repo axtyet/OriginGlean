@@ -7,8 +7,8 @@
 hostname = ccsp-egmas.sf-express.com
 
 [Script]
-Rewrite: 顺丰速运 = type=http-request, pattern=^https:\/\/ccsp-egmas.sf-express.com\/cx-app-member\/member\/app\/user\/universalSign,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js,requires-body=true
-cron "1 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/sfexpress/sfexpress.js
+Rewrite: 顺丰速运 = type=http-request, pattern=^https:\/\/ccsp-egmas.sf-express.com\/cx-app-member\/member\/app\/user\/universalSign,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js,requires-body=true
+cron "1 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/sfexpress/sfexpress.js
 ```
 
 ## 配置 (QuanX)
@@ -18,10 +18,10 @@ cron "1 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/m
 hostname = ccsp-egmas.sf-express.com
 
 [rewrite_local]
-^https:\/\/ccsp-egmas.sf-express.com\/cx-app-member\/member\/app\/user\/universalSign url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js
+^https:\/\/ccsp-egmas.sf-express.com\/cx-app-member\/member\/app\/user\/universalSign url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js
 
 [task_local]
-1 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/sfexpress/sfexpress.js
+1 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/sfexpress/sfexpress.js
 ```
 
 ## 配置 (Loon)
@@ -31,8 +31,8 @@ hostname = ccsp-egmas.sf-express.com
 hostname = ccsp-egmas.sf-express.com
 
 [Script]
-http-request ^https:\/\/ccsp-egmas.sf-express.com\/cx-app-member\/member\/app\/user\/universalSign script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js, requires-body=true, tag=Rewrite: 顺丰速运
-cron "1 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/sfexpress/sfexpress.js
+http-request ^https:\/\/ccsp-egmas.sf-express.com\/cx-app-member\/member\/app\/user\/universalSign script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js, requires-body=true, tag=Rewrite: 顺丰速运
+cron "1 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/sfexpress/sfexpress.js
 ```
 
 ## 说明

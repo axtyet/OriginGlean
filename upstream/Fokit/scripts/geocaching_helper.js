@@ -3,7 +3,7 @@
  * 活动说明：用于修正 Geocaching 的 GPS 坐标、翻译 log / describe
  * 脚本说明：配置重写和百度翻译 appid 和 API Key 即可使用。
  * 百度翻译：百度翻译开放平台 https://fanyi-api.baidu.com/
- * BoxJs ：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/boxjs/fokit.boxjs.json
+ * BoxJs ：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/boxjs/fokit.boxjs.json
  * 仓库地址：https://github.com/FoKit/Scripts
  * 更新日志：2023-11-26 初版，支持修正坐标和翻译功能
  *          2023-12-27 修复单个 cache 详情页 GPS 坐标偏移问题
@@ -26,8 +26,8 @@
 /*
 --------------- BoxJS & 重写模块 --------------
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/boxjs/fokit.boxjs.json
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/rewrite/geocaching_helper.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/boxjs/fokit.boxjs.json
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/rewrite/geocaching_helper.sgmodule
 
 ---------- Surge / Shadowrocket 配置 ----------
 
@@ -35,10 +35,10 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/rewrite/ge
 hostname = %APPEND% api.groundspeak.com
 
 [Script]
-Geocaching cache = type=http-response, pattern=^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/geocaches\/GC[A-Z0-9]{5}(?:\/(geocachelogs|userwaypoints|additionalwaypoints))?(?:\?.*)?$, requires-body=true, max-size=0, timeout=60, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/geocaching_helper.js
-Geocaching map = type=http-response, pattern=^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/map\/search\?(adventuresTake|geocachesTake), requires-body=true, max-size=0, timeout=60, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/geocaching_helper.js
-Geocaching unlock = type=http-response, pattern=^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/profileview, requires-body=true, max-size=0, timeout=60, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/geocaching_helper.js
-Adventure Lab = type=http-response, pattern=^https:\/\/api\.groundspeak\.com\/adventuresmobile\/v\d\/public\/adventures\/[a-zA-Z0-9-]+, requires-body=true, max-size=0, timeout=60, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/geocaching_helper.js
+Geocaching cache = type=http-response, pattern=^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/geocaches\/GC[A-Z0-9]{5}(?:\/(geocachelogs|userwaypoints|additionalwaypoints))?(?:\?.*)?$, requires-body=true, max-size=0, timeout=60, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/geocaching_helper.js
+Geocaching map = type=http-response, pattern=^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/map\/search\?(adventuresTake|geocachesTake), requires-body=true, max-size=0, timeout=60, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/geocaching_helper.js
+Geocaching unlock = type=http-response, pattern=^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/profileview, requires-body=true, max-size=0, timeout=60, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/geocaching_helper.js
+Adventure Lab = type=http-response, pattern=^https:\/\/api\.groundspeak\.com\/adventuresmobile\/v\d\/public\/adventures\/[a-zA-Z0-9-]+, requires-body=true, max-size=0, timeout=60, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/geocaching_helper.js
 
 
 ------------------ Loon 配置 ------------------
@@ -47,10 +47,10 @@ Adventure Lab = type=http-response, pattern=^https:\/\/api\.groundspeak\.com\/ad
 hostname = api.groundspeak.com
 
 [Script]
-http-response ^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/geocaches\/GC[A-Z0-9]{5}(?:\/(geocachelogs|userwaypoints|additionalwaypoints))?(?:\?.*)?$ tag=Geocaching cache, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/geocaching_helper.js, requires-body=1
-http-response ^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/map\/search\?(adventuresTake|geocachesTake) tag=Geocaching map, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/geocaching_helper.js, requires-body=1
-http-response ^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/profileview tag=Geocaching unlock, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/geocaching_helper.js, requires-body=1
-http-response ^https:\/\/api\.groundspeak\.com\/adventuresmobile\/v\d\/public\/adventures\/[a-zA-Z0-9-]+ tag=Adventure Lab, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/geocaching_helper.js, requires-body=1
+http-response ^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/geocaches\/GC[A-Z0-9]{5}(?:\/(geocachelogs|userwaypoints|additionalwaypoints))?(?:\?.*)?$ tag=Geocaching cache, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/geocaching_helper.js, requires-body=1
+http-response ^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/map\/search\?(adventuresTake|geocachesTake) tag=Geocaching map, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/geocaching_helper.js, requires-body=1
+http-response ^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/profileview tag=Geocaching unlock, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/geocaching_helper.js, requires-body=1
+http-response ^https:\/\/api\.groundspeak\.com\/adventuresmobile\/v\d\/public\/adventures\/[a-zA-Z0-9-]+ tag=Adventure Lab, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/geocaching_helper.js, requires-body=1
 
 -------------- Quantumult X 配置 --------------
 
@@ -58,10 +58,10 @@ http-response ^https:\/\/api\.groundspeak\.com\/adventuresmobile\/v\d\/public\/a
 hostname = api.groundspeak.com
 
 [rewrite_local]
-^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/geocaches\/GC[A-Z0-9]{5}(?:\/(geocachelogs|userwaypoints|additionalwaypoints))?(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/geocaching_helper.js
-^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/map\/search\?(adventuresTake|geocachesTake) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/geocaching_helper.js
-^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/profileview url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/geocaching_helper.js
-^https:\/\/api\.groundspeak\.com\/adventuresmobile\/v\d\/public\/adventures\/[a-zA-Z0-9-]+ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/geocaching_helper.js
+^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/geocaches\/GC[A-Z0-9]{5}(?:\/(geocachelogs|userwaypoints|additionalwaypoints))?(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/geocaching_helper.js
+^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/map\/search\?(adventuresTake|geocachesTake) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/geocaching_helper.js
+^https:\/\/api\.groundspeak\.com\/mobile\/v\d\/profileview url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/geocaching_helper.js
+^https:\/\/api\.groundspeak\.com\/adventuresmobile\/v\d\/public\/adventures\/[a-zA-Z0-9-]+ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/geocaching_helper.js
 
 ------------------ Stash 配置 -----------------
 
@@ -88,7 +88,7 @@ http:
 
 script-providers:
   Geocaching helper:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/geocaching_helper.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/geocaching_helper.js
     interval: 86400
 
 */

@@ -6,7 +6,7 @@
 [filter_local]
 host, gg.caixin.com, direct
 [rewrite_local]
-^https?:\/\/gg\.caixin\.com\/s\?z=caixin&op=1&c=3362 url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/caixinads.js
+^https?:\/\/gg\.caixin\.com\/s\?z=caixin&op=1&c=3362 url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/caixinads.js
 
 [mitm]
 

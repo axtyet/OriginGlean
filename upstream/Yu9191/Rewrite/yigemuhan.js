@@ -4,7 +4,7 @@
 [rewrite_local]
 
 
-https://uapi.woobx.cn/user/profile url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/yigemuhan.js
+https://uapi.woobx.cn/user/profile url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/yigemuhan.js
 
 [mitm] 
 

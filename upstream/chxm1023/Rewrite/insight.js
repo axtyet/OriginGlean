@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/watch\.taotiangou\.cn\/prod-api\/watch\/insight\/userInfo url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/insight.js
+^https?:\/\/watch\.taotiangou\.cn\/prod-api\/watch\/insight\/userInfo url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/insight.js
 
 [mitm]
 hostname = watch.taotiangou.cn

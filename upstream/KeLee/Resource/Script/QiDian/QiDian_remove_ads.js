@@ -1,5 +1,5 @@
 /*
-脚本引用 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/qidian.js
+脚本引用 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/qidian.js
 */
 // 2024-06-12 10:06:16
 let url = $request.url;

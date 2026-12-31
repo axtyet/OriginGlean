@@ -141,7 +141,7 @@ rule-providers:
   Adblock4limbo:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adblock4limbo_surge.listr_parser.list
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adblock4limbo_surge.listr_parser.list
   Advertising:
     behavior: classical
     interval: 86400
@@ -149,27 +149,27 @@ rule-providers:
   AliPay:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/AliPay/AliPay.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/AliPay/AliPay.yaml
   Apple:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Apple/Apple.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Apple/Apple.yaml
   DouYin:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/DouYin/DouYin.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/DouYin/DouYin.yaml
   GaoDe:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/GaoDe/GaoDe.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/GaoDe/GaoDe.yaml
   JingDong:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/JingDong/JingDong.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/JingDong/JingDong.yaml
   KugouKuwo:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/KugouKuwo/KugouKuwo.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/KugouKuwo/KugouKuwo.yaml
   Lan:
     behavior: classical
     interval: 86400
@@ -177,19 +177,19 @@ rule-providers:
   MeiTuan:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/MeiTuan/MeiTuan.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/MeiTuan/MeiTuan.yaml
   SMZDM:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/SMZDM/SMZDM.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/SMZDM/SMZDM.yaml
   Tencent:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Tencent/Tencent.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Tencent/Tencent.yaml
   TikTok:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/TikTok/TikTok.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/TikTok/TikTok.yaml
   Unbreak:
     behavior: classical
     interval: 86400
@@ -197,7 +197,7 @@ rule-providers:
   WeChat:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/WeChat/WeChat.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/WeChat/WeChat.yaml
   WeiboLiteAd:
     behavior: classical
     interval: 86400
@@ -205,7 +205,7 @@ rule-providers:
   bilibili:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/BiliBili/BiliBili.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/BiliBili/BiliBili.yaml
   defaultDirect:
     behavior: classical
     interval: 86400
@@ -218,43 +218,43 @@ rule-providers:
     behavior: classical
     interval: 86400
     type: http
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Disney/Disney.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Disney/Disney.yaml
   facebook:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Facebook/Facebook.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Facebook/Facebook.yaml
   github:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/GitHub/GitHub.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/GitHub/GitHub.yaml
   google:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Google/Google.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Google/Google.yaml
   instagram:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Instagram/Instagram.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Instagram/Instagram.yaml
   netflix:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Netflix/Netflix.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Netflix/Netflix.yaml
   spotify:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Spotify/Spotify.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Spotify/Spotify.yaml
   telegram:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Telegram/Telegram.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Telegram/Telegram.yaml
   twitter:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Twitter/Twitter.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Twitter/Twitter.yaml
   youtube:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/YouTube/YouTube.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/YouTube/YouTube.yaml
 rules:
 - SCRIPT,quic,REJECT
 - RULE-SET,Unbreak,DIRECT

@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https:\/\/accounts\.agenda\.com\/users\/.*\/license url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Agenda.js
+^https:\/\/accounts\.agenda\.com\/users\/.*\/license url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Agenda.js
 
 [mitm]
 hostname = accounts.agenda.com

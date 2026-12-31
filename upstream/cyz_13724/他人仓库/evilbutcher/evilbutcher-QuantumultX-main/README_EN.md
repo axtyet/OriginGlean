@@ -10,21 +10,21 @@ The majority of the code used Env.js (@chavyleung) and OpenAPI.js (@Peng-YM), th
 
 ### BoxJs
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/evilbutcher.boxjs.json
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/evilbutcher.boxjs.json
 
 ### For Quantumult X
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/QuantumultX.rewrite.conf  
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/QuantumultX.task.conf (Content needs to be copied to[task_local])
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/QuantumultX.rewrite.conf  
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/QuantumultX.task.conf (Content needs to be copied to[task_local])
 
 ### For Surge
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/Surge.tasks.sgmodule  
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/Surge.cookies.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/Surge.tasks.sgmodule  
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/Surge.cookies.sgmodule
 
 ### For Loon
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/Loon.scripts.conf
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/Loon.scripts.conf
 
 ## Scripts
 
@@ -47,7 +47,7 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/Loon
 4. Checkin_env.js is modified from @Neurogram-R, adding multi-platform support.
 5. GitHub Action has been supported. First, Fork this repo, add CHECKIN_TITLE CHECKIN_URL CHECKIN_EMAIL CHECKIN_PASSWORD four data in the Secrets of the forked repo. Different accounts are separated by &. Both schedule and Star your repo, checkin can be run. Please refer to [pull](https://github.com/wei/pull/blob/master/README.md) on how to keep in sync.
 
-### [Wechatsubs](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/wechatsubs/wechatsubs.js)
+### [Wechatsubs](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/wechatsubs/wechatsubs.js)
 
 #### Features
 
@@ -77,7 +77,7 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/Loon
 17. ~~Monitor the latest uploads of RenRenTV, with shortcuts [magnetic offline](https://www.icloud.com/shortcuts/cfad8390798e459db458d6233d229209) can achieve magnetic download, unlocking a new way to catch up on dramas.~~
 18. You can customize the keyword push interval.
 
-### [App Price Monitor](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/appstore/AppMonitor.js)
+### [App Price Monitor](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/appstore/AppMonitor.js)
 
 #### Features
 
@@ -85,7 +85,7 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/Loon
 2. Set the region like "1443988620:hk, 1443988620/us, 1443988620-uk, 1443988620_jp, 1443988620 au".
 3. Support BoxJs by evilbutcher.
 
-### [NASA's Picture of the Day](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/nasa/nasapic.js)
+### [NASA's Picture of the Day](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/nasa/nasapic.js)
 
 #### Features
 
@@ -94,25 +94,25 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/Loon
 3. You can choose to output Chinese or English.
 4. Click on the notification to open the browser image - Save.
 
-### [iDaily] (https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/idaily/idaily.js)
+### [iDaily] (https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/idaily/idaily.js)
 
 ### Features
 
 1. Optional random or newest content
 
-### [Funboat](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/funboat/funboat.js)
+### [Funboat](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/funboat/funboat.js)
 
 #### Features
 
 1. Who like funko can follow the WeChat app.
 
-### [Jiumu](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/jiumu/jiumu.js)
+### [Jiumu](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/jiumu/jiumu.js)
 
 #### Features
 
 1. Automatic check-in.
 
-### [KuLeChaoWan](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/klcw)
+### [KuLeChaoWan](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/klcw)
 
 #### Features
 

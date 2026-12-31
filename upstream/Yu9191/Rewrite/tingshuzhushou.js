@@ -3,7 +3,7 @@
 听书助手
 
 [rewrite_local]
-https:\/\/www\.huojiwangluo.cn\/ting\/user\/(get|anonylogin) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/tingshuzhushou.js
+https:\/\/www\.huojiwangluo.cn\/ting\/user\/(get|anonylogin) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/tingshuzhushou.js
 
 [mitm] 
 hostname = www.huojiwangluo.cn

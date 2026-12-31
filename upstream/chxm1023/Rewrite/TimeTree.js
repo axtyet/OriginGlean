@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/api\.timetreeapp\.com\/.+\/user\/subscription url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/TimeTree.js
+^https?:\/\/api\.timetreeapp\.com\/.+\/user\/subscription url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/TimeTree.js
 
 [mitm]
 hostname = api.timetreeapp.com

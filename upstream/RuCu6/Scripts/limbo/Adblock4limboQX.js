@@ -1,4 +1,4 @@
-// 引用地址 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/Adblock4limbo.js
+// 引用地址 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/Adblock4limbo.js
 
 // 定义请求体
 // const modifiedHeaders = $request.headers;

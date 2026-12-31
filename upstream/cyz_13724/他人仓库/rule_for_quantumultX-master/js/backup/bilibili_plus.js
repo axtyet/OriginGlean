@@ -107,7 +107,7 @@ if (magicJS.read(blackKey)) {
             let top = obj["data"]["top"].filter((e) => {
               if (e.id === 222 || e.id === 107) {
                 e.uri = `bilibili://story/${storyAid}`;
-                e.icon = "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/bilibili/bilibili_icon.png";
+                e.icon = "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/bilibili/bilibili_icon.png";
                 e.tab_id = "Story_Top";
                 e.name = "Story";
               }

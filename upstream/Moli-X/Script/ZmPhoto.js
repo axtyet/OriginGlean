@@ -3,7 +3,7 @@
             
 [rewrite_local]
 # IDPhoto - 最美证件照
-^https:\/\/fufei\.fengyunsoft\.cn\/api\/client\/info url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/ZmPhoto.js
+^https:\/\/fufei\.fengyunsoft\.cn\/api\/client\/info url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/ZmPhoto.js
 [mitm]
 hostname= fufei.fengyunsoft.cn, photos.adobe.io
 ***********************************/

@@ -2,4 +2,4 @@
 #!desc=Auto Join TestFlight
 
 [Script]
-TestFlight = type=cron,cronexp=*/1 * * * * *,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/testflight/testflight.js,wake-system=0,timeout=180
+TestFlight = type=cron,cronexp=*/1 * * * * *,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/testflight/testflight.js,wake-system=0,timeout=180

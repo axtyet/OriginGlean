@@ -16,7 +16,7 @@
 
 使用模块
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/obsolete/didachuxing/didachuxing_plus.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/obsolete/didachuxing/didachuxing_plus.sgmodule
 
 ### Loon
 
@@ -24,17 +24,17 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/
 
 ```ini
 [Remote Script]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/obsolete/didachuxing/didachuxing_plus.lnscript, tag=嘀嗒出行_每日签到, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/obsolete/didachuxing/didachuxing_plus.lnscript, tag=嘀嗒出行_每日签到, enabled=true
 ```
 
 ### Quantumult X
 
 ```ini
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/obsolete/didachuxing/didachuxing_plus.qxrewrite, tag=嘀嗒出行_获取cookie, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/obsolete/didachuxing/didachuxing_plus.qxrewrite, tag=嘀嗒出行_获取cookie, enabled=true
 
 [task_local]
-10 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/obsolete/didachuxing/didachuxing_plus.js, tag=嘀嗒出行_每日签到, enabled=true
+10 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/obsolete/didachuxing/didachuxing_plus.js, tag=嘀嗒出行_每日签到, enabled=true
 ```
 
 ## 使用说明
@@ -43,7 +43,7 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/
 
 执行效果图，脚本更新时可能会进行微调。
 
-![](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/didachuxing/images/didachuxing_checkin01.jpg)
+![](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/didachuxing/images/didachuxing_checkin01.jpg)
 
 ## 统一推送
 
@@ -51,7 +51,7 @@ MagicJS利用Bark，实现了跨设备的统一推送能力，将多个iOS设备
 
 执行效果图，以饿了么为例：
 
-![](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/obsolete/eleme/images/bark.jpg)
+![](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/obsolete/eleme/images/bark.jpg)
 
 ### 开启统一推送
 

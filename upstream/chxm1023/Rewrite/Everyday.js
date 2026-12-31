@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/api\.everyday\.app\/(users|makeIosSubscription) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Everyday.js
+^https?:\/\/api\.everyday\.app\/(users|makeIosSubscription) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Everyday.js
 
 [mitm]
 hostname = api.everyday.app

@@ -2,8 +2,8 @@
 #!desc=某些APP要清除缓存或者重新安装拦截广告才会生效！
 #!author=奶思
 #!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/BaiduMaps.png
-#!raw-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/plugin/split/partB/BaiduMaps.lpx
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/BaiduMaps.png
+#!raw-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/plugin/split/partB/BaiduMaps.lpx
 #!tg-channel=https://t.me/inaisi
 #!date=2026-11-11 21:17:23
 #############################################
@@ -29,7 +29,7 @@ request if ${url} ~= /^https?:\/\/gss0\.bdstatic\.com\/.+?\/static\/wiseindex\/i
 
 
 [Script]
-response if ${url} ~= /^https?:\/\/newclient\.map\.baidu\.com\/client\/phpui2\/\?qt=ads/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/baidumap.js") with enable=${bdduditu_enable}, tag="百度地图广告", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/newclient\.map\.baidu\.com\/client\/phpui2\/\?qt=ads/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/baidumap.js") with enable=${bdduditu_enable}, tag="百度地图广告", timeout=60, requires_body=true
 
 
 [MITM]

@@ -3,7 +3,7 @@
 
 [rewrite_local]
 
-^https?:\/\/nice\.fingervideo\.cn\/vision-video-service\/api\/(login|user\/detail) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/meilixiu.js
+^https?:\/\/nice\.fingervideo\.cn\/vision-video-service\/api\/(login|user\/detail) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/meilixiu.js
 
 [mitm]
 hostname = nice.fingervideo.cn

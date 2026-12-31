@@ -13,4 +13,4 @@
 [MITM]
 hostname = app.autocad360.com
 [Script]
-http-response ^https:\/\/app\.autocad360\.com\/entitlements\/v2\/me\/status,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/autoCAD.js, requires-body=true, timeout=60, tag=AutoCAD
+http-response ^https:\/\/app\.autocad360\.com\/entitlements\/v2\/me\/status,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/autoCAD.js, requires-body=true, timeout=60, tag=AutoCAD

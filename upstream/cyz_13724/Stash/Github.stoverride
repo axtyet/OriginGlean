@@ -19,6 +19,6 @@ http:
 
 script-providers:
   "GitHub 1.142.1_8":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/Github.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/Github.js
     interval: 86400
 

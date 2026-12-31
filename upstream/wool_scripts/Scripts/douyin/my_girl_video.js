@@ -6,11 +6,11 @@
  * 
  * QX使用：
  * [task_local]
- * 18 0 8-22 * * ? https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/douyin/my_girl_video.js, tag=小姐姐视频, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/others/18Plus.png, enabled=true
+ * 18 0 8-22 * * ? https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/douyin/my_girl_video.js, tag=小姐姐视频, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/others/18Plus.png, enabled=true
  * 
  * Loon使用：
  * [Script]
- * cron "18 0 8-22 * * ?" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/douyin/my_girl_video.js, timeout=300, tag=小姐姐视频, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/others/18Plus.png, enable=true
+ * cron "18 0 8-22 * * ?" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/douyin/my_girl_video.js, timeout=300, tag=小姐姐视频, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/others/18Plus.png, enable=true
  */
 
 const $ = new Env("小姐姐视频");

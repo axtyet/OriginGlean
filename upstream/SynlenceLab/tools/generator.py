@@ -80,7 +80,7 @@ from urllib.parse import quote as _url_quote
 
 AUTHOR = "SynlenceLab"
 REPO = "https://github.com/SynlenceLab/SynlenceRule"
-RAW_BASE = "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/SynlenceLab/Rules/"
+RAW_BASE = "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/SynlenceLab/Rules/"
 
 PLATFORMS = ["Shadowrocket", "Surge", "Loon", "QuantumultX", "Clash",
              "Stash", "SingBox", "Egern"]

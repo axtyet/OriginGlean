@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/apis\.zhangthree\.cn\/vip\/storekit\/purchases\/sync url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/xtdcfx.js
+^https?:\/\/apis\.zhangthree\.cn\/vip\/storekit\/purchases\/sync url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/xtdcfx.js
 
 [mitm]
 hostname = apis.zhangthree.cn

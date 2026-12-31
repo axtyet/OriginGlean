@@ -1,5 +1,5 @@
 /*
-引用地址 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/baidu-no-redirect.js
+引用地址 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/baidu-no-redirect.js
 
 [rewrite_local]
 ^https?:\/\/boxer\.baidu\.com\/scheme\?scheme url script-response-header https://gitlab.com/RuCu6/QuanX/-/raw/main/Scripts/baidu/baiduNoRedirect.js

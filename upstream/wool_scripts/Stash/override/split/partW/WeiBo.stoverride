@@ -5,13 +5,13 @@ desc: |-
 author: |-
   奶思[https://github.com/fmz200]
 icon: |-
-  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/Weibo-00.png
+  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/Weibo-00.png
 category: |-
   奶思的模块
 homepage: |-
   https://github.com/fmz200/wool_scripts
 raw-url: |-
-  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Stash/override/split/partW/WeiBo.stoverride
+  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Stash/override/split/partW/WeiBo.stoverride
 tg-channel: |-
   https://t.me/inaisi
 system: |-
@@ -207,10 +207,10 @@ http:
 
 script-providers:
   "微博移除发现页广告_79":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibo_ads.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibo_ads.js
     interval: 86400
   "微博转发区广告_90":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibo_main.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibo_main.js
     interval: 86400
   "微博去广告以及去除各部分推广模块_92":
     url: https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_launch.js
@@ -219,6 +219,6 @@ script-providers:
     url: https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_main.js
     interval: 86400
   "解锁微博会员APP图标_95":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibo_vip.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibo_vip.js
     interval: 86400
 

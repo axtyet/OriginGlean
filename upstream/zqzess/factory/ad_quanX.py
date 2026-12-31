@@ -25,15 +25,15 @@ def Change():
     in_fname6 = './rtmp/adawayhosts.txt'
     in_fname7 = './rtmp/SpotifyBlocklist.txt'
 
-    DATA_URL = 'https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/Advertising/Advertising.list'
+    DATA_URL = 'https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/Advertising/Advertising.list'
     # 大圣净化
     DATA_URL2 = 'https://raw.githubusercontent.com/jdlingyu/ad-wars/master/hosts'
     # 1024_hosts - 1024网站和澳门皇家赌场
     DATA_URL3 = 'https://raw.githubusercontent.com/Goooler/1024_hosts/master/hosts'
     # 知乎
-    DATA_URL4 = 'https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/ZhihuAds/ZhihuAds.list'
+    DATA_URL4 = 'https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/ZhihuAds/ZhihuAds.list'
     # 运营商劫持等,暂不添加
-    # DATA_URL4='https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/Hijacking/Hijacking.list'
+    # DATA_URL4='https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/Hijacking/Hijacking.list'
 
     # AdAway Default Blocklist
     DATA_URL5 = 'https://adaway.org/hosts.txt'

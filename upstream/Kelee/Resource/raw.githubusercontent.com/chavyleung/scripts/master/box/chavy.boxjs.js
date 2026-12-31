@@ -48,7 +48,7 @@ $.web = `https://cdn.jsdelivr.net/gh/chavyleung/scripts@${
   $.version
 }/box/chavy.boxjs.html?_=${new Date().getTime()}`
 // 版本说明地址 (Release Note)
-$.ver = `https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/release/box.release.json`
+$.ver = `https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/release/box.release.json`
 
 !(async () => {
   // 勿扰模式
@@ -423,34 +423,34 @@ function getSystemApps() {
       scripts: [
         {
           name: "抹掉：所有缓存",
-          script: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/scripts/boxjs.revert.caches.js"
+          script: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/scripts/boxjs.revert.caches.js"
         },
         {
           name: "抹掉：收藏应用",
-          script: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/scripts/boxjs.revert.usercfgs.favapps.js"
+          script: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/scripts/boxjs.revert.usercfgs.favapps.js"
         },
         {
           name: "抹掉：用户偏好",
-          script: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/scripts/boxjs.revert.usercfgs.js"
+          script: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/scripts/boxjs.revert.usercfgs.js"
         },
         {
           name: "抹掉：所有会话",
-          script: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/scripts/boxjs.revert.usercfgs.sessions.js"
+          script: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/scripts/boxjs.revert.usercfgs.sessions.js"
         },
         {
           name: "抹掉：所有备份",
-          script: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/scripts/boxjs.revert.baks.js"
+          script: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/scripts/boxjs.revert.baks.js"
         },
         {
           name: "抹掉：BoxJs (注意备份)",
-          script: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/scripts/boxjs.revert.boxjs.js"
+          script: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/scripts/boxjs.revert.boxjs.js"
         }
       ],
       author: '@chavyleung',
-      repo: 'https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/switcher/box.switcher.js',
+      repo: 'https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/switcher/box.switcher.js',
       icons: [
-        'https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/icons/BoxSetting.mini.png',
-        'https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/icons/BoxSetting.png'
+        'https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/icons/BoxSetting.mini.png',
+        'https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/icons/BoxSetting.png'
       ]
     },
     {
@@ -460,12 +460,12 @@ function getSystemApps() {
       keys: [],
       settings: [{ id: 'CFG_BoxSwitcher_isSilent', name: '静默运行', val: false, type: 'boolean', desc: '切换会话时不发出系统通知!' }],
       author: '@chavyleung',
-      repo: 'https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/switcher/box.switcher.js',
+      repo: 'https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/switcher/box.switcher.js',
       icons: [
-        'https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/icons/BoxSwitcher.mini.png',
-        'https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/icons/BoxSwitcher.png'
+        'https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/icons/BoxSwitcher.mini.png',
+        'https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/icons/BoxSwitcher.png'
       ],
-      script: 'https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/switcher/box.switcher.js'
+      script: 'https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/switcher/box.switcher.js'
     },
     {
       id: "BoxGist",

@@ -32,25 +32,25 @@ TestFlight多账户共存与自动加入脚本，主要满足个人需要两个�
 **Surge**
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/testflight/testflight.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/testflight/testflight.sgmodule
 ```
 
 **Quantumult X**
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/testflight/testflight.snippet
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/testflight/testflight.snippet
 ```
 
 **Loon**
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/testflight/testflight.lnplugin
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/testflight/testflight.lnplugin
 ```
 
 **Stash**
 
 ```ini
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/testflight/testflight.stoverride
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/testflight/testflight.stoverride
 ```
 
 ## 入门
@@ -75,21 +75,21 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/
 
 ```ini
 [Script]
-TestFlight_自动加入 = type=cron,cronexp=0/5 * * * * *,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/testflight/testflight.js
+TestFlight_自动加入 = type=cron,cronexp=0/5 * * * * *,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/testflight/testflight.js
 ```
 
 #### **Quantumult X**
 
 ```ini
 [task_local]
-0/5 * * * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/testflight/testflight.js, tag=TestFlight_自动加入, enabled=true
+0/5 * * * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/testflight/testflight.js, tag=TestFlight_自动加入, enabled=true
 ```
 
 #### **Loon**
 
 ```ini
 [Script]
-cron "0/5 * * * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/testflight/testflight.js,timeout=5,TestFlight_自动加入
+cron "0/5 * * * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/testflight/testflight.js,timeout=5,TestFlight_自动加入
 ```
 
 #### **Stash**

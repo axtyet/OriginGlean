@@ -5,6 +5,6 @@
 #!icon=https://raw.githubusercontent.com/deezertidal/private/main/icons/gzrj.png
 
 [Script]
-http-response ^https?:\/\/diary-id\.sumi\.io\/api\/profile$ requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/GridDiary2ProCrack.js
+http-response ^https?:\/\/diary-id\.sumi\.io\/api\/profile$ requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/GridDiary2ProCrack.js
 [MITM] 
 hostname = diary-id.sumi.io

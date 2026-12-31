@@ -2,7 +2,7 @@
 问真八字
 
 [rewrite_local]
-^https?:\/\/bzpp2\.iwzbz\.com\/api\/.*\/user\/getvipinfo url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/wenzhenbazi.js
+^https?:\/\/bzpp2\.iwzbz\.com\/api\/.*\/user\/getvipinfo url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/wenzhenbazi.js
 [mitm]
 hostname = bzpp2.iwzbz.com
 */

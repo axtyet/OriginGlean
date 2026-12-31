@@ -11,7 +11,7 @@ category: |-
 homepage: |-
   https://github.com/fmz200/wool_scripts
 raw-url: |-
-  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Surge/module/split/partS/SMZDM.sgmodule
+  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Surge/module/split/partS/SMZDM.sgmodule
 tg-channel: |-
   https://t.me/inaisi
 date: |-
@@ -127,9 +127,9 @@ http:
 
 script-providers:
   "什么值得买去广告_25":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/smzdm_ads.js
     interval: 86400
   "什么值得买去广告_30":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/smzdm/Smzdm.js
     interval: 86400
 

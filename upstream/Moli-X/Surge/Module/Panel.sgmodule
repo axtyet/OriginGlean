@@ -8,7 +8,7 @@
 CNPing = type=generic,timeout=5,script-path=https://github.com/Keywos/rule/raw/main/JS/CNPingMini.js
 USPing = type=generic,timeout=5,script-path=https://github.com/Keywos/rule/raw/main/JS/USPingMini.js
 # 信息面板
-Surge_Panel = type=generic,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Surge_Panel.js,argument=icon=crown.fill&color=#f6c970,script-update-interval=0
+Surge_Panel = type=generic,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Surge_Panel.js,argument=icon=crown.fill&color=#f6c970,script-update-interval=0
 # 配置重载
 配置重载 = type=generic,script-path=https://raw.githubusercontent.com/TributePaulWalker/Profiles/main/JavaScript/Surge/Profile-Reload.js
 # 网络面板

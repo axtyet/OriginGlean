@@ -6,7 +6,7 @@ For Quantumult-X 598+
 
 [task-local]
 
-event-interaction https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/nf-ui-check.js, tag=Netflix 查询, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Netflix.png, enabled=true
+event-interaction https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/nf-ui-check.js, tag=Netflix 查询, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Netflix.png, enabled=true
 
 @XIAO_KOP
 
@@ -15,7 +15,7 @@ event-interaction https://raw.githubusercontent.com/axtyet/Luminous/main/upstrea
 const BASE_URL = 'https://www.netflix.com/title/'
 
 const FILM_ID = 81280792
-const link = { "media-url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/img/southpark/7.png" } 
+const link = { "media-url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/img/southpark/7.png" } 
 const policy_name = "Netflix" //填入你的 netflix 策略组名
 
 const arrow = "➟"

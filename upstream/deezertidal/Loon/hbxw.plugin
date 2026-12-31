@@ -8,4 +8,4 @@
 hostname=apiios_dq.xiangha.com
 
 [Script]
-http-response ^https?:\/\/apiios_dq\.xiangha\.com\/v4\/(dish\/info|User\/getUserData)$ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/XiangHaBakeProCrack.js,requires-body=1,tag=烘焙小屋解锁会员
+http-response ^https?:\/\/apiios_dq\.xiangha\.com\/v4\/(dish\/info|User\/getUserData)$ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/XiangHaBakeProCrack.js,requires-body=1,tag=烘焙小屋解锁会员

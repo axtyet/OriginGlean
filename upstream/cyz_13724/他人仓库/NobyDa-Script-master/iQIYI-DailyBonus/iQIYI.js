@@ -36,11 +36,11 @@ QuantumultX 远程脚本配置:
 **********************
 [task_local]
 # 爱奇艺会员签到
-0 9 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
+0 9 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
 
 [rewrite_local]
 # 获取Cookie
-^https:\/\/passport\.iqiyi\.com\/apis\/user\/ url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
+^https:\/\/passport\.iqiyi\.com\/apis\/user\/ url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
 
 [mitm]
 hostname= passport.iqiyi.com
@@ -49,9 +49,9 @@ hostname= passport.iqiyi.com
 Surge 4.2.0+ 脚本配置:
 **********************
 [Script]
-爱奇艺签到 = type=cron,cronexp=0 9 * * *,timeout=120,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
+爱奇艺签到 = type=cron,cronexp=0 9 * * *,timeout=120,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
 
-爱奇艺获取Cookie = type=http-request,pattern=^https:\/\/passport\.iqiyi\.com\/apis\/user\/,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
+爱奇艺获取Cookie = type=http-request,pattern=^https:\/\/passport\.iqiyi\.com\/apis\/user\/,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
 
 [MITM]
 hostname= passport.iqiyi.com
@@ -62,10 +62,10 @@ Loon 2.1.0+ 脚本配置:
 
 [Script]
 # 爱奇艺签到
-cron "0 9 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
+cron "0 9 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
 
 # 获取Cookie
-http-request ^https:\/\/passport\.iqiyi\.com\/apis\/user\/ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
+http-request ^https:\/\/passport\.iqiyi\.com\/apis\/user\/ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
 
 [Mitm]
 hostname= passport.iqiyi.com

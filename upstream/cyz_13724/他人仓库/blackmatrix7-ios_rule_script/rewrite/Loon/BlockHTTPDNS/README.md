@@ -31,15 +31,15 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Loon/BlockHTTPDNS/BlockHTTPDNS.plugin
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Loon/BlockHTTPDNS/BlockHTTPDNS.plugin
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Loon/BlockHTTPDNS/BlockHTTPDNS.plugin
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Loon/BlockHTTPDNS/BlockHTTPDNS.plugin
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Loon/BlockHTTPDNS/BlockHTTPDNS.plugin
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Loon/BlockHTTPDNS/BlockHTTPDNS.plugin
 
 **RELEASE分支 (不定时更新)**
 

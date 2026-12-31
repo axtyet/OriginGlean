@@ -1,4 +1,4 @@
-// 引用地址 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/surge_baidu.zhidao.js
+// 引用地址 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/surge_baidu.zhidao.js
 
 /*
 let Oldone = '</style>'

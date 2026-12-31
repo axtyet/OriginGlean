@@ -812,7 +812,7 @@ Build:
 <br />
 **从建仓第一版的 71 条走到这里，用了 1394 天。**
 <br />
-**山间小路，秋风徐徐。** <img src="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/assets/emoji/maple.svg" alt="🍁" width="20" height="20" align="absmiddle">
+**山间小路，秋风徐徐。** <img src="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/assets/emoji/maple.svg" alt="🍁" width="20" height="20" align="absmiddle">
 
 main：
 <br />
@@ -835,7 +835,7 @@ Build:
 <br />
 <br />
 
-*本次更新由 Claude Opus 5.6 协作完成* <img src="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/assets/emoji/clawd-santa.svg" alt="Clawd" width="20" height="20" align="absmiddle">
+*本次更新由 Claude Opus 5.6 协作完成* <img src="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/assets/emoji/clawd-santa.svg" alt="Clawd" width="20" height="20" align="absmiddle">
 <br />
 <br />
 

@@ -13,8 +13,8 @@
 *.m.163.com
 
 [Script]
-http-request ^https:\/\/(.*?)c\.m\.163\.com\/uc\/api\/sign\/v3\/commit script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasenews/neteasenews.cookie.js,requires-body=true
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasenews/neteasenews.js
+http-request ^https:\/\/(.*?)c\.m\.163\.com\/uc\/api\/sign\/v3\/commit script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasenews/neteasenews.cookie.js,requires-body=true
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasenews/neteasenews.js
 ```
 
 ## 配置 (QuanX)

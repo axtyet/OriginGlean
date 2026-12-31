@@ -1,7 +1,7 @@
 /*
 脚本原作：DecoAri
 脚本修改：fmz200
-修改地址：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/TestFlight/AutoJoinTF.js
+修改地址：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/TestFlight/AutoJoinTF.js
 */
 const $ = new Env('自动加入TestFlight');
 const isNode = $.isNode();

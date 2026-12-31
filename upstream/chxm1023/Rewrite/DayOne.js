@@ -11,8 +11,8 @@
 **************************************
 
 [rewrite_local]
-^https:\/\/dayone\.app\/api\/v\d\/users url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/DayOne.js
-^https?:\/\/enrichment-api\.superwall\.com\/api\/v\d\/enrich url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/DayOne.js
+^https:\/\/dayone\.app\/api\/v\d\/users url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/DayOne.js
+^https?:\/\/enrichment-api\.superwall\.com\/api\/v\d\/enrich url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/DayOne.js
 
 [mitm]
 hostname = dayone.app, enrichment-api.superwall.com

@@ -13,8 +13,8 @@
 *.you.163.com
 
 [Script]
-http-request ^https:\/\/m\.you\.163\.com\/xhr\/points\/index\.json script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/yanxuan/yanxuan.cookie.js
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/yanxuan/yanxuan.js
+http-request ^https:\/\/m\.you\.163\.com\/xhr\/points\/index\.json script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/yanxuan/yanxuan.cookie.js
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/yanxuan/yanxuan.js
 ```
 
 ## 配置 (QuanX)

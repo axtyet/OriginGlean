@@ -4,7 +4,7 @@
 [rewrite_local]
 
 
-http://api.528529.com/apple_product/ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/riyuxuexi.js
+http://api.528529.com/apple_product/ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/riyuxuexi.js
 
 [mitm] 
 

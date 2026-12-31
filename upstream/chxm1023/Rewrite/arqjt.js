@@ -28,7 +28,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/.*\.(aoscdn\.com|apsapp\.cn) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/arqjt.js
+^https?:\/\/.*\.(aoscdn\.com|apsapp\.cn) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/arqjt.js
 
 [mitm]
 hostname = *.aoscdn.com, *.apsapp.cn

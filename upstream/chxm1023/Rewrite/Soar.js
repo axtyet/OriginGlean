@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/api\.onepiece\.life\/(auth\/apple\/device-session|me\/activity) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Soar.js
+^https?:\/\/api\.onepiece\.life\/(auth\/apple\/device-session|me\/activity) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Soar.js
 
 [mitm]
 hostname = api.onepiece.life

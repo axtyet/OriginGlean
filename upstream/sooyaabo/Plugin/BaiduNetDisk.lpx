@@ -11,7 +11,7 @@
 #!date = 2025-12-16 20:00
 
 # 2025-01-09
-# https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/bdcloud.js
+# https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/bdcloud.js
 # 2024-11-16
 # https://raw.githubusercontent.com/WeiGiegie/666/main/panda.js
 # 2024-11-29
@@ -40,7 +40,7 @@
 
 [Script]
 # chxm1023
-http-response ^https?:\/\/pan\.baidu\.com\/(youai\/(user\/.+\/getminfo|membership\/.+\/adswitch)|(rest\/.+\/membership\/user|act\/.+\/(bchannel|welfare)\/list|api\/usercfg)) script-path = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/bdcloud.js, requires-body = true, tag = [百度网盘]会员权益@chxm1023
+http-response ^https?:\/\/pan\.baidu\.com\/(youai\/(user\/.+\/getminfo|membership\/.+\/adswitch)|(rest\/.+\/membership\/user|act\/.+\/(bchannel|welfare)\/list|api\/usercfg)) script-path = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/bdcloud.js, requires-body = true, tag = [百度网盘]会员权益@chxm1023
 
 # WeiGiegie
 http-response ^https?:\/\/pan\.baidu\.com\.+(rest\/.+\/membership\/user|api\/user\/getinfo|act\/v2\/welfare\/list|api\/taskscore\/tasklist)\? script-path = https://raw.githubusercontent.com/WeiGiegie/666/main/panda.js, requires-body = true, tag = [百度网盘]会员权益@WeiGiegie

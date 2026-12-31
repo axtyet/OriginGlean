@@ -1,4 +1,4 @@
-// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/dls.js
+// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/dls.js
 // Surge/Shadowrocket 模块地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Surge/dls.sgmodule
 // Loon 插件地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Loon/dls.plugin
 // Stash 覆写地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Stash/dls.stoverride
@@ -24,20 +24,20 @@
 ****************
 [Script]
 # （默认上午9:30 执行，如需更改请自行修改cron表达式）
-杜蕾斯签到 = type=cron, cronexp="30 9 * * *", script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/dls.js
-杜蕾斯获取token = type=http-request,pattern=^https:\/\/vip\.ixiliu\.cn\/mp\/user\/info$,requires-body=0,max-size=0,script-path= https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/dls.js
+杜蕾斯签到 = type=cron, cronexp="30 9 * * *", script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/dls.js
+杜蕾斯获取token = type=http-request,pattern=^https:\/\/vip\.ixiliu\.cn\/mp\/user\/info$,requires-body=0,max-size=0,script-path= https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/dls.js
 ----------------------------------------------
 **************
 *Quantumult X*
 **************
 [task_local]
-30 9 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/dls.js, tag=杜蕾斯会员中心签到, img-url=https://raw.githubusercontent.com/czy13724/LeviIcons/main/leviicons/dls.png, enabled=true
+30 9 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/dls.js, tag=杜蕾斯会员中心签到, img-url=https://raw.githubusercontent.com/czy13724/LeviIcons/main/leviicons/dls.png, enabled=true
 
 [rewrite_local]
 # 签到
-^https:\/\/vip\.ixiliu\.cn\/mp\/sign\/applyV2$ url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/dls.js
+^https:\/\/vip\.ixiliu\.cn\/mp\/sign\/applyV2$ url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/dls.js
 #获取ck
-^https:\/\/vip\.ixiliu\.cn\/mp\/user\/info$ url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/dls.js
+^https:\/\/vip\.ixiliu\.cn\/mp\/user\/info$ url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/dls.js
 
 [mitm]
 hostname = vip.ixiliu.cn

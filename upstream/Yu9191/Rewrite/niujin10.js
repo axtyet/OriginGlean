@@ -9,7 +9,7 @@
 
 
 [rewrite_local]
-^https:\/\/oxfordx\.cp\.com\.cn\/api\/pay\/apple_notify url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/niujin10.js
+^https:\/\/oxfordx\.cp\.com\.cn\/api\/pay\/apple_notify url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/niujin10.js
 #去除首页下方广告
 ^https:\/\/oxadmin\.cp\.com\.cn\/api\/hot\/index url reject-dict
 #去除首页下方广告

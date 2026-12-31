@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/gzfanyin\.com\/api\/ums\/getMember url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/fanyingangqin.js
+^https?:\/\/gzfanyin\.com\/api\/ums\/getMember url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/fanyingangqin.js
 
 [mitm]
 hostname = gzfanyin.com
@@ -26,7 +26,7 @@ chxm1023.data = {
    vipEndDate: "2099-09-09 09:09:09",
    isAdmin: "Y",
    nickName: "叮当猫",
-   avatar: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/ddm.png",
+   avatar: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/ddm.png",
    vipGrade: 3
 };
 

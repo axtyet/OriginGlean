@@ -8,4 +8,4 @@
 hostname = %APPEND% subscription.grammarly.com
 
 [Script]
-Grammarly=type=http-response,pattern=^https?:\/\/subscription\.grammarly\.com\/api\/v1\/subscription$,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/GrammarlyPremiumCrack.js,requires-body=1
+Grammarly=type=http-response,pattern=^https?:\/\/subscription\.grammarly\.com\/api\/v1\/subscription$,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/GrammarlyPremiumCrack.js,requires-body=1

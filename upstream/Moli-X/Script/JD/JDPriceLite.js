@@ -3,12 +3,12 @@
 Loon/Surge
 原链接:https://raw.githubusercontent.com/Tartarus2014/Script/master/jd_price_lite.js
 [Script]
-http-response ^https?://api\.m\.jd\.com/(client\.action|api)\?functionId=(wareBusiness|serverConfig|basicConfig|lite_wareBusiness|pingou_item) requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/JD/JDPricLite.js, tag=京东比价弹窗版
+http-response ^https?://api\.m\.jd\.com/(client\.action|api)\?functionId=(wareBusiness|serverConfig|basicConfig|lite_wareBusiness|pingou_item) requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/JD/JDPricLite.js, tag=京东比价弹窗版
 [MITM]
 hostname = api.m.jd.com
 
 QX:
-^https?://api\.m\.jd\.com/(client\.action|api)\?functionId=(wareBusiness|serverConfig|basicConfig|lite_wareBusiness|pingou_item) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/JD/JDPricLite.js
+^https?://api\.m\.jd\.com/(client\.action|api)\?functionId=(wareBusiness|serverConfig|basicConfig|lite_wareBusiness|pingou_item) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/JD/JDPricLite.js
 
 Boxjs订阅：https://raw.githubusercontent.com/githubdulong/Script/master/boxjs.json
 **************************************/

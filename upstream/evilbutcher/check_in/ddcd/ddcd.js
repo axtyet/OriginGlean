@@ -3,7 +3,7 @@
 
 【仓库地址】https://github.com/evilbutcher/QuantumultX/tree/main（欢迎star🌟）
 
-【BoxJs】https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/evilbutcher.boxjs.json
+【BoxJs】https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/evilbutcher.boxjs.json
 
 【致谢】
 感谢Peng-YM的OpenAPI.js！本脚本由AI生成！使用请注意甄别！
@@ -25,29 +25,29 @@
 【Surge】
 -----------------
 [Script]
-DDCD获取签到Cookie = type=http-request, pattern = https:\/\/api\.dingdingzn\.com\/kun\/checkin, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/ddcd/ddcd.js, requires-body=false
-DDCD = type=cron,cronexp=5 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/ddcd/ddcd.js
+DDCD获取签到Cookie = type=http-request, pattern = https:\/\/api\.dingdingzn\.com\/kun\/checkin, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/ddcd/ddcd.js, requires-body=false
+DDCD = type=cron,cronexp=5 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/ddcd/ddcd.js
 
 【Loon】
 -----------------
 [Script]
-http-request https:\/\/api\.dingdingzn\.com\/kun\/checkin tag=DDCD获取签到Cookie, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/ddcd/ddcd.js, requires-body=false
-cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/ddcd/ddcd.js, tag=DDCD
+http-request https:\/\/api\.dingdingzn\.com\/kun\/checkin tag=DDCD获取签到Cookie, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/ddcd/ddcd.js, requires-body=false
+cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/ddcd/ddcd.js, tag=DDCD
 
 【Quantumult X】
 -----------------
 [rewrite_local]
-https:\/\/api\.dingdingzn\.com\/kun\/checkin url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/ddcd/ddcd.js
+https:\/\/api\.dingdingzn\.com\/kun\/checkin url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/ddcd/ddcd.js
 
 [task_local]
-5 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/ddcd/ddcd.js, tag=DDCD
+5 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/ddcd/ddcd.js, tag=DDCD
 
 【All App MitM】
 hostname = api.dingdingzn.com
 
 【Icon】
-透明：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/ddcd_tran.png
-彩色：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/ddcd.png
+透明：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/ddcd_tran.png
+彩色：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/ddcd.png
 */
 
 const $ = new API("ddcd", true);
@@ -168,7 +168,7 @@ function getCookie() {
 /**
  * OpenAPI
  * @author: Peng-YM
- * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/OpenAPI/README.md
+ * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/OpenAPI/README.md
  */
 function ENV() {
   const isQX = typeof $task !== "undefined";

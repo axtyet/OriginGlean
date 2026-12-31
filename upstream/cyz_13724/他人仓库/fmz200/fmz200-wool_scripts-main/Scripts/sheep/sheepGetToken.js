@@ -4,7 +4,7 @@
    进入小程序即可获取
 
    quanX用户直接添加重写：
-   https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/sheep/sheepGetToken.conf, tag=羊了个羊获取token@fmz200, update-interval=172800, opt-parser=false, enabled=true
+   https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/sheep/sheepGetToken.conf, tag=羊了个羊获取token@fmz200, update-interval=172800, opt-parser=false, enabled=true
 */
 const $ = new API("sheepGetToken");
 !(async () => {

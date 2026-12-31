@@ -2,15 +2,15 @@
 #!desc=某些APP要清除缓存或者重新安装拦截广告才会生效！
 #!author=奶思
 #!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/NetEaseYoudaoDictionary.png
-#!raw-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/rewrite/split/partW/NetEaseYoudaoDictionary.snippet
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/NetEaseYoudaoDictionary.png
+#!raw-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/rewrite/split/partW/NetEaseYoudaoDictionary.snippet
 #!tg-group=https://t.me/QuantumultXCommunity
 #!date=2026-11-11 21:17:23
 #############################################
 
 
 # 首页净化，学习Tab界面净化，首页听读训练净化
-^https?:\/\/dict\.youdao\.com\/(homepage\/promotion|course\/tab\/home|homepage\/tile) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/youdao/dict-youdao-ad.js
+^https?:\/\/dict\.youdao\.com\/(homepage\/promotion|course\/tab\/home|homepage\/tile) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/youdao/dict-youdao-ad.js
 # 翻译广告
 ^https?:\/\/dict\.youdao\.com\/course\/tab\/translateTab url reject-dict
 # 听读训练

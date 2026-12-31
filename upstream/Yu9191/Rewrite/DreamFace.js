@@ -2,7 +2,7 @@
 DreamFace 3.0.0
 
 [rewrite_local]
-https://www.dreamfaceapp.com/df-server/user/save_user_login url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/DreamFace.js
+https://www.dreamfaceapp.com/df-server/user/save_user_login url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/DreamFace.js
 
 [mitm]
 hostname = www.dreamfaceapp.com

@@ -4,7 +4,7 @@
 2023.12.21
 [rewrite_local]
 
-http://donate-api.recorder.duapps.com/pay/checkAppleSubscribeReceipt? url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/xiaoxiongluping.js
+http://donate-api.recorder.duapps.com/pay/checkAppleSubscribeReceipt? url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/xiaoxiongluping.js
 
 
 [mitm]

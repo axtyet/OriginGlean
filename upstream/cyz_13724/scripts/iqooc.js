@@ -1,4 +1,4 @@
-// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/iqooc.js
+// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/iqooc.js
 // Surge/Shadowrocket 模块地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Surge/iqooc.sgmodule
 // Loon 插件地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Loon/iqooc.plugin
 // Stash 覆写地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Stash/iqooc.stoverride
@@ -43,19 +43,19 @@ Surge, ShadowRocket配置如下：
 
 [Script]
 # （默认上午9点 执行，如需更改请自行修改cron表达式）
-IQOO社区签到 = type=cron, cronexp="0 9 * * *", script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/iqooc.js, timeout=60, script-update-interval=-1
-IQOO社区获取ck = type=http-request,pattern=^https:\/\/bbs-api\.iqoo\.com\/api\/v3(?:\/.*)?$,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/iqooc.js
+IQOO社区签到 = type=cron, cronexp="0 9 * * *", script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/iqooc.js, timeout=60, script-update-interval=-1
+IQOO社区获取ck = type=http-request,pattern=^https:\/\/bbs-api\.iqoo\.com\/api\/v3(?:\/.*)?$,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/iqooc.js
 *********
 Quantumult X配置如下：
 
 [task_local]
-0 9 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/iqooc.js, tag=IQOO社区签到, img-url=https://raw.githubusercontent.com/czy13724/LeviIcons/main/leviicons/iqooc.png, enabled=true
+0 9 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/iqooc.js, tag=IQOO社区签到, img-url=https://raw.githubusercontent.com/czy13724/LeviIcons/main/leviicons/iqooc.png, enabled=true
 
 [rewrite_local]
 # 签到
-^https:\/\/bbs-api\.iqoo\.com\/api\/v3\/sign$ url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/iqooc.js
+^https:\/\/bbs-api\.iqoo\.com\/api\/v3\/sign$ url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/iqooc.js
 # 获取ck
-https:\/\/bbs-api\.iqoo\.com\/api\/v3(?:\/.*)?$ url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/iqooc.js
+https:\/\/bbs-api\.iqoo\.com\/api\/v3(?:\/.*)?$ url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/iqooc.js
 
 [mitm]
 hostname = bbs-api.iqoo.com

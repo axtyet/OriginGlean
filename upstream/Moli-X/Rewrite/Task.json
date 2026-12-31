@@ -6,15 +6,15 @@
       "addons": ""
     },
 	{
-      "config":"4 0 * * * https://github.com/sub-store-org/Sub-Store/releases/latest/download/cron-sync-artifacts.min.js, tag=订阅同步, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Other/Sub-Store.png, enabled=true",
+      "config":"4 0 * * * https://github.com/sub-store-org/Sub-Store/releases/latest/download/cron-sync-artifacts.min.js, tag=订阅同步, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Other/Sub-Store.png, enabled=true",
       "addons": ""
     },	
 	{
-      "config": "0 30 21 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/ssq/ssq.js, tag=彩票查询, img-url=https://raw.githubusercontent.com/58xinian/icon/master/Two_color_ball.png, enabled=true",
+      "config": "0 30 21 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/ssq/ssq.js, tag=彩票查询, img-url=https://raw.githubusercontent.com/58xinian/icon/master/Two_color_ball.png, enabled=true",
       "addons": ""
     },	
 	{
-      "config": "5 8 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/hjjc/hjjc.js, tag=辐射检测, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/Fallout.png, enabled=true",
+      "config": "5 8 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/hjjc/hjjc.js, tag=辐射检测, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/Fallout.png, enabled=true",
       "addons": ""
     },	
 	{
@@ -22,7 +22,7 @@
       "addons": ""
     },	
 	{
-      "config": "0 0 1 1 * https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/douban.js, tag=豆瓣电影推荐, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/Douban.png, enabled=true",
+      "config": "0 0 1 1 * https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/douban.js, tag=豆瓣电影推荐, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/Douban.png, enabled=true",
       "addons": ""
     },	
 	{
@@ -34,15 +34,15 @@
       "addons": ""
     },	
 	{
-      "config": "0 0 1 1 * https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/hlbdy.js, tag=黑料不打烊, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/HL144.png,enabled=true",
+      "config": "0 0 1 1 * https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/hlbdy.js, tag=黑料不打烊, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/HL144.png,enabled=true",
       "addons": ""
     },	
 	{
-      "config": "0 0 1 1 * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/JD/jd_cleancart.js, tag=清空购物车, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/jd.png, enabled=false",
+      "config": "0 0 1 1 * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/JD/jd_cleancart.js, tag=清空购物车, img-url=https://raw.githubusercontent.com/NobyDa/mini/master/Color/jd.png, enabled=false",
       "addons": ""
     },	
 	{
-      "config": "5 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/nasa/nasapic.js, tag=NASA每日一图, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/nasa.png, enabled=false",
+      "config": "5 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/nasa/nasapic.js, tag=NASA每日一图, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/nasa.png, enabled=false",
       "addons": ""
     },	
 	{
@@ -70,7 +70,7 @@
       "addons": ""
     },		
 	{
-      "config": "5 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/scripts/boxjs.revert.usercfgs.httpbackend.js, tag=𝑩𝒐𝒙𝑱𝒔 𝑪𝒍𝒆𝒂𝒓 𝑪𝒂𝒄𝒉𝒆, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Lab.png, enabled=false",
+      "config": "5 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/scripts/boxjs.revert.usercfgs.httpbackend.js, tag=𝑩𝒐𝒙𝑱𝒔 𝑪𝒍𝒆𝒂𝒓 𝑪𝒂𝒄𝒉𝒆, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Lab.png, enabled=false",
       "addons": ""
     },	
 	{
@@ -82,35 +82,35 @@
       "addons": ""
     },	
     {
-      "config": "0 9 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/wnCalendar/wnCalendar.js, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/Calendar.png, tag=今日黄历, enabled=true",
+      "config": "0 9 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/wnCalendar/wnCalendar.js, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/Calendar.png, tag=今日黄历, enabled=true",
       "addons": ""
     },
     {
-      "config": "30 8 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/wnCalendar/DaysMatter.js, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/DaysMatter.png, tag=倒数日, enabled=true",
+      "config": "30 8 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/wnCalendar/DaysMatter.js, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/DaysMatter.png, tag=倒数日, enabled=true",
       "addons": ""
     },
     {
-      "config": "12 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/aDriveCheckIn/aDriveCheckIn.js, img-url=https://raw.githubusercontent.com/Softlyx/Fileball/main/YUAN/ALiYun.png, tag=阿里网盘签到, enabled=true",
-      "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/aDriveCheckIn/aDriveCheckIn_token.qxrewrite, tag=阿里网盘token获取, update-interval=86400, opt-parser=false, enabled=true"
+      "config": "12 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/aDriveCheckIn/aDriveCheckIn.js, img-url=https://raw.githubusercontent.com/Softlyx/Fileball/main/YUAN/ALiYun.png, tag=阿里网盘签到, enabled=true",
+      "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/aDriveCheckIn/aDriveCheckIn_token.qxrewrite, tag=阿里网盘token获取, update-interval=86400, opt-parser=false, enabled=true"
     },
     {
-      "config": "12 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/v2freeCheckIn/v2freeCheckIn.js, tag=v2free签到, enabled=true",
-      "addons": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/v2freeCheckIn/v2freeCheckIn_cookie.qxrewrite, tag=v2free_cookie获取, update-interval=86400, opt-parser=false, enabled=true"
+      "config": "12 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/v2freeCheckIn/v2freeCheckIn.js, tag=v2free签到, enabled=true",
+      "addons": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/v2freeCheckIn/v2freeCheckIn_cookie.qxrewrite, tag=v2free_cookie获取, update-interval=86400, opt-parser=false, enabled=true"
     },
 	{
       "config": "30 7-22 * * * https://raw.githubusercontent.com/evilbutcher/Quantumult_X/master/check_in/appstore/AppMonitor.js, tag=软件监控, img-url=https://raw.githubusercontent.com/WSL33099/QuantumultX/main/Icon/Test/App-Store.PNG, enabled=false",
       "addons": ""
     },
 	{
-      "config": "event-interaction https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/ytb-ui-check.js, tag=油管查询, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube_Letter.png, enabled=false",
+      "config": "event-interaction https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/ytb-ui-check.js, tag=油管查询, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube_Letter.png, enabled=false",
       "addons": ""
     },		
 	{
-      "config": "event-interaction https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/ytb-ui-check.js, tag=油管查询, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube_Letter.png, enabled=false",
+      "config": "event-interaction https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/ytb-ui-check.js, tag=油管查询, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube_Letter.png, enabled=false",
       "addons": ""
     },
 	{
-      "config": "event-interaction https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/nf-ui-check.js, tag=Netflix 查询, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Other/Netflix.png, enabled=false",
+      "config": "event-interaction https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/nf-ui-check.js, tag=Netflix 查询, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Other/Netflix.png, enabled=false",
       "addons": ""
     },	
 	{
@@ -118,19 +118,19 @@
       "addons": ""
     },	
 	{
-      "config": "event-interaction https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/switch-check-google.js, tag=节点送中, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google.png, enabled=false",
+      "config": "event-interaction https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/switch-check-google.js, tag=节点送中, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google.png, enabled=false",
       "addons": ""
     },	
 	{
-      "config": "event-interaction https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/streaming-ui-check.js, tag=解锁查询, img-url=checkmark.seal.system, enabled=true",
+      "config": "event-interaction https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/streaming-ui-check.js, tag=解锁查询, img-url=checkmark.seal.system, enabled=true",
       "addons": ""
     },	
 	{
-      "config": "event-interaction https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/nf_ytb_ui-check.js, tag=油管奈飞, img-url=checkmark.seal.system, enabled=true",
+      "config": "event-interaction https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/nf_ytb_ui-check.js, tag=油管奈飞, img-url=checkmark.seal.system, enabled=true",
       "addons": ""
     },	
 	{
-      "config": "event-interaction https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/traffic-check.js, tag=流量查询, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Download.png, enabled=true",
+      "config": "event-interaction https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/traffic-check.js, tag=流量查询, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Download.png, enabled=true",
       "addons": ""
     },
 	{

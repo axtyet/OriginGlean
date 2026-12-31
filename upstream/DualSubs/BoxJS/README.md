@@ -8,16 +8,16 @@
 # BoxJs安装链接
   * Loon: 
     * 🆕点击一键安装: [boxjs.rewrite.loon.plugin](https://api.boxjs.app/loon-install "🧰 BoxJs") 
-    * `插件`链接: [boxjs.rewrite.loon.plugin](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.loon.plugin "🧰 BoxJs")
+    * `插件`链接: [boxjs.rewrite.loon.plugin](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.loon.plugin "🧰 BoxJs")
   * Quantumult X: 
     * 🆕点击一键安装: [boxjs.rewrite.quanx.conf](https://api.boxjs.app/quanx-install "🧰 BoxJs")
-    * `重写`链接: [boxjs.rewrite.quanx.conf](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.quanx.conf "🧰 BoxJs")
+    * `重写`链接: [boxjs.rewrite.quanx.conf](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.quanx.conf "🧰 BoxJs")
   * Surge (Shadowrocket): 
     * 🆕点击一键安装(Shadowrocket): [boxjs.rewrite.surge.sgmodule](http://api.boxjs.app/shadowrocket-install "🧰 BoxJs")
-    * `模块`链接: [boxjs.rewrite.surge.sgmodule](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule "🧰 BoxJs")
+    * `模块`链接: [boxjs.rewrite.surge.sgmodule](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule "🧰 BoxJs")
   * Stash: 
     * ~~🆕点击一键安装: [boxjs.rewrite.stash.stoverride](http://api.boxjs.app/stash-install "🧰 BoxJs")~~ (未发布)
-    * `覆写`链接: [boxjs.rewrite.stash.stoverride](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.stash.stoverride "🧰 BoxJs")
+    * `覆写`链接: [boxjs.rewrite.stash.stoverride](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.stash.stoverride "🧰 BoxJs")
 
 # 订阅链接
 ## 🆕新版（v0.8.0+）

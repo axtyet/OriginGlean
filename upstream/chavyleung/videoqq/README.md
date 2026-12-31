@@ -19,8 +19,8 @@
 *.video.qq.com
 
 [Script]
-http-request ^https:\/\/access.video.qq.com\/user\/auth_refresh script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/videoqq/videoqq.cookie.js
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/videoqq/videoqq.js
+http-request ^https:\/\/access.video.qq.com\/user\/auth_refresh script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/videoqq/videoqq.cookie.js
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/videoqq/videoqq.js
 ```
 
 ## 配置 (QuanX)

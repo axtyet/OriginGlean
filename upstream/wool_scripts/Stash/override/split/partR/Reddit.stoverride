@@ -11,7 +11,7 @@ category: |-
 homepage: |-
   https://github.com/fmz200/wool_scripts
 raw-url: |-
-  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Surge/module/split/partR/Reddit.sgmodule
+  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Surge/module/split/partR/Reddit.sgmodule
 tg-channel: |-
   https://t.me/inaisi
 date: |-
@@ -32,6 +32,6 @@ http:
 
 script-providers:
   "reddit_12":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/reddit.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/reddit.js
     interval: 86400
 

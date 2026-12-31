@@ -15,22 +15,22 @@
 【Surge】
 -----------------
 [Script]
-水滴社区获取Cookie = type=http-request, pattern=https:\/\/zshcapp\.dataserver\.cn\/login, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/ZsHc.js
-水滴社区签到 = type=cron, cronexp="8 0 * * *", wake-system=1, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/ZsHc.js
+水滴社区获取Cookie = type=http-request, pattern=https:\/\/zshcapp\.dataserver\.cn\/login, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/ZsHc.js
+水滴社区签到 = type=cron, cronexp="8 0 * * *", wake-system=1, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/ZsHc.js
 
 【Loon】
 -----------------
 [Script]
-http-request https:\/\/zshcapp\.dataserver\.cn\/login script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/ZsHc.js, tag=水滴社区获取Cookie
-cron "8 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/ZsHc.js, tag=水滴社区签到
+http-request https:\/\/zshcapp\.dataserver\.cn\/login script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/ZsHc.js, tag=水滴社区获取Cookie
+cron "8 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/ZsHc.js, tag=水滴社区签到
 
 【Quantumult X】
 -----------------
 [rewrite_local]
-https:\/\/zshcapp\.dataserver\.cn\/login url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/ZsHc.js
+https:\/\/zshcapp\.dataserver\.cn\/login url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/ZsHc.js
 
 [task_local]
-8 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/ZsHc.js, tag=水滴社区签到
+8 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/ZsHc.js, tag=水滴社区签到
 
 【All App MitM】
 hostname = zshcapp.dataserver.cn

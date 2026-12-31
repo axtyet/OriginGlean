@@ -2,7 +2,7 @@
 Ten Percent 7.0.1(美区)
 time：2023-12-24
 [rewrite_local]
-^https:\/\/api\.changecollective\.com\/api\/v3\/user url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/tenpercent.js
+^https:\/\/api\.changecollective\.com\/api\/v3\/user url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/tenpercent.js
 [mitm]
 hostname = api.changecollective.com
 */

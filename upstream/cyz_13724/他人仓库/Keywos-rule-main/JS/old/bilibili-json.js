@@ -1,4 +1,4 @@
- // 备用 转载自https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/bilibili-json.js
+ // 备用 转载自https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/bilibili-json.js
 const url = $request.url;
 const method = $request.method;
 const notifyTitle = "bilibili-json";

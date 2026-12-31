@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/ouyangxunshufa\.azurewebsites\.net\/JiyunAPI url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/scjy.js
+^https?:\/\/ouyangxunshufa\.azurewebsites\.net\/JiyunAPI url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/scjy.js
 
 [mitm]
 hostname = ouyangxunshufa.azurewebsites.net

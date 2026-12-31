@@ -3,7 +3,7 @@
 终身会员
 
 [rewrite_local]
-https://api2.mubu.com/v3/api/user/current_user url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/mubu.js
+https://api2.mubu.com/v3/api/user/current_user url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/mubu.js
 
 [mitm] 
 hostname = api2.mubu.com

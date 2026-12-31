@@ -20,6 +20,6 @@ http:
 
 script-providers:
   "BeautyPlus_8":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/BeautyPlus.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/BeautyPlus.js
     interval: 86400
 

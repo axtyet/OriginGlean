@@ -16,7 +16,7 @@
 [rewrite_local]
 
 # > QrScanner解锁订阅
-^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/QRCodeScanProCrack.js
+^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/QRCodeScanProCrack.js
 
 [mitm] 
 

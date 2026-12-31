@@ -4,7 +4,7 @@ TOPYS
 
 [rewrite_local]
 
-https://v4.api.topys.com/web/live/get_detail_info_from_app url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/TOPYS.js
+https://v4.api.topys.com/web/live/get_detail_info_from_app url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/TOPYS.js
 
 [mitm]
 hostname = v4.api.topys.com

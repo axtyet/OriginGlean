@@ -2,37 +2,37 @@
  "description": "自用图标库…", 
  "icons": [
  {"name": "中国",
-  "url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/Banner/cn.png"},
+  "url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/Banner/cn.png"},
 
  {"name": "香港",
-  "url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/Banner/hk.png"},
+  "url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/Banner/hk.png"},
 
  {"name": "台湾",
-  "url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/Banner/tw.png"},
+  "url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/Banner/tw.png"},
 
  {"name": "日本",
-  "url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/Banner/jp.png"},
+  "url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/Banner/jp.png"},
 
  {"name": "韩国",
-  "url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/Banner/kr.png"},
+  "url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/Banner/kr.png"},
 
  {"name": "新加坡",
-  "url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/Banner/sg.png"},
+  "url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/Banner/sg.png"},
 
  {"name": "美国",
-  "url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/Banner/us.png"},
+  "url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/Banner/us.png"},
 
  {"name": "印度",
-  "url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/Banner/in.png"},
+  "url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/Banner/in.png"},
 
  {"name": "越南",
-  "url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/Banner/vn.png"},
+  "url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/Banner/vn.png"},
 
  {"name": "意大利",
-  "url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/Banner/it.png"},
+  "url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/Banner/it.png"},
 
  {"name": "荷兰",
-  "url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/icon/Banner/nl.png"}
+  "url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/icon/Banner/nl.png"}
 ]}
 
 

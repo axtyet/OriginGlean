@@ -49,6 +49,6 @@ http:
 
 script-providers:
   testflight.js:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/testflight/testflight.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/testflight/testflight.js
     interval: 86400
 

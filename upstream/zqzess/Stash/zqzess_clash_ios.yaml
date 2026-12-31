@@ -108,15 +108,15 @@ rule-providers:
   GitHub:
     behavior: domain
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Stash/ruleList/Github.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Stash/ruleList/Github.yaml
   PayPal:
     behavior: domain
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Stash/ruleList/Paypal.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Stash/ruleList/Paypal.yaml
   Spotify:
     behavior: domain
     interval: 86400
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Stash/ruleList/Spotify.yaml
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Stash/ruleList/Spotify.yaml
   cnip:
     behavior: ipcidr-text
     interval: 86400

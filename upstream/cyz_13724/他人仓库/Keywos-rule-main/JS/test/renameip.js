@@ -1,6 +1,6 @@
 /* 根据ip去重, 需要查询ip-api, 所以速度可能慢点,根据节点数量需要数十秒以上,需耐心等待 增加超时机制 测试100 200
  * 测试 二合一 先ip-api.com去重 后 重命名
- * 合并 @奶茶姐 脚本地址：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/scripts/server_rename.js
+ * 合并 @奶茶姐 脚本地址：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/scripts/server_rename.js
  * 脚本作用：在SubStore内对节点重命名为：旗帜|地区代码|地区名称|IP|序号，
  * 使用方法：SubStore内选择“脚本操作”，然后填写上面的脚本地址
  * 支持平台：目前只支持Loon，Surge

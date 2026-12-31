@@ -1,7 +1,7 @@
 # 小米电视用户
 miTV.txt 引用地址
 ```
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/AdvertisingMiTV/AdvertisingMiTV.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/AdvertisingMiTV/AdvertisingMiTV.list
 ```
 miTVLite.txt 为自用版本
 ## 如何使用

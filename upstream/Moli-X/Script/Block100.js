@@ -3,7 +3,7 @@
 [rewrite_local]
 
 # > 拦截100解锁永久超级会员
-^https?:\/\/tagit\.hyhuo\.com\/cypt\/block100\/get_vip_info$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/Block100FVIPCrack.js
+^https?:\/\/tagit\.hyhuo\.com\/cypt\/block100\/get_vip_info$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/Block100FVIPCrack.js
 
 [mitm] 
 
@@ -20,4 +20,4 @@ $done({
 });
 
 
-# https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/Block100FVIPCrack.js
+# https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/Block100FVIPCrack.js

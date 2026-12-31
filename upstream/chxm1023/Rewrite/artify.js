@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/app\.kqwl\.site\/api\/v\d\/user\/install url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/artify.js
+^https?:\/\/app\.kqwl\.site\/api\/v\d\/user\/install url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/artify.js
 
 [mitm]
 hostname = app.kqwl.site

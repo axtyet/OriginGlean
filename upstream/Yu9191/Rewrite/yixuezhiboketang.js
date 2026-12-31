@@ -3,7 +3,7 @@
 医学直播课堂
 
 [rewrite_local]
-https://app.renminyixue.com/api/app/ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/yixuezhiboketang.js
+https://app.renminyixue.com/api/app/ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/yixuezhiboketang.js
 
 [mitm]
 hostname = app.renminyixue.com

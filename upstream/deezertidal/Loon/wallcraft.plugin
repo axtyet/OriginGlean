@@ -8,4 +8,4 @@
 hostname=*.wallpaperscraft.com
 
 [Script]
-http-response ^https?:\/\/billing-ios\.wallpaperscraft\.com\/verify_receipt\/remove_ads$ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/WallCraftFProCrack.js,requires-body=1,tag=WallCraft解锁永久专业版
+http-response ^https?:\/\/billing-ios\.wallpaperscraft\.com\/verify_receipt\/remove_ads$ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/WallCraftFProCrack.js,requires-body=1,tag=WallCraft解锁永久专业版

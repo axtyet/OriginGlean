@@ -4,7 +4,7 @@ Songsterr 7.1.0
 
 [rewrite_local]
 
-https://www.songsterr.com/webhook/appstore/sri/verify url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/itunes/songsterr.js
+https://www.songsterr.com/webhook/appstore/sri/verify url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/itunes/songsterr.js
 
 [mitm] 
 

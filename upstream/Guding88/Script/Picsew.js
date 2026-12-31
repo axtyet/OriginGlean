@@ -3,7 +3,7 @@
 Picsew：https://apps.apple.com/app/id1208145167
 
 [rewrite_local]
-^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Guding88/Script/Picsew.js
+^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Guding88/Script/Picsew.js
 
 [MITM]
 hostname = buy.itunes.apple.com

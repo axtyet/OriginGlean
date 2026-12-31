@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/apiv2\.xiaobeiyangji\.com\/api\/app\/user\/to-vip-invitation url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/xbyj.js
+^https?:\/\/apiv2\.xiaobeiyangji\.com\/api\/app\/user\/to-vip-invitation url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/xbyj.js
 
 [mitm]
 hostname = apiv2.xiaobeiyangji.com

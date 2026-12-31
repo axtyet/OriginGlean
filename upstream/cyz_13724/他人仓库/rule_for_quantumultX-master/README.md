@@ -41,7 +41,7 @@ Qsearchddg是DuckDuckgo的，需要更改为DuckDuckgo搜索
 推荐使用Qsearch
 ```
 ## 🧭导航
-> [详细广告屏蔽列表](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/AdBlockList.md)
+> [详细广告屏蔽列表](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/AdBlockList.md)
 
 > [Loon](https://github.com/zqzess/rule_for_quantumultX/tree/master/Loon)
 

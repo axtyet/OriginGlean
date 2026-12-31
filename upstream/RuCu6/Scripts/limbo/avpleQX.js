@@ -1,4 +1,4 @@
-// 引用地址 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/surge_avple.js
+// 引用地址 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/surge_avple.js
 
 let rHead = "<head>";
 let newStyle =

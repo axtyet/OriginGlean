@@ -51,30 +51,30 @@ static=Others, Outside, direct, ♻️ 自动选择,🔮 负载均衡,🚀 手�
 ```
 [filter_remote]
 #广告屏蔽
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/AdBlock.list, force-policy=AdBlock,tag=AdBlock , enabled=true
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/FanQieNovel.list, tag=番茄小说广告, update-interval=86400, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/AdBlock.list, force-policy=AdBlock,tag=AdBlock , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/FanQieNovel.list, tag=番茄小说广告, update-interval=86400, enabled=true
 #苹果服务
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/Apple.list, force-policy=Apple,tag=Apple , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/Apple.list, force-policy=Apple,tag=Apple , enabled=true
 #苹果ios更新屏蔽
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/AppleIOSUpdate.list, force-policy=AppleIOSUpdate,tag=AppleIOSUpdate,enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/AppleIOSUpdate.list, force-policy=AppleIOSUpdate,tag=AppleIOSUpdate,enabled=true
 #微软
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/Microsoft.list, force-policy=Microsoft,tag=Microsoft , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/Microsoft.list, force-policy=Microsoft,tag=Microsoft , enabled=true
 #奈飞
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/Netflix.list, force-policy=Netflix,tag=Netflix , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/Netflix.list, force-policy=Netflix,tag=Netflix , enabled=true
 #油管
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/YouTube.list, force-policy=YouTube,tag=YouTube , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/YouTube.list, force-policy=YouTube,tag=YouTube , enabled=true
 #spotify
 https://raw.githubusercontent.com/DivineEngine/Profiles/master/Quantumult/Filter/StreamingMedia/Music/Spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=false, enabled=true
 #国际媒体
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/GMedia.list, force-policy=GMedia,tag=GMedia , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/GMedia.list, force-policy=GMedia,tag=GMedia , enabled=true
 #国内媒体
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/CMedia.list, force-policy=CMedia,tag=CMedia , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/CMedia.list, force-policy=CMedia,tag=CMedia , enabled=true
 #speedtest测速
 https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list, force-policy=Speedtest,tag=Speedtest , enabled=true
 #国外网站
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/Outside.list, force-policy=Outside,tag=Outside , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/Outside.list, force-policy=Outside,tag=Outside , enabled=true
 #大陆
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/Mainland.list, force-policy=Mainland,tag=Mainland , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/Mainland.list, force-policy=Mainland,tag=Mainland , enabled=true
 ```
 ```
 [filter_local]
@@ -93,26 +93,26 @@ final, Others
 -----
 ### 订阅
 - 番茄小说广告屏蔽
-  + 分流片段: [FanQieNovel.snippet](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/snippet/FanQieNovel.snippet)
-  + 重写: [FanQieNovel.qxrewrite](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/FanQieNovel.qxrewrite)
+  + 分流片段: [FanQieNovel.snippet](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/snippet/FanQieNovel.snippet)
+  + 重写: [FanQieNovel.qxrewrite](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/FanQieNovel.qxrewrite)
   + 说明: 两者配合使用
 - Safari聚合搜索百度版
-  + 重写: [Qsearch.qxrewrite](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/Qsearch.qxrewrite)
+  + 重写: [Qsearch.qxrewrite](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/Qsearch.qxrewrite)
   + 说明: 
 - Safari聚合搜索Mac平台
-  + 重写: [QsearchMac](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/QsearchMac.qxrewrite)
+  + 重写: [QsearchMac](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/QsearchMac.qxrewrite)
   + 说明: 
 - 谷歌搜索重定向
-  + 重写: [googleRedirect.qxrewrite](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/googleRedirect.qxrewrite)
+  + 重写: [googleRedirect.qxrewrite](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/googleRedirect.qxrewrite)
   + 说明: 
 - 百度系app广告屏蔽
-  + 分流片段: [baiduApp.snippet](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/snippet/baiduApp.snippet)
-  + 重写: [baiduAd.qxrewrite](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/baiduAd.qxrewrite)
+  + 分流片段: [baiduApp.snippet](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/snippet/baiduApp.snippet)
+  + 重写: [baiduAd.qxrewrite](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/baiduAd.qxrewrite)
   + 说明: 两者配合使用
 - QQ音乐开屏广告
-  + 分流片段: [QMusic.snippet](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/snippet/QMusicAd.snippet)
+  + 分流片段: [QMusic.snippet](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/snippet/QMusicAd.snippet)
 - backiee壁纸广告
-  + 分流片段: [backiee.snippet](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/snippet/backiee.snippet)
+  + 分流片段: [backiee.snippet](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/snippet/backiee.snippet)
 
 **其他未列出请详见仓库**
 ----
@@ -123,13 +123,13 @@ final, Others
 3. 点击 HTTP请求，顶部一共有5个按钮，从左往右，第一个是返回，第二个是任务库，第三个是持久化数据，第四个开关定时任务，第五个新增
 4. 从左往右，点击第二个按钮，点击顶部右边+号按钮
 5. 第一次使用，弹出的窗口会默认填充app作者的示例仓库，点击 好的 添加。(内置示例仓库可添加可不添加)
-6. 复制 [任务仓库](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/task/zqzess_taskgallery.json) 链接并倒入app
+6. 复制 [任务仓库](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/task/zqzess_taskgallery.json) 链接并倒入app
 
 ### 完整配置文件参考示例
 
 **两个版本配置文件均无定时任务**
-- [简洁版-->](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/zqzess_lite.conf)
-- [策略组复杂带节点地区分类-->](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/zqzess.conf)
+- [简洁版-->](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/zqzess_lite.conf)
+- [策略组复杂带节点地区分类-->](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/zqzess.conf)
 
 **使用方法：**
 Quan X主界面，点击右下角风车，然后弹出界面下拉至 配置文件-下载，点击下载,将任一配置文件地址粘贴

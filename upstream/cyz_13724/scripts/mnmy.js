@@ -1,4 +1,4 @@
-// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/mnmy.js
+// Quantumult X引用地址： https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/mnmy.js
 // Surge/Shadowrocket 模块地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Surge/mnmy.sgmodule
 // Loon 插件地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Loon/mnmy.plugin
 // Stash 覆写地址： https://raw.githubusercontent.com/czy13724/Quantumult-X/main/Stash/mnmy.stoverride
@@ -26,20 +26,20 @@
 
 [Script]
 # （默认上午9:35 执行，如需更改请自行修改cron表达式）
-蒙牛母婴签到 = type=cron, cronexp="35 9 * * *", script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/mnmy.js
-蒙牛获取ck = type=http-request,pattern=https:\/\/xapi\.weimob\.com\/api3(?:\/.*)?$,requires-body=0,max-size=0,script-path= https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/mnmy.js
+蒙牛母婴签到 = type=cron, cronexp="35 9 * * *", script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/mnmy.js
+蒙牛获取ck = type=http-request,pattern=https:\/\/xapi\.weimob\.com\/api3(?:\/.*)?$,requires-body=0,max-size=0,script-path= https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/mnmy.js
 -----------------------------------------------
 **************
 *Quantumult X*
 **************
 [task_local]
-35 9 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/mnmy.js, tag=蒙牛母婴签到, img-url=https://raw.githubusercontent.com/czy13724/LeviIcons/main/leviicons/mnmy.png, enabled=true
+35 9 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/mnmy.js, tag=蒙牛母婴签到, img-url=https://raw.githubusercontent.com/czy13724/LeviIcons/main/leviicons/mnmy.png, enabled=true
 
 [rewrite_local]
 # 签到
-^https:\/\/xapi\.weimob\.com\/api3\/onecrm\/mactivity\/sign\/misc\/sign\/activity\/core\/c\/sign$ url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/mnmy.js
+^https:\/\/xapi\.weimob\.com\/api3\/onecrm\/mactivity\/sign\/misc\/sign\/activity\/core\/c\/sign$ url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/mnmy.js
 # 获取ck
-https:\/\/xapi\.weimob\.com\/api3(?:\/.*)?$ url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/mnmy.js
+https:\/\/xapi\.weimob\.com\/api3(?:\/.*)?$ url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/mnmy.js
 
 [mitm]
 hostname = xapi.weimob.com

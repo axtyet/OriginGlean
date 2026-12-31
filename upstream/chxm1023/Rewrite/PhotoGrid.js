@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/pgapi\.photogrid\.app\/(v\d\/(ios\/auth|ai\/func)|user) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/PhotoGrid.js
+^https?:\/\/pgapi\.photogrid\.app\/(v\d\/(ios\/auth|ai\/func)|user) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/PhotoGrid.js
 
 [mitm]
 hostname = pgapi.photogrid.app

@@ -7,7 +7,7 @@
 hostname = wxydt.yidianting.xin
 
 [rewrite_local]
-^https:\/\/wxydt\.yidianting\.xin\/weixin\/html\/uiHtml\.do\?act=car&token=&code= url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/yidianting.js
+^https:\/\/wxydt\.yidianting\.xin\/weixin\/html\/uiHtml\.do\?act=car&token=&code= url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/yidianting.js
 ====================================================================================================
 */
 

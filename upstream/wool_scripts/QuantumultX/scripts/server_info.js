@@ -4,7 +4,7 @@
  *
  *  配置：
  *  [task_local]
- *  event-interaction https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/scripts/server_info.js, tag=节点详情查询, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/icon/qure/color/Back.png, enabled=true
+ *  event-interaction https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/scripts/server_info.js, tag=节点详情查询, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/icon/qure/color/Back.png, enabled=true
  *  使用：配置好以后长按节点执行脚本，如果节点类型的ISP进行大致的判断
  *  因为显示详细ISP的网站需要付费（ipinfo.io），所以只能找个替代的网站（www.cz88.net)
  *

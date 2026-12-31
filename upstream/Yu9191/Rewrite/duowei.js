@@ -3,7 +3,7 @@
 会员课程及付费课程
 [rewrite_local]
 
-https://dw-pro.iduov.com/dw-api url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/duowei.js
+https://dw-pro.iduov.com/dw-api url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/duowei.js
 
 [mitm]
 hostname = dw-pro.iduov.com

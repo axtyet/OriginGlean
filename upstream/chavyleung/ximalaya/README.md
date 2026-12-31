@@ -17,8 +17,8 @@
 113.96.156.178, *.ximalaya.com
 
 [Script]
-http-request ^https?:\/\/.*\/mobile\-user\/(v1\/)?homePage\/.* script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ximalaya/ximalaya.cookie.js
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ximalaya/ximalaya.js
+http-request ^https?:\/\/.*\/mobile\-user\/(v1\/)?homePage\/.* script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ximalaya/ximalaya.cookie.js
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ximalaya/ximalaya.js
 ```
 
 ## 配置 (QuanX)

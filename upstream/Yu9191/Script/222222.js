@@ -8,7 +8,7 @@
 
 [rewrite_local]
 
-^https://newdrugs.dxy.cn url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/222222.js
+^https://newdrugs.dxy.cn url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/222222.js
 
 ^https://newdrugs.dxy.cn url script-response-body https://raw.githubusercontent.com/Yu9191/Rewrite/main/yyzs2.js
 

@@ -6,10 +6,10 @@
 
 ===== Quantumult X =====
 [rewrite_local]
-^https:\/\/act\.you\.163\.com\/act-attendance\/(?:task\/list|att\/v4\/index|att\/v3\/sign) url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/yanxuan_daily_sign.js
+^https:\/\/act\.you\.163\.com\/act-attendance\/(?:task\/list|att\/v4\/index|att\/v3\/sign) url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/yanxuan_daily_sign.js
 
 [task_local]
-10 9 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/yanxuan_daily_sign.js, tag=网易严选每日签到, img-url=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/68/01/1f6801fa-504c-fbe0-c14e-8f46b8245de2/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg, enabled=true
+10 9 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/yanxuan_daily_sign.js, tag=网易严选每日签到, img-url=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/68/01/1f6801fa-504c-fbe0-c14e-8f46b8245de2/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg, enabled=true
 
 [mitm]
 hostname = act.you.163.com
@@ -17,16 +17,16 @@ hostname = act.you.163.com
 ===== Surge =====
 Surge 的脚本配置未提供单独的图标字段；上方图标地址可用于支持图标的展示位置。
 [Script]
-yanxuan-capture = type=http-request,pattern=^https://act\.you\.163\.com/act-attendance/(?:task/list|att/v4/index|att/v3/sign),script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/yanxuan_daily_sign.js,timeout=15
-yanxuan-sign = type=cron,cronexp="10 9 * * *",script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/yanxuan_daily_sign.js,timeout=60
+yanxuan-capture = type=http-request,pattern=^https://act\.you\.163\.com/act-attendance/(?:task/list|att/v4/index|att/v3/sign),script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/yanxuan_daily_sign.js,timeout=15
+yanxuan-sign = type=cron,cronexp="10 9 * * *",script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/yanxuan_daily_sign.js,timeout=60
 
 [MITM]
 hostname = act.you.163.com
 
 ===== Loon（3.5.1 Build 983 及以上）=====
 [Script]
-request if ${url} ~= /^https:\/\/act\.you\.163\.com\/act-attendance\/(?:task\/list|att\/v4\/index|att\/v3\/sign)/ then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/yanxuan_daily_sign.js") with tag="严选 Cookie 抓取", img_url="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/68/01/1f6801fa-504c-fbe0-c14e-8f46b8245de2/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg", timeout=15
-cron "10 9 * * *" then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/yanxuan_daily_sign.js") with tag="网易严选每日签到", img_url="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/68/01/1f6801fa-504c-fbe0-c14e-8f46b8245de2/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg", timeout=60
+request if ${url} ~= /^https:\/\/act\.you\.163\.com\/act-attendance\/(?:task\/list|att\/v4\/index|att\/v3\/sign)/ then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/yanxuan_daily_sign.js") with tag="严选 Cookie 抓取", img_url="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/68/01/1f6801fa-504c-fbe0-c14e-8f46b8245de2/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg", timeout=15
+cron "10 9 * * *" then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/yanxuan_daily_sign.js") with tag="网易严选每日签到", img_url="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/68/01/1f6801fa-504c-fbe0-c14e-8f46b8245de2/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg", timeout=60
 
 [Mitm]
 hostname = act.you.163.com

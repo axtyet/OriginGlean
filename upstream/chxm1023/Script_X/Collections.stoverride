@@ -1,4 +1,4 @@
-#SUBSCRIBED https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/Collections.stoverride
+#SUBSCRIBED https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/Collections.stoverride
 name: |-
   App解锁合集
 desc: |-
@@ -1730,560 +1730,560 @@ http:
 
 script-providers:
   "Revenuecat":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Reheji.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Reheji.js
     interval: 86400
   "iTunes":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/iTunes.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/iTunes.js
     interval: 86400
   "bending_18":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/bending.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/bending.js
     interval: 86400
   "adapty_20":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/adapty.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/adapty.js
     interval: 86400
   "qonversion_22":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/qonversion.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/qonversion.js
     interval: 86400
   "apphud_24":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/apphud.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/apphud.js
     interval: 86400
   "snow_26":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/snow.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/snow.js
     interval: 86400
   "hyzm_28":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/hyzm.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/hyzm.js
     interval: 86400
   "soutu_30":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/soutu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/soutu.js
     interval: 86400
   "caiyuntianqi_32":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/caiyuntianqi.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/caiyuntianqi.js
     interval: 86400
   "yiyan_38":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yiyan.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yiyan.js
     interval: 86400
   "wsgj_40":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/wsgj.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/wsgj.js
     interval: 86400
   "embycrack_42":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/embycrack.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/embycrack.js
     interval: 86400
   "CamScanner_44":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/CamScanner.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/CamScanner.js
     interval: 86400
   "bdcloud_46":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/bdcloud.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/bdcloud.js
     interval: 86400
   "picsart_48":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/picsart.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/picsart.js
     interval: 86400
   "qifu_50":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/qifu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/qifu.js
     interval: 86400
   "bdsp_52":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/bdsp.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/bdsp.js
     interval: 86400
   "Wall_54":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Wall.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Wall.js
     interval: 86400
   "duitang_56":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/duitang.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/duitang.js
     interval: 86400
   "boom_58":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/boom.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/boom.js
     interval: 86400
   "arqjt_60":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/arqjt.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/arqjt.js
     interval: 86400
   "Agenda_62":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Agenda.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Agenda.js
     interval: 86400
   "yunting_64":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yunting.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yunting.js
     interval: 86400
   "Cb_66":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Cb.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Cb.js
     interval: 86400
   "xzjhz_68":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/xzjhz.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/xzjhz.js
     interval: 86400
   "gszh_70":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/gszh.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/gszh.js
     interval: 86400
   "zhfqjt_72":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/zhfqjt.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/zhfqjt.js
     interval: 86400
   "rq_74":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/rq.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/rq.js
     interval: 86400
   "ilove_76":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/ilove.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/ilove.js
     interval: 86400
   "vn_78":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/vn.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/vn.js
     interval: 86400
   "lgxj_80":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/lgxj.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/lgxj.js
     interval: 86400
   "jjsm_82":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/jjsm.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/jjsm.js
     interval: 86400
   "zpqlds_84":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/zpqlds.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/zpqlds.js
     interval: 86400
   "mtywj_86":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/mtywj.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/mtywj.js
     interval: 86400
   "ajj_88":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/ajj.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/ajj.js
     interval: 86400
   "Collart_90":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Collart.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Collart.js
     interval: 86400
   "jijianhuilv_92":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/jijianhuilv.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/jijianhuilv.js
     interval: 86400
   "AdGuard_94":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/AdGuard.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/AdGuard.js
     interval: 86400
   "fanshuxiaoshuo_96":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/fanshuxiaoshuo.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/fanshuxiaoshuo.js
     interval: 86400
   "ydjl_98":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/ydjl.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/ydjl.js
     interval: 86400
   "myxj_100":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/myxj.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/myxj.js
     interval: 86400
   "mtxl_102":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/mtxl.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/mtxl.js
     interval: 86400
   "mtxx_104":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/mtxx.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/mtxx.js
     interval: 86400
   "fimo_106":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/fimo.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/fimo.js
     interval: 86400
   "xxg_108":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/xxg.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/xxg.js
     interval: 86400
   "mate_110":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/mate.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/mate.js
     interval: 86400
   "dejianxiaoshuo_112":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/dejianxiaoshuo.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/dejianxiaoshuo.js
     interval: 86400
   "dsjnr_114":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/dsjnr.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/dsjnr.js
     interval: 86400
   "qnsj_116":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/qnsj.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/qnsj.js
     interval: 86400
   "peiyinxiu_118":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/peiyinxiu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/peiyinxiu.js
     interval: 86400
   "xiaoshishang_120":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/xiaoshishang.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/xiaoshishang.js
     interval: 86400
   "40sishi_122":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/40sishi.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/40sishi.js
     interval: 86400
   "bohejiankang_124":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/bohejiankang.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/bohejiankang.js
     interval: 86400
   "caipu_126":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/caipu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/caipu.js
     interval: 86400
   "paibanrili_128":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/paibanrili.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/paibanrili.js
     interval: 86400
   "wacaijizhang_130":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/wacaijizhang.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/wacaijizhang.js
     interval: 86400
   "yeguoyuedu_132":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yeguoyuedu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yeguoyuedu.js
     interval: 86400
   "woniushuimian_134":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/woniushuimian.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/woniushuimian.js
     interval: 86400
   "wywnds_136":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/wywnds.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/wywnds.js
     interval: 86400
   "DailyArt_138":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/DailyArt.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/DailyArt.js
     interval: 86400
   "VideoShow_140":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/VideoShow.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/VideoShow.js
     interval: 86400
   "itranslate_142":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/itranslate.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/itranslate.js
     interval: 86400
   "yonekura_144":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yonekura.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yonekura.js
     interval: 86400
   "calendars_146":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/calendars.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/calendars.js
     interval: 86400
   "WPS_148":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/WPS.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/WPS.js
     interval: 86400
   "mojitianqi_150":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/mojitianqi.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/mojitianqi.js
     interval: 86400
   "Pixelup_154":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Pixelup.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Pixelup.js
     interval: 86400
   "iscreenfz_156":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/iscreenfz.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/iscreenfz.js
     interval: 86400
   "ltsst_160":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/ltsst.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/ltsst.js
     interval: 86400
   "wenzhenpaipan_162":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/wenzhenpaipan.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/wenzhenpaipan.js
     interval: 86400
   "jjxrsl_164":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/jjxrsl.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/jjxrsl.js
     interval: 86400
   "lofo_166":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/lofo.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/lofo.js
     interval: 86400
   "Hyperweb_168":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Hyperweb.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Hyperweb.js
     interval: 86400
   "TimeTree_170":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/TimeTree.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/TimeTree.js
     interval: 86400
   "youpume_172":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/youpume.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/youpume.js
     interval: 86400
   "Endel_174":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Endel.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Endel.js
     interval: 86400
   "rljq_176":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/rljq.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/rljq.js
     interval: 86400
   "gezhi_178":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/gezhi.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/gezhi.js
     interval: 86400
   "pola_180":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/pola.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/pola.js
     interval: 86400
   "renrenshipin_182":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/renrenshipin.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/renrenshipin.js
     interval: 86400
   "xinzang_184":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/xinzang.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/xinzang.js
     interval: 86400
   "360xj_186":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/360xj.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/360xj.js
     interval: 86400
   "yijiankoutu_188":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yijiankoutu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yijiankoutu.js
     interval: 86400
   "changwan_190":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/changwan.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/changwan.js
     interval: 86400
   "suishouxie_192":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/suishouxie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/suishouxie.js
     interval: 86400
   "zztx_194":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/zztx.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/zztx.js
     interval: 86400
   "jgjsq_196":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/jgjsq.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/jgjsq.js
     interval: 86400
   "koan_198":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/koan.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/koan.js
     interval: 86400
   "yifeijizhang_200":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yifeijizhang.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yifeijizhang.js
     interval: 86400
   "lxy_205":
     url: https://raw.githubusercontent.com/wf021325/qx/master/js/lxy.js
     interval: 86400
   "Drafts_209":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Drafts.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Drafts.js
     interval: 86400
   "yueqi_211":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yueqi.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yueqi.js
     interval: 86400
   "Hydra_213":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Hydra.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Hydra.js
     interval: 86400
   "sa_215":
     url: https://raw.githubusercontent.com/leey668/pyer/main/sa.js
     interval: 86400
   "daymore_217":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/daymore.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/daymore.js
     interval: 86400
   "Noted_219":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Noted.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Noted.js
     interval: 86400
   "aituhuihua_221":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/aituhuihua.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/aituhuihua.js
     interval: 86400
   "yiqilianqin_223":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yiqilianqin.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yiqilianqin.js
     interval: 86400
   "4gexj_225":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/4gexj.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/4gexj.js
     interval: 86400
   "13geapp_227":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/13geapp.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/13geapp.js
     interval: 86400
   "cloudfront_229":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/cloudfront.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/cloudfront.js
     interval: 86400
   "shuiyin_233":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/shuiyin.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/shuiyin.js
     interval: 86400
   "xiaofangxing_235":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/xiaofangxing.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/xiaofangxing.js
     interval: 86400
   "Vista_237":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Vista.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Vista.js
     interval: 86400
   "baozouptu_239":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/baozouptu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/baozouptu.js
     interval: 86400
   "glass_241":
     url: https://raw.githubusercontent.com/leey668/pyer/main/glass.js
     interval: 86400
   "mix_243":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/mix.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/mix.js
     interval: 86400
   "luqijianggushi_245":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/luqijianggushi.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/luqijianggushi.js
     interval: 86400
   "slidebox_247":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/slidebox.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/slidebox.js
     interval: 86400
   "tangguo_249":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/tangguo.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/tangguo.js
     interval: 86400
   "huabenxiaoshuo_251":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/huabenxiaoshuo.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/huabenxiaoshuo.js
     interval: 86400
   "tingshuzhushou_253":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/tingshuzhushou.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/tingshuzhushou.js
     interval: 86400
   "Slopes_255":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Slopes.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Slopes.js
     interval: 86400
   "baimiao_257":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/baimiao.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/baimiao.js
     interval: 86400
   "Felo_259":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Felo.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Felo.js
     interval: 86400
   "fanyingangqin_261":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/fanyingangqin.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/fanyingangqin.js
     interval: 86400
   "tiku_263":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/tiku.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/tiku.js
     interval: 86400
   "bodian_265":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/bodian.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/bodian.js
     interval: 86400
   "zhinengzhushou_267":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/zhinengzhushou.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/zhinengzhushou.js
     interval: 86400
   "yaowangbohe_270":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yaowangbohe.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yaowangbohe.js
     interval: 86400
   "TenPercent_272":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/TenPercent.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/TenPercent.js
     interval: 86400
   "luyinzhuanjia_274":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/luyinzhuanjia.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/luyinzhuanjia.js
     interval: 86400
   "notebook_276":
     url: https://raw.githubusercontent.com/leey668/pyer/main/notebook.js
     interval: 86400
   "wannianli_278":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/wannianli.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/wannianli.js
     interval: 86400
   "Grammarly_280":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Grammarly.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Grammarly.js
     interval: 86400
   "ssfyg_282":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/ssfyg.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/ssfyg.js
     interval: 86400
   "lento_284":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/lento.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/lento.js
     interval: 86400
   "hlj_286":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/hlj.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/hlj.js
     interval: 86400
   "gybk_288":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/gybk.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/gybk.js
     interval: 86400
   "dashibiji_290":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/dashibiji.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/dashibiji.js
     interval: 86400
   "guwendao_292":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/guwendao.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/guwendao.js
     interval: 86400
   "mgbd_294":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/mgbd.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/mgbd.js
     interval: 86400
   "aixiege_296":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/aixiege.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/aixiege.js
     interval: 86400
   "Craft_298":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Craft.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Craft.js
     interval: 86400
   "ysxz_302":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/ysxz.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/ysxz.js
     interval: 86400
   "kuaidi100_304":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/kuaidi100.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/kuaidi100.js
     interval: 86400
   "zyqmds_306":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/zyqmds.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/zyqmds.js
     interval: 86400
   "Flow_308":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Flow.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Flow.js
     interval: 86400
   "shiguangxu_310":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/shiguangxu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/shiguangxu.js
     interval: 86400
   "otterlife_312":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/otterlife.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/otterlife.js
     interval: 86400
   "dzhtyqy_314":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/dzhtyqy.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/dzhtyqy.js
     interval: 86400
   "jzzwds_316":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/jzzwds.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/jzzwds.js
     interval: 86400
   "Lingvist_318":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Lingvist.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Lingvist.js
     interval: 86400
   "ysgs_320":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/ysgs.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/ysgs.js
     interval: 86400
   "sjrz_322":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/sjrz.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/sjrz.js
     interval: 86400
   "lepai_324":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/lepai.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/lepai.js
     interval: 86400
   "trancy_326":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/trancy.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/trancy.js
     interval: 86400
   "kuaisushuiyin_328":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/kuaisushuiyin.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/kuaisushuiyin.js
     interval: 86400
   "photodance_330":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/photodance.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/photodance.js
     interval: 86400
   "zhiliao_332":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/zhiliao.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/zhiliao.js
     interval: 86400
   "yimuqingdan_334":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yimuqingdan.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yimuqingdan.js
     interval: 86400
   "mandu_336":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/mandu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/mandu.js
     interval: 86400
   "dzyj_338":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/dzyj.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/dzyj.js
     interval: 86400
   "xdkt_340":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/xdkt.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/xdkt.js
     interval: 86400
   "ddbqb_342":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/ddbqb.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/ddbqb.js
     interval: 86400
   "yuedujilu_344":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yuedujilu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yuedujilu.js
     interval: 86400
   "yijietu_346":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yijietu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yijietu.js
     interval: 86400
   "airdroid_348":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/airdroid.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/airdroid.js
     interval: 86400
   "tuqu_352":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/tuqu.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/tuqu.js
     interval: 86400
   "tjzs_354":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/tjzs.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/tjzs.js
     interval: 86400
   "miaojiexi_356":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/miaojiexi.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/miaojiexi.js
     interval: 86400
   "xiaomaizaixian_358":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/xiaomaizaixian.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/xiaomaizaixian.js
     interval: 86400
   "FaceSwapper_360":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/FaceSwapper.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/FaceSwapper.js
     interval: 86400
   "gkbb_362":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/gkbb.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/gkbb.js
     interval: 86400
   "xxbzdq_364":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/xxbzdq.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/xxbzdq.js
     interval: 86400
   "scjy_366":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/scjy.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/scjy.js
     interval: 86400
   "filmix_368":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/filmix.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/filmix.js
     interval: 86400
   "yimujizhang_370":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/yimujizhang.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/yimujizhang.js
     interval: 86400
   "Perfect365_372":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Perfect365.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Perfect365.js
     interval: 86400
   "Tripsy_374":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Tripsy.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Tripsy.js
     interval: 86400
   "FaceLab_376":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/FaceLab.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/FaceLab.js
     interval: 86400
   "mygf_378":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/mygf.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/mygf.js
     interval: 86400
   "Nicegram_380":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Nicegram.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Nicegram.js
     interval: 86400
   "LinearityCurve_382":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/LinearityCurve.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/LinearityCurve.js
     interval: 86400
   "Mixgram_385":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Mixgram.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Mixgram.js
     interval: 86400
   "jzwnl_388":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/jzwnl.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/jzwnl.js
     interval: 86400
   "wenzhenbazi_390":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/wenzhenbazi.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/wenzhenbazi.js
     interval: 86400
   "Context_392":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Context.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Context.js
     interval: 86400
   "znqdq_395":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/znqdq.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/znqdq.js
     interval: 86400
   "IFTTT_401":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/IFTTT.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/IFTTT.js
     interval: 86400
   "artgo_403":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/artgo.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/artgo.js
     interval: 86400
   "litekrnavi_405":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/litekrnavi.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/litekrnavi.js
     interval: 86400
   "qqjsq_407":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/qqjsq.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/qqjsq.js
     interval: 86400
   "Everyday_409":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Everyday.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Everyday.js
     interval: 86400
   "shimingshizhong_411":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/shimingshizhong.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/shimingshizhong.js
     interval: 86400

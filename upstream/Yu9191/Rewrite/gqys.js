@@ -3,7 +3,7 @@
 
 [rewrite_local]
 
-http://hd.m.jinerkan.com/v3/api/accounts/info url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/gqys.js
+http://hd.m.jinerkan.com/v3/api/accounts/info url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/gqys.js
 
 [mitm]
 hostname = hd.m.jinerkan.com

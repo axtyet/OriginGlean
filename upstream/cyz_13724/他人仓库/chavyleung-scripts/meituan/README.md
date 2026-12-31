@@ -11,8 +11,8 @@
 hostname = i.meituan.com
 
 [Script]
-http-request ^https:\/\/i.meituan.com\/evolve\/signin\/signpost\/ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/meituan/meituan.cookie.js, requires-body=true
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/meituan/meituan.js
+http-request ^https:\/\/i.meituan.com\/evolve\/signin\/signpost\/ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/meituan/meituan.cookie.js, requires-body=true
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/meituan/meituan.js
 ```
 
 ## 配置 (QuanX)

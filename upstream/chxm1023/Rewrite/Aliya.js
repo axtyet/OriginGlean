@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/(dream\.intl|api\.helix)\.apitonx\.com\/v\d\/(dream\/users\/me\/entitlement|apple\/users\/fun) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Aliya.js
+^https?:\/\/(dream\.intl|api\.helix)\.apitonx\.com\/v\d\/(dream\/users\/me\/entitlement|apple\/users\/fun) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Aliya.js
 
 [mitm]
 hostname = dream.intl.apitonx.com, api.helix.apitonx.com

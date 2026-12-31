@@ -50,13 +50,13 @@ https://github.com/blackmatrix7/ios_rule_script/tree/master/rewrite
 
 部分脚本已配置为Quantumult X Gallery。
 
-地址： https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/gallery.json
+地址： https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/gallery.json
 
 #### BoxJS
 
 感谢 [@chouchoui](https://github.com/chouchoui) 为本项目添加BoxJS的订阅。
 
-地址：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/boxjs.json
+地址：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/boxjs.json
 
 ### 外部资源
 

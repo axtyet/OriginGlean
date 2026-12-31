@@ -11,7 +11,7 @@ category: |-
 homepage: |-
   https://github.com/fmz200/wool_scripts
 raw-url: |-
-  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Surge/module/split/partV/vgTime.sgmodule
+  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Surge/module/split/partV/vgTime.sgmodule
 tg-channel: |-
   https://t.me/inaisi
 date: |-
@@ -31,6 +31,6 @@ http:
 
 script-providers:
   "vgTime_12":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/vgtime.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/vgtime.js
     interval: 86400
 

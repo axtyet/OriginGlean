@@ -2,8 +2,8 @@
 #!desc=某些APP要清除缓存或者重新安装拦截广告才会生效！
 #!author=奶思
 #!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/apps/MangoTV.png
-#!raw-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/plugin/split/partM/MangoTV.lpx
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/apps/MangoTV.png
+#!raw-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/plugin/split/partM/MangoTV.lpx
 #!tg-channel=https://t.me/inaisi
 #!date=2026-11-11 21:17:23
 #############################################
@@ -62,17 +62,17 @@ request if ${url} ~= /^https?:\/\/mobileso\.bz\.mgtv\.com\/spotlight\/search\/v1
 
 [Script]
 # 我的页面
-response if ${url} ~= /^https?:\/\/me\.bz\.mgtv\.com\/v3\/module\/list\?/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV我的页面", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/me\.bz\.mgtv\.com\/v3\/module\/list\?/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV我的页面", timeout=60, requires_body=true
 # 首页信息流,顶部tab
-response if ${url} ~= /^https?:\/\/mob-st\.bz\.mgtv\.com\/odin\/c1\/channel\/index\?/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV首页信息流", timeout=60, requires_body=true
-response if ${url} ~= /^https?:\/\/dc2?\.bz\.mgtv\.com\/dynamic\/v1\/channel\/(index|vrsList)\/\w/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/mob-st\.bz\.mgtv\.com\/odin\/c1\/channel\/index\?/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV首页信息流", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/dc2?\.bz\.mgtv\.com\/dynamic\/v1\/channel\/(index|vrsList)\/\w/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV", timeout=60, requires_body=true
 # 底部tab
-response if ${url} ~= /^https?:\/\/mobile\.api\.mgtv\.com\/mobile\/config\?/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV底部tab", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/mobile\.api\.mgtv\.com\/mobile\/config\?/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV底部tab", timeout=60, requires_body=true
 # 播放详情页
-response if ${url} ~= /^https?:\/\/mobile\.api\.mgtv\.com\/v10\/video\/info\?/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV播放详情页", timeout=60, requires_body=true
-response if ${url} ~= /^https?:\/\/mobile-thor\.api\.mgtv\.com\/v1\/vod\/info\?/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV播放详情页", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/mobile\.api\.mgtv\.com\/v10\/video\/info\?/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV播放详情页", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/mobile-thor\.api\.mgtv\.com\/v1\/vod\/info\?/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV播放详情页", timeout=60, requires_body=true
 # 搜索框填充词
-response if ${url} ~= /^https?:\/\/mobileso\.bz\.mgtv\.com\/mobile\/recommend\/v2\?/i then script("https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV搜索框填充词", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/mobileso\.bz\.mgtv\.com\/mobile\/recommend\/v2\?/i then script("https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cnftp.js") with enable=${mhgotv_enable}, tag="芒果TV搜索框填充词", timeout=60, requires_body=true
 
 
 [MITM]

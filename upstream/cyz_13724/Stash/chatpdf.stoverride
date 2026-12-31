@@ -19,6 +19,6 @@ http:
 
 script-providers:
   "chatpdf_8":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/chatpdf.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/chatpdf.js
     interval: 86400
 

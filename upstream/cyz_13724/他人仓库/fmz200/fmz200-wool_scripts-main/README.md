@@ -50,7 +50,7 @@
 "isp"`那就是家庭宽带，其他值（比如：hosting，business）都不是家宽。
 
 常见的抖音分流有：
-> https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/DouYin/DouYin.list
+> https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/DouYin/DouYin.list
 
 ### 2️⃣ 为什么有些软件明明很热门，却没有人做去广告的规则
 
@@ -75,18 +75,18 @@
 
 | # | 配置类型    | 配置名称          | 配置链接                                                                                                                     | 作者                                  | 特别说明                        | 使用教程                                                   |
 |---|---------|---------------|--------------------------------------------------------------------------------------------------------------------------|-------------------------------------|-----------------------------|--------------------------------------------------------|
-| # | 全局配置    | `懒人配置`        | [QuanX.conf](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/config/QuanX.conf)                   | [fmz200](https://github.com/fmz200) | 下载此文件会覆盖原本所有配置              | [点击查看](./QuantumultX/config/00-How-To-Use-Config.md)   |
-| # | 重写      | `去广告合集`       | [chongxie.txt](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/rewrite/chongxie.txt)              | [fmz200](https://github.com/fmz200) | 去广告合集，不包含微博                 | [点击查看](./QuantumultX/rewrite/00-How-To-Use-Rewrite.md) |
-| # | 重写      | `微博去广告`       | [weibo.snippet](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/rewrite/weibo.snippet)            | [fmz200](https://github.com/fmz200) | 自用的配置                       | [点击查看](./QuantumultX/rewrite/00-How-To-Use-Rewrite.md) |
-| # | 重写      | `获取cookie合集`  | [cookies.snippet](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/rewrite/cookies.snippet)        | [fmz200](https://github.com/fmz200) | 包含NobyDa，chavyleung，Sunert等 | 暂无                                                     |
-| # | 分流      | `去广告合集`       | [fenliuxiu.list](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/filter/fenliuxiu.list)           | [fmz200](https://github.com/fmz200) | 无                           | [点击查看](./QuantumultX/filter/00-How-To-Use-Filter.md)   |
-| # | 分流      | `分流修正`        | [fenliuxiuzheng.list](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/filter/fenliuxiuzheng.list) | [fmz200](https://github.com/fmz200) | 无                           | [点击查看](./QuantumultX/filter/00-How-To-Use-Filter.md)   |
-| # | 分流      | `屏蔽苹果系统更新`    | [apple.snippet](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/filter/apple.snippet)             | [fmz200](https://github.com/fmz200) | 有效性未知                       | [点击查看](./QuantumultX/filter/00-How-To-Use-Filter.md)   |
-| # | 分流      | `OpenAI分流`    | [OpenAI.snippet](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/filter/OpenAI.snippet)           | [fmz200](https://github.com/fmz200) | 初始版本，有问题欢迎反馈                | [点击查看](./QuantumultX/filter/00-How-To-Use-Filter.md)   |
-| # | BoxJS订阅 | `BoxJS订阅`     | [fmz200.boxjs.json](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/boxjs/fmz200.boxjs.json)                  | [fmz200](https://github.com/fmz200) | 先查看使用教程                     | [点击查看](https://docs.boxjs.app)                         |
-| # | Task订阅  | `Task订阅`      | [fmz200_gallery.json](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/boxjs/fmz200_gallery.json)              | [fmz200](https://github.com/fmz200) | 需要先获取cookie或token再运行        | 暂无                                                     |
-| # | icons图标 | `icons图标`     | [icons-all.json](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/icons-all.json)                        | [fmz200](https://github.com/fmz200) | 包含APP，机场，LPL等大量图标           | 暂无                                                     |
-| # | 重写      | `App&小程序净化合集` | [cleanup.snippet](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/rewrite/cleanup.snippet)                   | [fmz200](https://github.com/fmz200) | 常见的微信小程序净化                  | 暂无                                                     |
+| # | 全局配置    | `懒人配置`        | [QuanX.conf](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/config/QuanX.conf)                   | [fmz200](https://github.com/fmz200) | 下载此文件会覆盖原本所有配置              | [点击查看](./QuantumultX/config/00-How-To-Use-Config.md)   |
+| # | 重写      | `去广告合集`       | [chongxie.txt](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/rewrite/chongxie.txt)              | [fmz200](https://github.com/fmz200) | 去广告合集，不包含微博                 | [点击查看](./QuantumultX/rewrite/00-How-To-Use-Rewrite.md) |
+| # | 重写      | `微博去广告`       | [weibo.snippet](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/rewrite/weibo.snippet)            | [fmz200](https://github.com/fmz200) | 自用的配置                       | [点击查看](./QuantumultX/rewrite/00-How-To-Use-Rewrite.md) |
+| # | 重写      | `获取cookie合集`  | [cookies.snippet](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/rewrite/cookies.snippet)        | [fmz200](https://github.com/fmz200) | 包含NobyDa，chavyleung，Sunert等 | 暂无                                                     |
+| # | 分流      | `去广告合集`       | [fenliuxiu.list](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/filter/fenliuxiu.list)           | [fmz200](https://github.com/fmz200) | 无                           | [点击查看](./QuantumultX/filter/00-How-To-Use-Filter.md)   |
+| # | 分流      | `分流修正`        | [fenliuxiuzheng.list](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/filter/fenliuxiuzheng.list) | [fmz200](https://github.com/fmz200) | 无                           | [点击查看](./QuantumultX/filter/00-How-To-Use-Filter.md)   |
+| # | 分流      | `屏蔽苹果系统更新`    | [apple.snippet](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/filter/apple.snippet)             | [fmz200](https://github.com/fmz200) | 有效性未知                       | [点击查看](./QuantumultX/filter/00-How-To-Use-Filter.md)   |
+| # | 分流      | `OpenAI分流`    | [OpenAI.snippet](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/filter/OpenAI.snippet)           | [fmz200](https://github.com/fmz200) | 初始版本，有问题欢迎反馈                | [点击查看](./QuantumultX/filter/00-How-To-Use-Filter.md)   |
+| # | BoxJS订阅 | `BoxJS订阅`     | [fmz200.boxjs.json](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/boxjs/fmz200.boxjs.json)                  | [fmz200](https://github.com/fmz200) | 先查看使用教程                     | [点击查看](https://docs.boxjs.app)                         |
+| # | Task订阅  | `Task订阅`      | [fmz200_gallery.json](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/boxjs/fmz200_gallery.json)              | [fmz200](https://github.com/fmz200) | 需要先获取cookie或token再运行        | 暂无                                                     |
+| # | icons图标 | `icons图标`     | [icons-all.json](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/icons-all.json)                        | [fmz200](https://github.com/fmz200) | 包含APP，机场，LPL等大量图标           | 暂无                                                     |
+| # | 重写      | `App&小程序净化合集` | [cleanup.snippet](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/rewrite/cleanup.snippet)                   | [fmz200](https://github.com/fmz200) | 常见的微信小程序净化                  | 暂无                                                     |
 
 > ⚠️ 当远程图标更新时如果你的图表库不更新多半是缓存的问题，请手动清理图标缓存(`点击右下角风车->划到最下面->选择其他设置->找到资源模块`，选择`删除图片缓存`)，并重启 Quantumult X，远程图标会重新下载并生效。
 
@@ -96,7 +96,7 @@
 
 | #  | 配置类型   | 配置名称     | 配置链接                                                                                                | 作者                                  | 特别说明                 | 使用教程 |
 |----|--------|----------|-----------------------------------------------------------------------------------------------------|-------------------------------------|----------------------|------|
-| 01 | Task订阅 | `Task订阅` | [loon.task.scripts](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/scripts/loon.task.scripts) | [fmz200](https://github.com/fmz200) | 需要先获取cookie或token再运行 | 暂无   |
+| 01 | Task订阅 | `Task订阅` | [loon.task.scripts](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/scripts/loon.task.scripts) | [fmz200](https://github.com/fmz200) | 需要先获取cookie或token再运行 | 暂无   |
 
 ### 3️⃣ Surge配置
 
@@ -104,7 +104,7 @@
 
 | #  | 配置类型 | 配置名称       | 配置链接                                                                                             | 作者                                  | 特别说明         | 使用教程 |
 |----|------|------------|--------------------------------------------------------------------------------------------------|-------------------------------------|--------------|------|
-| 01 | 分流   | `OpenAI分流` | [OpenAI.list](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Surge/rule/OpenAI.list) | [fmz200](https://github.com/fmz200) | 初始版本，有问题欢迎反馈 | 无    |
+| 01 | 分流   | `OpenAI分流` | [OpenAI.list](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Surge/rule/OpenAI.list) | [fmz200](https://github.com/fmz200) | 初始版本，有问题欢迎反馈 | 无    |
 
 ### 4️⃣ ShadowRocket配置
 

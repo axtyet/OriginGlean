@@ -3,7 +3,7 @@
 脚本作者：PayNe
 
 [rewrite_local]
-^http[s]?:\/\/api\.x-storm\.com(:\d{2,5})?\/app/.+$ url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/ssHeader.js
+^http[s]?:\/\/api\.x-storm\.com(:\d{2,5})?\/app/.+$ url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/ssHeader.js
 
 [mitm]
 hostname = *.x-storm.com

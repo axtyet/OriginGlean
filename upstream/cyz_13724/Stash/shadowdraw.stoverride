@@ -19,6 +19,6 @@ http:
 
 script-providers:
   "ShadowDraw: Learn How to Draw（only iPad）_8":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/shadowdraw.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/shadowdraw.js
     interval: 86400
 

@@ -21,5 +21,5 @@ http:
 
 script-providers:
   BoxJs:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/chavy.boxjs.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/chavy.boxjs.js
     interval: 86400

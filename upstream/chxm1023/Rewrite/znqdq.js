@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/qdq\.9sm\.net\/api\/userInfo\/getUserInfo url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/znqdq.js
+^https?:\/\/qdq\.9sm\.net\/api\/userInfo\/getUserInfo url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/znqdq.js
 
 [mitm]
 hostname = qdq.9sm.net

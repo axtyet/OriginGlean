@@ -1,7 +1,7 @@
 /**
  * 每周Epic游戏限免提醒。
  * @author: Peng-YM
- * 更新地址：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/epic.js
+ * 更新地址：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/epic.js
  * 📌 注意 rsshub.app 需要代理访问，将下面的配置加到分流规则中：
  * 1. QX
  * host, rsshub.app, proxy

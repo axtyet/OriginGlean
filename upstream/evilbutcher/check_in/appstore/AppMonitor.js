@@ -4,7 +4,7 @@ Modified by evilbutcher
 
 【仓库地址】https://github.com/evilbutcher/QuantumultX/tree/master（欢迎star🌟）
 
-【BoxJs】https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/evilbutcher.boxjs.json
+【BoxJs】https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/evilbutcher.boxjs.json
 
 【致谢】
 感谢来自t.me/QuanXApp群友分享脚本！
@@ -22,15 +22,15 @@ Modified by evilbutcher
 
 【Quantumult X】
 ————————————————
-30 7-22 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/appstore/AppMonitor.js, tag=App价格监控
+30 7-22 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/appstore/AppMonitor.js, tag=App价格监控
 
 【Surge】
 ————————————————
-App价格监控 = type=cron,cronexp="30 7-22 * * *",script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/appstore/AppMonitor.js,wake-system=true,timeout=600
+App价格监控 = type=cron,cronexp="30 7-22 * * *",script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/appstore/AppMonitor.js,wake-system=true,timeout=600
 
 【Loon】
 ————————————————
-cron "30 7-22 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/appstore/AppMonitor.js, timeout=600, tag=App价格监控
+cron "30 7-22 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/appstore/AppMonitor.js, timeout=600, tag=App价格监控
 
 app可单独设置区域，未单独设置区域，则采用reg默认区域
 设置区域方式apps=["1443988620:hk","1443988620/us","1443988620-uk","1443988620_jp","1443988620 au"]
@@ -286,7 +286,7 @@ function flag(x) {
 /**
  * OpenAPI
  * @author: Peng-YM
- * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/OpenAPI/README.md
+ * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/OpenAPI/README.md
  */
 function ENV() {
   const isQX = typeof $task !== "undefined";

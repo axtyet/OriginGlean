@@ -2,7 +2,7 @@
 [rewrite_local]
 
 # ✅百度文库
-^https:\/\/appwk\.baidu\.com\/naapi\/user\/getinfo url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Baiduwk.js
+^https:\/\/appwk\.baidu\.com\/naapi\/user\/getinfo url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Baiduwk.js
 
 [mitm]
 hostname= appwk.baidu.com

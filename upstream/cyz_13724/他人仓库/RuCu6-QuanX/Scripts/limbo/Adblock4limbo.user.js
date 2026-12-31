@@ -55,7 +55,7 @@
 // @grant        none
 // ==/UserScript==
 
-// 引用地址 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/Adblock4limbo.user.js
+// 引用地址 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/Adblock4limbo.user.js
 
 // 一些常量
 const imax = {

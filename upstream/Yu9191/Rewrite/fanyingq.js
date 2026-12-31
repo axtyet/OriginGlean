@@ -3,7 +3,7 @@
 凡音钢琴 
 
 [rewrite_local]
-https://gzfanyin.com/api/ums/getMember url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/fanyingq.js
+https://gzfanyin.com/api/ums/getMember url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/fanyingq.js
 
 [mitm] 
 hostname = gzfanyin.com

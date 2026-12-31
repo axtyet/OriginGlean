@@ -6,4 +6,4 @@
 #!icon=https://raw.githubusercontent.com/zqzess/pichouse/master/pic/covid-19.jpg
 
 [Script]
-cron "0 7,10 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/covid19/covid19.js, tag=疫情信息监控
+cron "0 7,10 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/covid19/covid19.js, tag=疫情信息监控

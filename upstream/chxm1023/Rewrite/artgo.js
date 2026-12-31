@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-http:\/\/api\.artgo\.ltd url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/artgo.js
+http:\/\/api\.artgo\.ltd url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/artgo.js
 
 *************************************/
 

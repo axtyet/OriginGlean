@@ -5,7 +5,7 @@
 
 *****************************************
 
-^https:\/\/api\.coolapk\.com\/v6\/feed\/detail.* url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Advertising/KA.js
+^https:\/\/api\.coolapk\.com\/v6\/feed\/detail.* url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Advertising/KA.js
 
 hostname=api.coolapk.com
 

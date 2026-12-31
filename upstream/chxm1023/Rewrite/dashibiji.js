@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/masterwaynote\.com\/api\.mobile.+\/account\/me url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/dashibiji.js
+^https?:\/\/masterwaynote\.com\/api\.mobile.+\/account\/me url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/dashibiji.js
 
 [mitm]
 hostname = masterwaynote.com

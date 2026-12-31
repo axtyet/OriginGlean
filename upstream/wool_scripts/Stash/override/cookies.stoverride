@@ -5,13 +5,13 @@ desc: |-
 author: |-
   奶思[https://github.com/fmz200]
 icon: |-
-  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/others/cookie.png
+  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/others/cookie.png
 category: |-
   奶思的模块
 homepage: |-
   https://github.com/fmz200/wool_scripts
 raw-url: |-
-  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Surge/module/cookies.module
+  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Surge/module/cookies.module
 tg-channel: |-
   https://t.me/inaisi
 category: |-
@@ -691,10 +691,10 @@ http:
 
 script-providers:
   "AcFun_13":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/acfun/acfun.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/acfun/acfun.cookie.js
     interval: 86400
   "APK.TW_15":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/apktw/apktw.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/apktw/apktw.cookie.js
     interval: 86400
   "阿里云盘@Sliverkiss_17":
     url: https://gist.githubusercontent.com/Sliverkiss/33800a98dcd029ba09f8b6fc6f0f5162/raw/aliyun.js
@@ -703,16 +703,16 @@ script-providers:
     url: https://raw.githubusercontent.com/lowking/Scripts/master/ali/aliYunPanCheckIn.js
     interval: 86400
   "爱奇艺_20":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js
     interval: 86400
   "bing获取积分cookie_22":
     url: https://raw.githubusercontent.com/lowking/Scripts/master/bing/bingPoint.js
     interval: 86400
   "百度贴吧@NobyDa_24":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js
     interval: 86400
   "哔哩哔哩漫画@NobyDa_26":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js
     interval: 86400
   "哔哩哔哩大会员特权获取cookie@lowking_28":
     url: https://raw.githubusercontent.com/lowking/Scripts/master/bilibili/privilegeReceive.js
@@ -721,16 +721,16 @@ script-providers:
     url: https://raw.githubusercontent.com/lowking/Scripts/master/bilibili/bangumiMonitor.js
     interval: 86400
   "哔哩哔哩@chavyleung_32":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bilibili/bilibili.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bilibili/bilibili.cookie.js
     interval: 86400
   "CSDN_34":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/csdn/csdn.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/csdn/csdn.cookie.js
     interval: 86400
   "彩云_37":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/caiyun.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/caiyun.js
     interval: 86400
   "滴滴果园获取token_39":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/cookie/get_cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/cookie/get_cookie.js
     interval: 86400
   "抖音-抖抖果园_43":
     url: https://raw.githubusercontent.com/LinYuanovo/scripts/main/dygy.js
@@ -739,7 +739,7 @@ script-providers:
     url: https://raw.githubusercontent.com/lowking/Scripts/master/douyu/yubaSign.js
     interval: 86400
   "懂球帝_47":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/dongqiudi/dongqiudi.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/dongqiudi/dongqiudi.cookie.js
     interval: 86400
   "叮咚农场_49":
     url: https://raw.githubusercontent.com/iepngs/Script/master/dingdong/index.js
@@ -751,58 +751,58 @@ script-providers:
     url: https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/CheckIn/flyert.js
     interval: 86400
   "樊登读书_55":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/fandeng/fandeng.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/fandeng/fandeng.cookie.js
     interval: 86400
   "hifini-签到cookie_57":
     url: https://raw.githubusercontent.com/lowking/Scripts/master/hifini/hifiniSign.js
     interval: 86400
   "合创.cookie_59":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/hycan/hycan.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/hycan/hycan.cookie.js
     interval: 86400
   "获取京东网页Cookie_61":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/jingdong/jd_cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/jingdong/jd_cookie.js
     interval: 86400
   "京东读书_64":
     url: https://raw.githubusercontent.com/XidNDD/2020scripts/master/jddsSign.js
     interval: 86400
   "京东到家_66":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/jddj/jddj.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/jddj/jddj.cookie.js
     interval: 86400
   "建行生活-签到cookie_68":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/jhsh_checkIn.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/jhsh_checkIn.js
     interval: 86400
   "柚子快报_70":
     url: https://raw.githubusercontent.com/XidNDD/2020scripts/master/yzkbSign.js
     interval: 86400
   "加油广东_72":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/gdoil/gdoil.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/gdoil/gdoil.cookie.js
     interval: 86400
   "快手果园-获取cookie_74":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/kuaishou/ks_getCookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/kuaishou/ks_getCookie.js
     interval: 86400
   "快看漫画-cookie_76":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js
     interval: 86400
   "Luka-获取cookie_78":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/luka/luka_signin.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/luka/luka_signin.js
     interval: 86400
   "美团外卖_84":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js
     interval: 86400
   "芒果TV_86":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mgtv/mgtv.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mgtv/mgtv.cookie.js
     interval: 86400
   "米游社_88":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mihoyo/mihoyo.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mihoyo/mihoyo.cookie.js
     interval: 86400
   "猫咪音乐网_90":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/maomicd/maomicd.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/maomicd/maomicd.cookie.js
     interval: 86400
   "nga.cookie_92":
     url: https://raw.githubusercontent.com/chouchoui/QuanX/master/Scripts/nga/nga.cookie.js
     interval: 86400
   "拼多多果园_94":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/pinduoduo/pdd_getToken.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/pinduoduo/pdd_getToken.js
     interval: 86400
   "朴朴签到cookie_96":
     url: https://raw.githubusercontent.com/lowking/Scripts/master/pupu/pupuCheckIn.js
@@ -817,10 +817,10 @@ script-providers:
     url: https://raw.githubusercontent.com/XidNDD/2020scripts/master/qczjSign.js
     interval: 86400
   "去哪儿.cookie_105":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qunar/qunar.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qunar/qunar.cookie.js
     interval: 86400
   "全民K歌.cookie_107":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qmkg/qmkg.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qmkg/qmkg.cookie.js
     interval: 86400
   "水滴筹_118":
     url: https://raw.githubusercontent.com/XidNDD/2020scripts/master/sdcbxscSign.js
@@ -829,10 +829,10 @@ script-providers:
     url: https://raw.githubusercontent.com/XidNDD/2020scripts/master/sjdjSign.js
     interval: 86400
   "时光相册.cookie_122":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/everphoto/everphoto.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/everphoto/everphoto.cookie.js
     interval: 86400
   "苏宁易购.cookie_124":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/suning/suning.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/suning/suning.cookie.js
     interval: 86400
   "太好购_129":
     url: https://raw.githubusercontent.com/id77/QuantumultX/master/task/thg.cookie.js
@@ -841,61 +841,61 @@ script-providers:
     url: https://raw.githubusercontent.com/XidNDD/2020scripts/master/ttwbxcxSign.js
     interval: 86400
   "腾讯视频.cookie_133":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/videoqq/videoqq.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/videoqq/videoqq.cookie.js
     interval: 86400
   "v2ex.cookie_135":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/v2ex/quanx/v2ex.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/v2ex/quanx/v2ex.cookie.js
     interval: 86400
   "wps.cookie_137":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wps/wps.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wps/wps.cookie.js
     interval: 86400
   "歪麦霸王餐-获取token_139":
     url: https://gist.githubusercontent.com/Sliverkiss/49a9ffb2169a2becc33bf4fdbf6eb99a/raw/wmbwc.js
     interval: 86400
   "微博-获取cookie_142":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/weibo_sign.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/weibo_sign.js
     interval: 86400
   "微博-获取cookie_144":
     url: https://raw.githubusercontent.com/lowking/Scripts/master/weibo/weiboSTCookie.js
     interval: 86400
   "吾爱破解cookie_146":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js
     interval: 86400
   "网易云音乐.cookie_148":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasemusic/quanx/neteasemusic.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasemusic/quanx/neteasemusic.cookie.js
     interval: 86400
   "网易新闻.cookie_150":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasenews/neteasenews.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasenews/neteasenews.cookie.js
     interval: 86400
   "网易考拉.cookie_152":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wykl/wykl.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wykl/wykl.cookie.js
     interval: 86400
   "微商星球_154":
     url: https://raw.githubusercontent.com/XidNDD/2020scripts/master/wsxqSign.js
     interval: 86400
   "蔚来.cookie_156":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/nio/nio.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/nio/nio.cookie.js
     interval: 86400
   "携程_158":
     url: https://raw.githubusercontent.com/barrym-chen/Script/master/ctrip/ctrip_cookie.js
     interval: 86400
   "喜马拉雅.cookie_160":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ximalaya/ximalaya.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ximalaya/ximalaya.cookie.js
     interval: 86400
   "伊利.cookie_164":
     url: https://raw.githubusercontent.com/id77/QuantumultX/master/task/yiLi.cookie.js
     interval: 86400
   "中国电信@FoKit_166":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/get_10000_cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/get_10000_cookie.js
     interval: 86400
   "电信营业厅@chavyleung_167":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10000/10000.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10000/10000.cookie.js
     interval: 86400
   "电信登录地址@dompling_168":
     url: https://raw.githubusercontent.com/dompling/Script/master/10000/index.js
     interval: 86400
   "中国联通.cookie_170":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10010/10010.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10010/10010.cookie.js
     interval: 86400
   "中国联通.cookie@dompling_174":
     url: https://raw.githubusercontent.com/dompling/Script/master/10010/index.js
@@ -907,6 +907,6 @@ script-providers:
     url: https://raw.githubusercontent.com/XidNDD/2020scripts/master/zymkSign.js
     interval: 86400
   "智行火车.cookie_183":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zxhc/zxhc.cookie.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zxhc/zxhc.cookie.js
     interval: 86400
 

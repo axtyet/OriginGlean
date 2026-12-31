@@ -3,7 +3,7 @@
 POKPOK
 
 [rewrite_local]
-https://playpokpok.com/backstage/verify/receipt.php url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/pokpok.js
+https://playpokpok.com/backstage/verify/receipt.php url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/pokpok.js
 
 [mitm]
 hostname = playpokpok.com

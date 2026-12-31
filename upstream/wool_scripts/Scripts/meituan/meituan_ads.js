@@ -9,7 +9,7 @@ let responseBody = $response.body;
 
 let obj = JSON.parse(responseBody);
 
-// https://ordercenter.meituan.com/ordercenter/user/showOrderDetail url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/meituan/meituan_ads.js
+// https://ordercenter.meituan.com/ordercenter/user/showOrderDetail url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/meituan/meituan_ads.js
 if (requestUrl.includes("/ordercenter/user/showOrderDetail")) {
   obj.data.partnerData.poiStatus = 0;
   console.log('设置poiStatus为0💕');

@@ -2,7 +2,7 @@
 
 应用名称：赵云与阿斗-小游戏
 脚本功能：辅助小工具
-boxjs订阅: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Script_X/ddm1023.boxjs.json
+boxjs订阅: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Script_X/ddm1023.boxjs.json
 下载地址：https://shm.to/zyyad
 更新日期：2026-07-11
 脚本作者：@ddm1023
@@ -12,8 +12,8 @@ boxjs订阅: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chx
 **************************************
 
 [rewrite_local]
-^https?:\/\/.*\.mihuangame\.com\/api\/v\d\/sys\/user\/data url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/zyyad.js
-^https?:\/\/.*\.mihuangame\.com\/(api\/v\d\/sys\/user|toutiaoGame\/ZhaoYunAndADou) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/zyyad.js
+^https?:\/\/.*\.mihuangame\.com\/api\/v\d\/sys\/user\/data url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/zyyad.js
+^https?:\/\/.*\.mihuangame\.com\/(api\/v\d\/sys\/user|toutiaoGame\/ZhaoYunAndADou) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/zyyad.js
 
 [mitm]
 hostname = *.mihuangame.com

@@ -16,7 +16,7 @@
 
 [Script]
 # 移除悬浮窗
-# http-response ^https:\/\/app\.TaoPiaoPiao\.com\/zz\/v2\/zzinfoshow\/getfeedflowinfo script-path = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KeLee/Resource/Script/TaoPiaoPiao/TaoPiaoPiao_remove_ads.js, requires-body = true, tag = 移除悬浮窗
+# http-response ^https:\/\/app\.TaoPiaoPiao\.com\/zz\/v2\/zzinfoshow\/getfeedflowinfo script-path = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KeLee/Resource/Script/TaoPiaoPiao/TaoPiaoPiao_remove_ads.js, requires-body = true, tag = 移除悬浮窗
 
 [Mitm]
 hostname = acs.m.taobao.com

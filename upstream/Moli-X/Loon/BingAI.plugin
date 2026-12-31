@@ -2,8 +2,8 @@
 #!desc = 将Safari浏览器伪装为Edge浏览器
 #!openUrl = 
 #!author = 莫离
-#!homepage = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/BingAI.plugin
-#!icon = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/BingAI.png
+#!homepage = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/BingAI.plugin
+#!icon = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/BingAI.png
 #!edit = https://github.com/Moli-X/Resources/edit/main/Loon/BingAI.plugin
 
 
@@ -28,7 +28,7 @@
 #^https:\/\/www\.bing\.com\/(search|new) header-add X-Forwarded-For 1.1.1.1
 
 [Script]
-http-request ^https:\/\/www\.bing\.com\/(search|new) script-path = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/BingAI.js, requires-body = false, tag = Bing AI
+http-request ^https:\/\/www\.bing\.com\/(search|new) script-path = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/BingAI.js, requires-body = false, tag = Bing AI
 
 [MITM]
 hostname = www.bing.com

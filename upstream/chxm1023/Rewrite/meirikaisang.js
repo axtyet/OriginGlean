@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-http:\/\/www\.edragongame\.com\/api\/resang_api_debug url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/meirikaisang.js
+http:\/\/www\.edragongame\.com\/api\/resang_api_debug url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/meirikaisang.js
 
 *************************************/
 

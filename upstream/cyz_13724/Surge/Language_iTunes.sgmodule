@@ -14,4 +14,4 @@
 [MITM]
 hostname = %APPEND% buy.itunes.apple.com
 [Script]
-语言类iTunes合集（此合集只包含learn xx with flashcards） = type=http-response, pattern=^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/Language_iTunes.js, requires-body=true, max-size=-1, timeout=60
+语言类iTunes合集（此合集只包含learn xx with flashcards） = type=http-response, pattern=^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/Language_iTunes.js, requires-body=true, max-size=-1, timeout=60

@@ -11,8 +11,8 @@
 m.gdoil.cn
 
 [Script]
-http-request ^https:\/\/m.gdoil.cn\/webapi\/usersign\/addusersign script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/gdoil/gdoil.cookie.js
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/gdoil/gdoil.js
+http-request ^https:\/\/m.gdoil.cn\/webapi\/usersign\/addusersign script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/gdoil/gdoil.cookie.js
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/gdoil/gdoil.js
 ```
 
 ## 配置 (QuanX)

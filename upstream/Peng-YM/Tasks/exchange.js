@@ -1,7 +1,7 @@
 /**
  * 监控汇率变化
  * @author: Peng-YM
- * 更新地址：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/exchange.js
+ * 更新地址：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/exchange.js
  * 配置方法：
  * 1. 设置基准货币，默认人民币(CNY)。
  * 2. 设置保留几位小数。

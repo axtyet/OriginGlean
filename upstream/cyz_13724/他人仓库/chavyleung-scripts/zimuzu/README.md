@@ -7,9 +7,9 @@
 *.rrys2020.com, ios.zmzapi.com
 
 [Script]
-http-request ^https?:\/\/(www\.)?rrys2020\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zimuzu/zimuzu.cookie.js
-http-request ^http:\/\/ios.zmzapi.com\/index.php.*a=(mobile_)?login script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zimuzu/zimuzu.cookie.js
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zimuzu/zimuzu.js
+http-request ^https?:\/\/(www\.)?rrys2020\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zimuzu/zimuzu.cookie.js
+http-request ^http:\/\/ios.zmzapi.com\/index.php.*a=(mobile_)?login script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zimuzu/zimuzu.cookie.js
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zimuzu/zimuzu.js
 ```
 
 ## 配置 (QuanX)

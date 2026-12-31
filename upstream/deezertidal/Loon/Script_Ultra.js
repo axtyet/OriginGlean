@@ -19,78 +19,78 @@ cron "3 4 * * *" script-path=https://raw.githubusercontent.com/zZPiglet/Task/mas
 cron "0 18 * * *" script-path=https://raw.githubusercontent.com/zZPiglet/Task/master/MovieCalendar/MovieCalendar.js, enable=false, tag=豆瓣电影日历
 cron "0 22 7 * * *" script-path=https://raw.githubusercontent.com/zZPiglet/Task/master/Alipay/Alipay.js, enable=false, tag=Alipay
 cron "7 4 * * *" script-path=https://raw.githubusercontent.com/zZPiglet/Task/master/umetrip/umetrip.js, enable=false, tag=航旅纵横
-cron "15 1 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js, enable=false, tag=京东
-cron "20 1 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js, enable=false, tag=爱奇艺
-cron "30 1 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js, enable=false, tag=吾爱破解
-cron "40 1 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js, enable=false, tag=哔哩哔哩漫画
-cron "0 0,1,2 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js, enable=false, tag=百度贴吧(客户端)
-cron "4 9 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js, enable=false, tag=快看漫画
-cron "5 3 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/jd/JD_BaiTiao.js, enable=false, tag=京东白条
-cron "10 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/tieba/tieba.js, enable=false, tag=百度签到(网页)
-cron "50 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10000/10000.js, enable=false, tag=电信营业厅
-cron "0 1 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/acfun/acfun.js, enable=false, tag=AcFun
-cron "11 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/apktw/apktw.js, enable=false, tag=APK.TW
-cron "12 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bilibili/bilibili.js, enable=false, tag=哔哩哔哩
-cron "31 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bilibili/bilibili.silver2coin.js, enable=false, tag=哔哩哔哩
-cron "41 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/dongqiudi/dongqiudi.js, enable=false, tag=懂球帝
-cron "51 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/feng/feng.js, enable=false, tag=威锋网
-cron "0 2 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/flyertea/flyertea.js, enable=false, tag=飞客茶馆
-cron "10 2 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasemusic/neteasemusic.js, enable=false, tag=网易云音乐
-cron "30 2 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasenews/neteasenews.js, enable=false, tag=网易新闻
-cron "40 2 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qunar/qunar.js, enable=false, tag=去哪儿
-cron "50 2 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/rrtv/rrtv.js, enable=false, tag=人人视频
-cron "0 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/sfexpress/sfexpress.js, enable=false, tag= 顺丰速运
-cron "10 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/smzdm/smzdm.js, enable=false, tag=什么值得买
-cron "20 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/v2ex/v2ex.js, enable=false, tag=V2EX
-cron "30 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/videoqq/videoqq.js, enable=false, tag=腾讯视频
-cron "40 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ximalaya/ximalaya.js, enable=false, tag=喜马拉雅
-cron "50 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/yanxuan/yanxuan.js, enable=false, tag=网易严选
-cron "0 4 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zimuzu/zimuzu.js, enable=false, tag=字幕组
-cron "12 4 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qqmusic/qqmusic.js, enable=false, tag=QQ音乐
-cron "12 4 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/csdn/csdn.js, enable=false, tag=CSDN
-cron "33 4 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/gdoil/gdoil.js, enable=false, tag=加油广东
-cron "40 4 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mgtv/mgtv.js, enable=false, tag=芒果TV
-cron "50 4 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mihoyo/mihoyo.js, enable=false, tag=米游社
-cron "0 5 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10010/10010.js, enable=false, tag=中国联通
-cron "10 5 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/maomicd/maomicd.js, enable=false, tag=猫咪音乐
-cron "20 5 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10086/10086.js, enable=false, tag=中国移动
-cron "30 5 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wmmeituan/wmmeituan.js, enable=false, tag= 美团外卖
-cron "40 5 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/meituan/meituan.js, enable=false, tag=美团
-cron "50 5 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/everphoto/everphoto.js, enable=false, tag=时光相册
-cron "0 6 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bcz/bcz.js, enable=false, tag=百词斩
-cron "10 6 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mcdd/mcdd.js, enable=false, tag=叮咚买菜
-cron "20 6 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/fenqile/fenqile.js, enable=false, tag=分期乐
-cron "30 6 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/fandeng/fandeng.js, enable=false, tag=樊登读书
-cron "40 6 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qmkg/qmkg.js, enable=false, tag=全民K歌
-cron "50 6 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/hycan/hycan.js, enable=false, tag=合创
-cron "0 7 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/nio/nio.js, enable=false, tag=蔚来
-cron "10 7 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/haidilao/hdl.js, enable=false, tag=海底捞
-cron "20 7 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wykl/wykl.js, enable=false, tag=网易考拉
-cron "30 7 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wps/wps.js, enable=false, tag=WPS
-cron "40 7 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qimao/qmnovel.js, enable=false, tag=七猫小说
-cron "50 7 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zxhc/zxhc.js, enable=false, tag=智行火车
-cron "0 8 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/suning/suning.js, enable=false, tag=苏宁易购
-cron "10 8 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zaker/zaker.js, enable=false, tag=Zaker
-cron "20 8 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bubei/bubei.js, enable=false, tag=不背单词
-cron "30 8 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/dbsj/dbsj.js, enable=false, tag=豆瓣时间
-cron "40 8 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/hellobike/hellobike.js, enable=false, tag=哈啰出行
-cron "50 8 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.js, enable=false, tag=掌上飞车
-cron "0 3 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/duokan/duokan.js, enable=false, tag=多看
-cron "3 3 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/noteyoudao/noteyoudao.js, enable=false, tag=有道云笔记
-cron "0 12 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/switcher/box.switcher.js, enable=false, tag=切换会话
-cron "12 3 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10086/10086.fee.js, enable=false, tag=中国移动-查话费
-cron "12 2 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wanda/wanda.js, enable=false, tag=万达电影
-cron "11 2 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/pagoda/pagoda.js, enable=false, tag=百果园
-cron "11 2 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ithome/ithome.js, enable=false, tag=IT之家
-cron "11 2 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/nfzm/nfzm.js, enable=false, tag=南方周末
-cron "0 0 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/nCov.js, enable=false, tag=疫情日报
-cron "8 0 * * *"  script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/zongheng.js, enable=false, tag=纵横小说
-cron "8 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/github.js, enable=false, tag=GitHub
-cron "8 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/steam.js, enable=false, tag=Steam价格监控
-cron "8 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/exchange.js, enable=false, tag=汇率监控
-cron "0 9 1 * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/psn.js, enable=false, tag=PSN会免
-cron "55 23 ? * THU" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/epic.js, enable=false, tag=EPIC
-cron "30 8-22 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/caiyun.js, enable=false, tag=彩云天气
+cron "15 1 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js, enable=false, tag=京东
+cron "20 1 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js, enable=false, tag=爱奇艺
+cron "30 1 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js, enable=false, tag=吾爱破解
+cron "40 1 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js, enable=false, tag=哔哩哔哩漫画
+cron "0 0,1,2 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js, enable=false, tag=百度贴吧(客户端)
+cron "4 9 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js, enable=false, tag=快看漫画
+cron "5 3 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/jd/JD_BaiTiao.js, enable=false, tag=京东白条
+cron "10 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/tieba/tieba.js, enable=false, tag=百度签到(网页)
+cron "50 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10000/10000.js, enable=false, tag=电信营业厅
+cron "0 1 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/acfun/acfun.js, enable=false, tag=AcFun
+cron "11 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/apktw/apktw.js, enable=false, tag=APK.TW
+cron "12 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bilibili/bilibili.js, enable=false, tag=哔哩哔哩
+cron "31 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bilibili/bilibili.silver2coin.js, enable=false, tag=哔哩哔哩
+cron "41 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/dongqiudi/dongqiudi.js, enable=false, tag=懂球帝
+cron "51 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/feng/feng.js, enable=false, tag=威锋网
+cron "0 2 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/flyertea/flyertea.js, enable=false, tag=飞客茶馆
+cron "10 2 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasemusic/neteasemusic.js, enable=false, tag=网易云音乐
+cron "30 2 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasenews/neteasenews.js, enable=false, tag=网易新闻
+cron "40 2 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qunar/qunar.js, enable=false, tag=去哪儿
+cron "50 2 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/rrtv/rrtv.js, enable=false, tag=人人视频
+cron "0 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/sfexpress/sfexpress.js, enable=false, tag= 顺丰速运
+cron "10 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/smzdm/smzdm.js, enable=false, tag=什么值得买
+cron "20 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/v2ex/v2ex.js, enable=false, tag=V2EX
+cron "30 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/videoqq/videoqq.js, enable=false, tag=腾讯视频
+cron "40 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ximalaya/ximalaya.js, enable=false, tag=喜马拉雅
+cron "50 3 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/yanxuan/yanxuan.js, enable=false, tag=网易严选
+cron "0 4 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zimuzu/zimuzu.js, enable=false, tag=字幕组
+cron "12 4 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qqmusic/qqmusic.js, enable=false, tag=QQ音乐
+cron "12 4 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/csdn/csdn.js, enable=false, tag=CSDN
+cron "33 4 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/gdoil/gdoil.js, enable=false, tag=加油广东
+cron "40 4 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mgtv/mgtv.js, enable=false, tag=芒果TV
+cron "50 4 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mihoyo/mihoyo.js, enable=false, tag=米游社
+cron "0 5 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10010/10010.js, enable=false, tag=中国联通
+cron "10 5 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/maomicd/maomicd.js, enable=false, tag=猫咪音乐
+cron "20 5 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10086/10086.js, enable=false, tag=中国移动
+cron "30 5 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wmmeituan/wmmeituan.js, enable=false, tag= 美团外卖
+cron "40 5 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/meituan/meituan.js, enable=false, tag=美团
+cron "50 5 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/everphoto/everphoto.js, enable=false, tag=时光相册
+cron "0 6 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bcz/bcz.js, enable=false, tag=百词斩
+cron "10 6 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mcdd/mcdd.js, enable=false, tag=叮咚买菜
+cron "20 6 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/fenqile/fenqile.js, enable=false, tag=分期乐
+cron "30 6 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/fandeng/fandeng.js, enable=false, tag=樊登读书
+cron "40 6 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qmkg/qmkg.js, enable=false, tag=全民K歌
+cron "50 6 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/hycan/hycan.js, enable=false, tag=合创
+cron "0 7 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/nio/nio.js, enable=false, tag=蔚来
+cron "10 7 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/haidilao/hdl.js, enable=false, tag=海底捞
+cron "20 7 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wykl/wykl.js, enable=false, tag=网易考拉
+cron "30 7 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wps/wps.js, enable=false, tag=WPS
+cron "40 7 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qimao/qmnovel.js, enable=false, tag=七猫小说
+cron "50 7 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zxhc/zxhc.js, enable=false, tag=智行火车
+cron "0 8 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/suning/suning.js, enable=false, tag=苏宁易购
+cron "10 8 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zaker/zaker.js, enable=false, tag=Zaker
+cron "20 8 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bubei/bubei.js, enable=false, tag=不背单词
+cron "30 8 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/dbsj/dbsj.js, enable=false, tag=豆瓣时间
+cron "40 8 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/hellobike/hellobike.js, enable=false, tag=哈啰出行
+cron "50 8 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.js, enable=false, tag=掌上飞车
+cron "0 3 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/duokan/duokan.js, enable=false, tag=多看
+cron "3 3 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/noteyoudao/noteyoudao.js, enable=false, tag=有道云笔记
+cron "0 12 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/switcher/box.switcher.js, enable=false, tag=切换会话
+cron "12 3 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10086/10086.fee.js, enable=false, tag=中国移动-查话费
+cron "12 2 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wanda/wanda.js, enable=false, tag=万达电影
+cron "11 2 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/pagoda/pagoda.js, enable=false, tag=百果园
+cron "11 2 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ithome/ithome.js, enable=false, tag=IT之家
+cron "11 2 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/nfzm/nfzm.js, enable=false, tag=南方周末
+cron "0 0 8 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/nCov.js, enable=false, tag=疫情日报
+cron "8 0 * * *"  script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/zongheng.js, enable=false, tag=纵横小说
+cron "8 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/github.js, enable=false, tag=GitHub
+cron "8 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/steam.js, enable=false, tag=Steam价格监控
+cron "8 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/exchange.js, enable=false, tag=汇率监控
+cron "0 9 1 * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/psn.js, enable=false, tag=PSN会免
+cron "55 23 ? * THU" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/epic.js, enable=false, tag=EPIC
+cron "30 8-22 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/caiyun.js, enable=false, tag=彩云天气
 cron "1 8,12,17 * * *" script-path=https://raw.githubusercontent.com/iepngs/Script/master/dingdong/index.js, enable=false, tag=叮咚农场
 cron "0 9 * * *" script-path=https://raw.githubusercontent.com/iepngs/Script/master/lxhealth/manual.js, enable=false, tag=lxhealth
 cron "0 9 * * *" script-path=https://raw.githubusercontent.com/iepngs/Script/master/studygolang/index.js, enable=false, tag=go 语言中文网
@@ -217,84 +217,84 @@ cron "0 0 0 * * *" script-path=https://raw.githubusercontent.com/ChuheGit/1/main
 cron "33 0,6-23/2 * * *" script-path=https://raw.githubusercontent.com/ChuheGit/1/main/Script/jd_scripts/jd_zoo.js, tag=618动物联萌
 cron "0-59/30 * * * *" script-path=https://raw.githubusercontent.com/ChuheGit/1/main/Script/jd_scripts/jd_zooCollect.js,tag=618动物联萌收集金币
 cron "15 17 * * *" script-path=https://raw.githubusercontent.com/ChuheGit/1/main/Script/jd_scripts/backUp/xmSports.js, tag=小米运动
-http-response ^https:\/\/spclient\.wg\.spotify\.com\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)$ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/spotify-proto.js, requires-body=true, binary-body-mode=true, timeout=10, tag=Spotify Premium
-http-request ^https?:\/\/api\.tidal\.com\/v1\/(pages\/album|(user|track|page)s\/(\d+)\/(state|subscription|lyrics|onboarding|playbackinfopostpaywall)) script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/TIDALHiFiPlusCrack.js, timeout=10, tag=Tidal HiFi
+http-response ^https:\/\/spclient\.wg\.spotify\.com\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)$ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/spotify-proto.js, requires-body=true, binary-body-mode=true, timeout=10, tag=Spotify Premium
+http-request ^https?:\/\/api\.tidal\.com\/v1\/(pages\/album|(user|track|page)s\/(\d+)\/(state|subscription|lyrics|onboarding|playbackinfopostpaywall)) script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/TIDALHiFiPlusCrack.js, timeout=10, tag=Tidal HiFi
 http-response ^https:\/\/account\.huami\.com\/v2\/client\/login script-path=https://raw.githubusercontent.com/ChuheGit/1/main/Script/jd_scripts/backUp/xmSports.js, requires-body=true, timeout=3600, tag=小米运动获取Token
 http-response ^https:\/\/draw\.jdfcloud\.com(\/mirror)?\/\/api\/user\/addUser\?code= script-path=https://raw.githubusercontent.com/ChuheGit/1/main/Script/jd_scripts/jd_joy_run.js, requires-body=true, timeout=10, tag=宠汪汪助力更新Token
 http-request ^https:\/\/draw\.jdfcloud\.com(\/mirror)?\/\/api\/user\/user\/detail\?openId= script-path=https://raw.githubusercontent.com/ChuheGit/1/main/Script/jd_scripts/jd_joy_run.js, timeout=3600, tag=宠汪汪助力获取Token
 http-request ^https:\/\/draw\.jdfcloud\.com\/\/common\/pet\/enterRoom\/h5\?invitePin=.*(&inviteSource=task_invite&shareSource=\w+&inviteTimeStamp=\d+&openId=\w+)?&reqSource=weapp|^https:\/\/draw\.jdfcloud\.com(\/mirror)?\/\/pet\/helpFriend\?friendPin script-path=https://raw.githubusercontent.com/ChuheGit/1/main/Script/jd_scripts/jd_joy_help.js, requires-body=true, timeout=3600, tag=宠汪汪强制为别人助力
 http-request https:\/\/me-api\.jd\.com\/user_new\/info\/GetJDUserInfoUnion script-path=https://raw.githubusercontent.com/ChuheGit/1/main/Script/jd_scripts/JD_extra_cookie.js, enable=false, tag=获取多账号京东Cookie
-http-request ^http:\/\/wx.10086.cn\/website\/taskCenter\/index\? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10086/10086.cookie.js, requires-body=true, tag=中国移动
-http-request ^http:\/\/wx.10086.cn\/website\/taskCenter\/sign\? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10086/10086.cookie.js, requires-body=true, tag=中国移动
-http-request ^https:\/\/clientaccess.10086.cn\/biz-orange\/LN\/uamrandcodelogin\/autoLogin script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10086/10086.fee.cookie.js, requires-body=true, tag=中国移动-查话费
-http-request ^https:\/\/clientaccess.10086.cn\/biz-orange\/BN\/realFeeQuery\/getRealFee script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10086/10086.fee.cookie.js, requires-body=true, tag=中国移动-查话费
-http-request ^https?:\/\/act.10010.com\/SigninApp\/signin\/querySigninActivity.htm script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10010/10010.cookie.js, tag=中国联通
-http-request ^https?:\/\/act.10010.com\/SigninApp(.*?)\/signin\/daySign script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10010/10010.cookie.js, tag=中国联通
-http-request ^https?:\/\/m.client.10010.com\/dailylottery\/static\/(textdl\/userLogin|active\/findActivityInfo) script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10010/10010.cookie.js, tag=中国联通
-http-request ^https?:\/\/tieba\.baidu\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/tieba/tieba.cookie.js, tag=百度签到(网页)
-http-request ^https:\/\/music.163.com\/weapi\/user\/level script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasemusic/neteasemusic.cookie.js, requires-body=true, tag=网易云音乐
-http-request ^https:\/\/www\.smzdm\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/smzdm/smzdm.cookie.js, tag=什么值得买
-http-request ^https:\/\/www\.v2ex\.com\/mission\/daily script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/v2ex/v2ex.cookie.js, tag=V2ex
-http-request ^https:\/\/(www|live)\.bilibili\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bilibili/bilibili.cookie.js, tag=哔哩哔哩
-http-request ^https:\/\/(www\.)?feng\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/feng/feng.cookie.js, tag=威锋论坛
-http-request ^https:\/\/access.video.qq.com\/user\/auth_refresh script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/videoqq/videoqq.cookie.js, tag=腾讯视频
-http-request ^https:\/\/api\-new\.app\.acfun\.cn\/rest\/app\/user\/personalInfo script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/acfun/acfun.cookie.js, tag=AcFun
-http-request ^https?:\/\/(www\.)?rrys2020\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zimuzu/zimuzu.cookie.js, tag=字幕组
-http-request ^http:\/\/ios.zmzapi.com\/index.php.*a=(mobile_)?login script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zimuzu/zimuzu.cookie.js, tag=字幕组
-http-request ^https?:\/\/.*\/mobile\-user\/homePage\/.* script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ximalaya/ximalaya.cookie.js,tag=喜马拉雅
-http-request ^https:\/\/api\.rr\.tv\/user\/profile script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/rrtv/rrtv.cookie.js, tag=人人视频
-http-request ^https:\/\/www\.flyertea\.com\/source\/plugin\/mobile\/mobile\.php\?module=getdata&.* script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/flyertea/flyertea.cookie.js, tag=飞客茶馆
-http-request ^https:\/\/sf-integral-sign-in.weixinjia.net\/app\/index script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js, tag=顺丰速运
-http-request ^https:\/\/mcs-mimp-web.sf-express.com\/mcs-mimp\/share\/(.*?)Redirect script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js, tag=顺丰速运
-http-request ^https:\/\/wapside.189.cn:9001\/api\/home\/homeInfo script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/10000/10000.cookie.js, requires-body=true, tag=中国电信
-http-request ^https:\/\/api\.dongqiudi\.com\/v2\/user\/is_login script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/dongqiudi/dongqiudi.cookie.js, tag=懂球帝
-http-request ^https:\/\/m\.you\.163\.com\/xhr\/points\/index\.json script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/yanxuan/yanxuan.cookie.js, tag=网易严选
-http-request ^https:\/\/apk\.tw\/?.? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/apktw/apktw.cookie.js, tag=APK.TW
-http-request ^https:\/\/user.qunar.com\/webapi\/member\/signIndexV2.htm script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qunar/qunar.cookie.js, tag=去哪儿
-http-request ^https:\/\/passport.csdn.net\/v2\/api\/app\/login\/checkAndRefreshToken script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/csdn/csdn.cookie.js, tag=CSDN
-http-request ^https:\/\/gw.csdn.net\/mini-app\/v2\/lucky_draw\/login\/sign_in\? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/csdn/csdn.cookie.js, tag=CSDN
-http-request ^https:\/\/credits.bz.mgtv.com\/user\/creditsTake script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mgtv/mgtv.cookie.js, tag=芒果tv
-http-request ^https:\/\/m.gdoil.cn\/webapi\/usersign\/addusersign script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/gdoil/gdoil.cookie.js, tag=加油广东
-http-request https:\/\/www.maomicd.com\/plugin.php\?id=k_misign:sign&operation=qiandao script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/maomicd/maomicd.cookie.js, tag=猫咪音乐
-http-request ^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/entry script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js, tag=美团外卖
-http-request ^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/doaction script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js, requires-body=true,  tag=美团外卖
-http-request ^https:\/\/(.*?)c\.m\.163\.com\/uc\/api\/sign\/v3\/commit script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/neteasenews/neteasenews.cookie.js, requires-body=true, tag=网易新闻
-http-request ^https:\/\/i.meituan.com\/evolve\/signin\/signpost\/ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/meituan/meituan.cookie.js, requires-body=true, tag=美团
-http-request ^https:\/\/api.everphoto.cn\/users\/self\/checkin\/v2 script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/everphoto/everphoto.cookie.js, tag=时光相册
-http-request ^https://group\.baicizhan\.com/group/rewards? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bcz/bcz.cookie.js, tag=百词斩
-http-request ^https:\/\/maicai.api.ddxq.mobi\/point\/home script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mcdd/mcdd.cookie.js, tag=叮咚买菜
-http-request ^https://pm\.m\.fenqile\.com/route0014/star/sign/sign.json script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/fenqile/fenqile.cookie.js, requires-body=true, tag=分期乐
-http-request ^https:\/\/pm\.m\.fenqile\.com/route0014\/app\/tab\/privilege\/convertTaskReward.json script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/fenqile/fenqile.cookie.js, requires-body=true,  tag=分期乐
-http-request ^https://api\.dushu\.io/CheckIn script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/fandeng/fandeng.cookie.js, requires-body=true, tag=樊登读书
-http-request ^https://node\.kg\.qq\.com/webapp/proxy? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qmkg/qmkg.cookie.js, requires-body=true, tag=全民K歌
-http-request ^https:\/\/app\.nio\.com\/api\/1\/app\/daily_checkin script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/nio/nio.cookie.js, tag=蔚来
-http-request ^https:\/\/wxprdapplet\.gac-nio\.com\/community\/userSignIn\/simpleAuth\/front\/.*\/sign$ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/hycan/hycan.cookie.js, tag=合创
-http-request ^https:\/\/activity-1\.m\.duiba\.com\.cn\/signactivity\/doSign$ requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/haidilao/hdl.js, tag=海底捞
-http-request ^https:\/\/m-bean\.kaola\.com/m/point/sign\.html script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wykl/wykl.cookie.js, requires-body=true, tag=网易考拉
-http-request ^https:\/\/zt.wps.cn\/2018\/docer_check_in\/api\/act_list script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wps/wps.cookie.js, tag=WPS
-http-request ^https:\/\/xiaoshuo\.qm989\.com script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/qimao/qmnovel.js, tag=七猫小说
-http-request ^https:\/\/passport.suning.com\/ids\/login$ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/suning/suning.cookie.js, requires-body=true, tag=苏宁易购
-http-request ^https:\/\/luckman.suning.com\/luck-web\/sign\/api\/clock_sign.do script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/suning/suning.cookie.js, tag=苏宁易购
-http-request ^https:\/\/sign.suning.com\/sign-web\/m\/promotion\/sign\/doSign.do script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/suning/suning.cookie.js, tag=苏宁易购
-http-request ^https:\/\/gameapi.suning.com\/sngame-web\/(api\/signin\/private\/customerSignOperation.do|gateway\/api\/queryPrize.do) script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/suning/suning.cookie.js, tag=苏宁易购
-http-request ^https:\/\/iphone\.myzaker\.com\/zaker\/sign_in\/\/api\/sign_in\.php script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zaker/zaker.js, tag=Zaker
-http-request ^https:\/\/sapi\.beingfine\.cn\/v3\/bb\/reward\/by-sign-in script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/bubei/bubei.js, tag=不背单词
-http-request ^https:\/\/frodo\.douban\.com\/api\/v2\/niffler\/check_in\/status script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/dbsj/dbsj.cookie.js, tag=豆瓣时间
-http-request ^https:\/\/gameapi\.hellobike\.com\/api script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/hellobike/hellobike.js, requires-body=true, tag=哈啰出行
-http-request ^https:\/\/mwegame\.qq\.com\/ams\/sign\/doSign\/month script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.js, tag=掌上飞车
-http-request ^https:\/\/www\.duokan\.com\/checkin\/v0\/status script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/duokan/duokan.cookie.js, requires-body=true, tag=多看
-http-request ^https:\/\/note.youdao.com\/yws\/mapi\/user\?method=checkin script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/noteyoudao/noteyoudao.cookie.js, requires-body=true, tag=有道云笔记
-http-request ^https:\/\/user-api-prd-mx\.wandafilm\.com script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wanda/wanda.cookie.js, tag=万达电影
-http-request ^https:\/\/wx-mini.pagoda.com.cn\/api\/v1\/wxmini\/signIn\/customer script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/pagoda/pagoda.cookie.js, tag=百果园
-http-request ^https:\/\/my\.ruanmei\.com\/api\/usersign\/getsigninfo? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ithome/ithome.cookie.js, tag=IT之家
-http-request ^http:\/\/api\.infzm\.com\/mobile\/pumpkin_task\/complete? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/nfzm/nfzm.cookie.js ,tag=南方周末
-http-request ^https:\/\/m\.ctrip\.com/restapi/soa2/14593/json/attendanceDay? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zxhc/zxhc.cookie.js, tag=智行火车票
-http-request ^https:\/\/(api\.m|me-api|ms\.jr)\.jd\.com\/(client\.action\?functionId=signBean|user_new\/info\/GetJDUserInfoUnion\?|gw\/generic\/hy\/h5\/m\/appSign\?) tag=获取京东Cookie, requires-body=true, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
-http-request ^https?:\/\/iface(\d)?\.iqiyi\.com\/ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js, tag=爱奇艺
-http-request https:\/\/www\.52pojie\.cn\/home\.php\? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js, tag=吾爱破解
-http-request ^https:\/\/passport\.biligame\.com\/api\/login\/sso.+?version%22%3A%22(3|4|5) script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js, tag=哔哩哔哩漫画
-http-request https?:\/\/(c\.tieba\.baidu\.com|180\.97\.\d+\.\d+)\/c\/s\/login script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js, tag=百度贴吧(客户端)
-http-request ^https:\/\/api\.kkmh\.com\/v\d\/passport\/user script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js, tag=快看漫画
+http-request ^http:\/\/wx.10086.cn\/website\/taskCenter\/index\? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10086/10086.cookie.js, requires-body=true, tag=中国移动
+http-request ^http:\/\/wx.10086.cn\/website\/taskCenter\/sign\? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10086/10086.cookie.js, requires-body=true, tag=中国移动
+http-request ^https:\/\/clientaccess.10086.cn\/biz-orange\/LN\/uamrandcodelogin\/autoLogin script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10086/10086.fee.cookie.js, requires-body=true, tag=中国移动-查话费
+http-request ^https:\/\/clientaccess.10086.cn\/biz-orange\/BN\/realFeeQuery\/getRealFee script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10086/10086.fee.cookie.js, requires-body=true, tag=中国移动-查话费
+http-request ^https?:\/\/act.10010.com\/SigninApp\/signin\/querySigninActivity.htm script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10010/10010.cookie.js, tag=中国联通
+http-request ^https?:\/\/act.10010.com\/SigninApp(.*?)\/signin\/daySign script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10010/10010.cookie.js, tag=中国联通
+http-request ^https?:\/\/m.client.10010.com\/dailylottery\/static\/(textdl\/userLogin|active\/findActivityInfo) script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10010/10010.cookie.js, tag=中国联通
+http-request ^https?:\/\/tieba\.baidu\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/tieba/tieba.cookie.js, tag=百度签到(网页)
+http-request ^https:\/\/music.163.com\/weapi\/user\/level script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasemusic/neteasemusic.cookie.js, requires-body=true, tag=网易云音乐
+http-request ^https:\/\/www\.smzdm\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/smzdm/smzdm.cookie.js, tag=什么值得买
+http-request ^https:\/\/www\.v2ex\.com\/mission\/daily script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/v2ex/v2ex.cookie.js, tag=V2ex
+http-request ^https:\/\/(www|live)\.bilibili\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bilibili/bilibili.cookie.js, tag=哔哩哔哩
+http-request ^https:\/\/(www\.)?feng\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/feng/feng.cookie.js, tag=威锋论坛
+http-request ^https:\/\/access.video.qq.com\/user\/auth_refresh script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/videoqq/videoqq.cookie.js, tag=腾讯视频
+http-request ^https:\/\/api\-new\.app\.acfun\.cn\/rest\/app\/user\/personalInfo script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/acfun/acfun.cookie.js, tag=AcFun
+http-request ^https?:\/\/(www\.)?rrys2020\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zimuzu/zimuzu.cookie.js, tag=字幕组
+http-request ^http:\/\/ios.zmzapi.com\/index.php.*a=(mobile_)?login script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zimuzu/zimuzu.cookie.js, tag=字幕组
+http-request ^https?:\/\/.*\/mobile\-user\/homePage\/.* script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ximalaya/ximalaya.cookie.js,tag=喜马拉雅
+http-request ^https:\/\/api\.rr\.tv\/user\/profile script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/rrtv/rrtv.cookie.js, tag=人人视频
+http-request ^https:\/\/www\.flyertea\.com\/source\/plugin\/mobile\/mobile\.php\?module=getdata&.* script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/flyertea/flyertea.cookie.js, tag=飞客茶馆
+http-request ^https:\/\/sf-integral-sign-in.weixinjia.net\/app\/index script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js, tag=顺丰速运
+http-request ^https:\/\/mcs-mimp-web.sf-express.com\/mcs-mimp\/share\/(.*?)Redirect script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/sfexpress/sfexpress.cookie.js, tag=顺丰速运
+http-request ^https:\/\/wapside.189.cn:9001\/api\/home\/homeInfo script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/10000/10000.cookie.js, requires-body=true, tag=中国电信
+http-request ^https:\/\/api\.dongqiudi\.com\/v2\/user\/is_login script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/dongqiudi/dongqiudi.cookie.js, tag=懂球帝
+http-request ^https:\/\/m\.you\.163\.com\/xhr\/points\/index\.json script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/yanxuan/yanxuan.cookie.js, tag=网易严选
+http-request ^https:\/\/apk\.tw\/?.? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/apktw/apktw.cookie.js, tag=APK.TW
+http-request ^https:\/\/user.qunar.com\/webapi\/member\/signIndexV2.htm script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qunar/qunar.cookie.js, tag=去哪儿
+http-request ^https:\/\/passport.csdn.net\/v2\/api\/app\/login\/checkAndRefreshToken script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/csdn/csdn.cookie.js, tag=CSDN
+http-request ^https:\/\/gw.csdn.net\/mini-app\/v2\/lucky_draw\/login\/sign_in\? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/csdn/csdn.cookie.js, tag=CSDN
+http-request ^https:\/\/credits.bz.mgtv.com\/user\/creditsTake script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mgtv/mgtv.cookie.js, tag=芒果tv
+http-request ^https:\/\/m.gdoil.cn\/webapi\/usersign\/addusersign script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/gdoil/gdoil.cookie.js, tag=加油广东
+http-request https:\/\/www.maomicd.com\/plugin.php\?id=k_misign:sign&operation=qiandao script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/maomicd/maomicd.cookie.js, tag=猫咪音乐
+http-request ^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/entry script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js, tag=美团外卖
+http-request ^https:\/\/promotion.waimai.meituan.com\/playcenter\/signIn\/doaction script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wmmeituan/wmmeituan.cookie.js, requires-body=true,  tag=美团外卖
+http-request ^https:\/\/(.*?)c\.m\.163\.com\/uc\/api\/sign\/v3\/commit script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/neteasenews/neteasenews.cookie.js, requires-body=true, tag=网易新闻
+http-request ^https:\/\/i.meituan.com\/evolve\/signin\/signpost\/ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/meituan/meituan.cookie.js, requires-body=true, tag=美团
+http-request ^https:\/\/api.everphoto.cn\/users\/self\/checkin\/v2 script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/everphoto/everphoto.cookie.js, tag=时光相册
+http-request ^https://group\.baicizhan\.com/group/rewards? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bcz/bcz.cookie.js, tag=百词斩
+http-request ^https:\/\/maicai.api.ddxq.mobi\/point\/home script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mcdd/mcdd.cookie.js, tag=叮咚买菜
+http-request ^https://pm\.m\.fenqile\.com/route0014/star/sign/sign.json script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/fenqile/fenqile.cookie.js, requires-body=true, tag=分期乐
+http-request ^https:\/\/pm\.m\.fenqile\.com/route0014\/app\/tab\/privilege\/convertTaskReward.json script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/fenqile/fenqile.cookie.js, requires-body=true,  tag=分期乐
+http-request ^https://api\.dushu\.io/CheckIn script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/fandeng/fandeng.cookie.js, requires-body=true, tag=樊登读书
+http-request ^https://node\.kg\.qq\.com/webapp/proxy? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qmkg/qmkg.cookie.js, requires-body=true, tag=全民K歌
+http-request ^https:\/\/app\.nio\.com\/api\/1\/app\/daily_checkin script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/nio/nio.cookie.js, tag=蔚来
+http-request ^https:\/\/wxprdapplet\.gac-nio\.com\/community\/userSignIn\/simpleAuth\/front\/.*\/sign$ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/hycan/hycan.cookie.js, tag=合创
+http-request ^https:\/\/activity-1\.m\.duiba\.com\.cn\/signactivity\/doSign$ requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/haidilao/hdl.js, tag=海底捞
+http-request ^https:\/\/m-bean\.kaola\.com/m/point/sign\.html script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wykl/wykl.cookie.js, requires-body=true, tag=网易考拉
+http-request ^https:\/\/zt.wps.cn\/2018\/docer_check_in\/api\/act_list script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wps/wps.cookie.js, tag=WPS
+http-request ^https:\/\/xiaoshuo\.qm989\.com script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/qimao/qmnovel.js, tag=七猫小说
+http-request ^https:\/\/passport.suning.com\/ids\/login$ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/suning/suning.cookie.js, requires-body=true, tag=苏宁易购
+http-request ^https:\/\/luckman.suning.com\/luck-web\/sign\/api\/clock_sign.do script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/suning/suning.cookie.js, tag=苏宁易购
+http-request ^https:\/\/sign.suning.com\/sign-web\/m\/promotion\/sign\/doSign.do script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/suning/suning.cookie.js, tag=苏宁易购
+http-request ^https:\/\/gameapi.suning.com\/sngame-web\/(api\/signin\/private\/customerSignOperation.do|gateway\/api\/queryPrize.do) script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/suning/suning.cookie.js, tag=苏宁易购
+http-request ^https:\/\/iphone\.myzaker\.com\/zaker\/sign_in\/\/api\/sign_in\.php script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zaker/zaker.js, tag=Zaker
+http-request ^https:\/\/sapi\.beingfine\.cn\/v3\/bb\/reward\/by-sign-in script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/bubei/bubei.js, tag=不背单词
+http-request ^https:\/\/frodo\.douban\.com\/api\/v2\/niffler\/check_in\/status script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/dbsj/dbsj.cookie.js, tag=豆瓣时间
+http-request ^https:\/\/gameapi\.hellobike\.com\/api script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/hellobike/hellobike.js, requires-body=true, tag=哈啰出行
+http-request ^https:\/\/mwegame\.qq\.com\/ams\/sign\/doSign\/month script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.js, tag=掌上飞车
+http-request ^https:\/\/www\.duokan\.com\/checkin\/v0\/status script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/duokan/duokan.cookie.js, requires-body=true, tag=多看
+http-request ^https:\/\/note.youdao.com\/yws\/mapi\/user\?method=checkin script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/noteyoudao/noteyoudao.cookie.js, requires-body=true, tag=有道云笔记
+http-request ^https:\/\/user-api-prd-mx\.wandafilm\.com script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wanda/wanda.cookie.js, tag=万达电影
+http-request ^https:\/\/wx-mini.pagoda.com.cn\/api\/v1\/wxmini\/signIn\/customer script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/pagoda/pagoda.cookie.js, tag=百果园
+http-request ^https:\/\/my\.ruanmei\.com\/api\/usersign\/getsigninfo? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ithome/ithome.cookie.js, tag=IT之家
+http-request ^http:\/\/api\.infzm\.com\/mobile\/pumpkin_task\/complete? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/nfzm/nfzm.cookie.js ,tag=南方周末
+http-request ^https:\/\/m\.ctrip\.com/restapi/soa2/14593/json/attendanceDay? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zxhc/zxhc.cookie.js, tag=智行火车票
+http-request ^https:\/\/(api\.m|me-api|ms\.jr)\.jd\.com\/(client\.action\?functionId=signBean|user_new\/info\/GetJDUserInfoUnion\?|gw\/generic\/hy\/h5\/m\/appSign\?) tag=获取京东Cookie, requires-body=true, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/JD-DailyBonus/JD_DailyBonus.js
+http-request ^https?:\/\/iface(\d)?\.iqiyi\.com\/ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/iQIYI-DailyBonus/iQIYI.js, tag=爱奇艺
+http-request https:\/\/www\.52pojie\.cn\/home\.php\? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/52pojie-DailyBonus/52pojie.js, tag=吾爱破解
+http-request ^https:\/\/passport\.biligame\.com\/api\/login\/sso.+?version%22%3A%22(3|4|5) script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Bilibili-DailyBonus/Manga.js, tag=哔哩哔哩漫画
+http-request https?:\/\/(c\.tieba\.baidu\.com|180\.97\.\d+\.\d+)\/c\/s\/login script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/BDTieBa-DailyBonus/TieBa.js, tag=百度贴吧(客户端)
+http-request ^https:\/\/api\.kkmh\.com\/v\d\/passport\/user script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/KuaiKan-DailyBonus/KKMH.js, tag=快看漫画
 http-request https:\/\/h5\.youzan\.com\/wscump\/checkin\/checkin, script-path=https://raw.githubusercontent.com/evilbutcher/Quantumult_X/master/check_in/funboat/funboat.js, tag=Funboat获取签到Cookie
 http-request https:\/\/h5\.youzan\.com\/wscuser\/membercenter\/stats, script-path=https://raw.githubusercontent.com/evilbutcher/Quantumult_X/master/check_in/funboat/funboat.js,  tag=Funboat获取积分Cookie
 http-request https:\/\/glados\.rocks\/api\/user\/status, script-path=https://raw.githubusercontent.com/evilbutcher/Quantumult_X/master/check_in/glados/glados.js, tag=GLaDOS获取Cookie
@@ -305,7 +305,7 @@ http-request ^https:\/\/mall\.oclean\.com\/API\/VshopProcess\.ashx\?action=TaskH
 http-request ^https:\/\/m\.weibo\.cn\/feed\/ script-path=https://raw.githubusercontent.com/zZPiglet/Task/master/Weibo/Weibo.js, tag=微博通知
 http-request ^https:\/\/frodo\.douban\.com\/api\/v\d\/calendar\/today script-path=https://raw.githubusercontent.com/zZPiglet/Task/master/MovieCalendar/MovieCalendar.js, tag=豆瓣电影日历
 http-request ^https:\/\/cloud\.umetrip\.com\/gateway\/api\/web\/rest\/polite\/app\/sign\/signpageinitdata script-path=https://raw.githubusercontent.com/zZPiglet/Task/master/umetrip/umetrip.js, tag=航旅纵横
-http-request https://weather-data.apple.com script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/caiyun.js, tag=彩云天气
+http-request https://weather-data.apple.com script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/caiyun.js, tag=彩云天气
 http-response https?:\/\/app.*\.jegotrip\.com\.cn\/.*getUser\? script-path=https://ooxx.be/js/jegotrip.js, requires-body=true, tag=无忧行
 http-response https?:\/\/task\.jegotrip\.com\.cn\:8080\/app\/tasks\?userid script-path=https://ooxx.be/js/jegotrip.js, requires-body=true,  tag=无忧行
 http-request https?:\/\/api\.umer\.com\.cn\/.*getCurrentUmerSign script-path=https://ooxx.be/js/umer.js, tag=优麦医生
@@ -397,7 +397,7 @@ http-response ^https?://trade-acs\.m\.taobao\.com/gw/mtop\.taobao\.detail\.getde
 http-response ^https?://api\.m\.jd\.com/client\.action\?functionId=(wareBusiness|serverConfig|basicConfig) requires-body=1,script-path=https://service.2ti.st/QuanX/Script/jd_tb_price/main.js, tag=比价
 http-response ^https?://(sdk|wb)app\.uve\.weibo\.com(/interface/sdk/sdkad.php|/wbapplua/wbpullad.lua) requires-body=1,script-path=https://raw.githubusercontent.com/yichahucha/surge/master/wb_launch.js, tag=微博去广告
 http-response ^https?://m?api\.weibo\.c(n|om)/2/(statuses/(unread|extend|positives/get|(friends|video)(/|_)(mix)?timeline)|stories/(video_stream|home_list)|(groups|fangle)/timeline|profile/statuses|comments/build_comments|photo/recommend_list|service/picfeed|searchall|cardlist|page|!/photos/pic_recommend_status|video/tiny_stream_video_list|photo/info) requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/yichahucha/surge/master/wb_ad.js, tag=微博去广告
-http-response ^https?:\/\/mp\.weixin\.qq\.com\/mp\/getappmsgad requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/File/Wechat.js, tag=微信公众号去广告
+http-response ^https?:\/\/mp\.weixin\.qq\.com\/mp\/getappmsgad requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/File/Wechat.js, tag=微信公众号去广告
 http-response ^http:\/\/duoting\.tatatimes\.com\/tataeraapi\/api\.s\ script-path=https://raw.githubusercontent.com/deezertidal/private/master/js-backup/Crack/englishread.js,requiers-body=true,tag=英语阅读
 http-response https://cm.szsszykj.com/interface/GetVip.php requires-body=1,script-path=https://raw.githubusercontent.com/deezertidal/private/master/js-backup/Crack/qzz.js,tag=趣制作
 http-response ^https:\/\/api\.flexibits\.com\/(v1\/auth\/device|v1\/account\/details) requires-body=1,script-path=https://raw.githubusercontent.com/deezertidal/private/master/js-backup/Crack/fantastical.js,tag=Fantastical
@@ -432,32 +432,32 @@ http-response https://api.revenuecat.com/v1/receipts script-path=https://raw.git
 http-response ^https?://.*\.snssdk\.com/bds/(feed/stream|comment/cell_reply|cell/cell_comment|cell/detail|ward/list|user/favorite|user/cell_coment|user/cell_userfeed|user/publish_list) requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/Liquor030/Sub_Ruleset/master/Script/Super.js, tag=皮皮虾去水印广告
 http-response http:\/\/www\.google\..* requires-body=1, script-path=https://raw.githubusercontent.com/langkhach270389/Quantumult-X-LK/master/Scripts/langkhach/endlessgoogle.js, tag=endlessgoogle
 http-request ^https?:\/\/testflight\.apple\.com\/v\d\/accounts\/.+?\/install$ requires-body=1,max-size=0,script-path=https://gist.githubusercontent.com/NobyDa/9be418b93afc5e9c8a8f4d28ae403cf2/raw/TF_Download.js, tag=TF区域限制解除
-http-response https:\/\/pan\.baidu\.com\/rest\/2\.0\/membership\/user requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/BaiduCloud.js, tag=百度云加速
-http-response ^https?:\/\/.+\.(my10api|(.*91.*))\.(com|tips|app|xyz)(:\d{2,5})?\/api.php$ requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/File/91.js, tag=91短视频
-http-response ^https?:\/\/.*\.(lago|fuli|xiang(jiao|xiang))apps\.com\/(ucp\/index|getGlobalData|.+\/reqplay\/) requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/File/xjsp.js, tag=香蕉视频
-http-response ^https?:\/\/vip1\.kuwo\.cn\/(vip\/v2\/user\/vip|vip\/spi/mservice) requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/Kuwo.js, tag=酷我音乐,enable=false
-http-response ^https?:\/\/account\.wps\.cn\/api\/users requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/Wps.js, tag=WPS
-http-response ^https:\/\/viva\.v21xy\.com\/api\/rest\/u\/vip requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/vivavideo.js, tag=小影
-http-response ^https?:\/\/api.bjxkhc.com\/index\.php\/app\/ios\/(vod\/show|(user|vod|topic|type)\/index) requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/File/aimeiju.js, tag=爱美剧
-http-response ^https?:\/\/api\.vnision\.com\/v1\/(users\/|banners) requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/File/dapian.js, tag=大片-视频编辑器
-http-response https:\/\/api\.(picsart|meiease)\.c(n|om)\/users\/show\/me\.json requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/PicsArt.js, tag=PicsArt美易
-http-response https:\/\/(api|api-cs)\.intsig\.net\/purchase\/cs\/query_property\? requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/CamScanner.js, tag=扫描全能王
-http-response ^https://getuserinfo-globalapi.zymk.cn/app_api/v5/(getuserinfo|coin_account|getuserinfo_ticket|getcomicinfo)/ requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/File/Zymh.js, tag=知音漫客
-http-response https:\/\/api\.vuevideo\.net\/api\/v1\/(users\/.+\/profile|subtitle\/prepare) requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/VUE.js, tag=vue
+http-response https:\/\/pan\.baidu\.com\/rest\/2\.0\/membership\/user requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/BaiduCloud.js, tag=百度云加速
+http-response ^https?:\/\/.+\.(my10api|(.*91.*))\.(com|tips|app|xyz)(:\d{2,5})?\/api.php$ requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/File/91.js, tag=91短视频
+http-response ^https?:\/\/.*\.(lago|fuli|xiang(jiao|xiang))apps\.com\/(ucp\/index|getGlobalData|.+\/reqplay\/) requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/File/xjsp.js, tag=香蕉视频
+http-response ^https?:\/\/vip1\.kuwo\.cn\/(vip\/v2\/user\/vip|vip\/spi/mservice) requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/Kuwo.js, tag=酷我音乐,enable=false
+http-response ^https?:\/\/account\.wps\.cn\/api\/users requires-body=1,max-size=-1,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/Wps.js, tag=WPS
+http-response ^https:\/\/viva\.v21xy\.com\/api\/rest\/u\/vip requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/vivavideo.js, tag=小影
+http-response ^https?:\/\/api.bjxkhc.com\/index\.php\/app\/ios\/(vod\/show|(user|vod|topic|type)\/index) requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/File/aimeiju.js, tag=爱美剧
+http-response ^https?:\/\/api\.vnision\.com\/v1\/(users\/|banners) requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/File/dapian.js, tag=大片-视频编辑器
+http-response https:\/\/api\.(picsart|meiease)\.c(n|om)\/users\/show\/me\.json requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/PicsArt.js, tag=PicsArt美易
+http-response https:\/\/(api|api-cs)\.intsig\.net\/purchase\/cs\/query_property\? requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/CamScanner.js, tag=扫描全能王
+http-response ^https://getuserinfo-globalapi.zymk.cn/app_api/v5/(getuserinfo|coin_account|getuserinfo_ticket|getcomicinfo)/ requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/File/Zymh.js, tag=知音漫客
+http-response https:\/\/api\.vuevideo\.net\/api\/v1\/(users\/.+\/profile|subtitle\/prepare) requires-body=1, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/VUE.js, tag=vue
 http-response ^https?:\/\/weixin110\.qq\.com\/cgi-bin\/mmspamsupport-bin\/newredirectconfirmcgi script-path=https://raw.githubusercontent.com/HotKids/Rules/master/Script/weixin110.js,requires-body=1, tag=微信 App 内被屏蔽链接快捷跳转
 http-response https:\/\/api\.ithome\.com\/json\/newslist\/news script-path=https://raw.githubusercontent.com/toulanboy/scripts/master/ithome_ad/ithome_ad.js,requires-body=true, tag=ithome_ad
 http-response https:\/\/.*\..*\.com\/(ssp-svr\/ssp\/list3|ucp/index|getGlobalData) requires-body=1,script-path= https://raw.githubusercontent.com/photonmang/quantumultX/master/xxys.js, tag=小小影视 旧版本去广告
-http-request ^https?:\/\/nomo\.dafork\.com\/api\/.+ requires-body=0,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/NoMoCamProCrack.js,tag=NoMoCam
+http-request ^https?:\/\/nomo\.dafork\.com\/api\/.+ requires-body=0,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/NoMoCamProCrack.js,tag=NoMoCam
 http-response https://ars.alar.my/api/v2/user/sync script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/alarmy.js,requires-body=1,max-size=0,tag=Alarmy使命闹钟
-http-request https:\/\/((weather-data\.apple)|(api.weather))\.com script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/caiyun.js,tag=彩云天气
+http-request https:\/\/((weather-data\.apple)|(api.weather))\.com script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/caiyun.js,tag=彩云天气
 http-response https://api.revenuecat.com/v1/(receipts|subscribers)/* script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/colorwidget.js,requires-body=1,max-size=0,tag=Color桌面小组件
-http-response https:\/\/origin-prod-phoenix\.jibjab\.com\/v1\/user requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/jibjab.js,tag=JibJab
+http-response https:\/\/origin-prod-phoenix\.jibjab\.com\/v1\/user requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/jibjab.js,tag=JibJab
 http-response ^http://(.+).(lrts|kuwo).(me|cn)(/v2/api/user/info|/a.p|/vip/v2/user/vip) requires-body=true,script-path=https://raw.githubusercontent.com/nameking77/Qx/main/rewrite/kwyy.js,tag=酷我音乐数字专辑解锁
 http-request ^https?:\/\/musicpay\.kuwo\.cn\/music\.pay\?.+$ script-path=https://raw.githubusercontent.com/nameking77/Qx/main/rewrite/kwyyxz.js,tag=酷我音乐数字专辑解锁
 http-response ^http://vip1.kuwo.cn/vip/enc/user/vip.+$ requires-body=true,script-path=https://raw.githubusercontent.com/nameking77/Qx/main/rewrite/kwyy.js,tag=酷我音乐数字专辑解锁
 http-response ^https?:\/\/musicpay\.kuwo\.cn\/music\.pay\?newver.+$ requires-body=true,script-path=https://raw.githubusercontent.com/nameking77/Qx/main/rewrite/kwyyszzj.js,tag=酷我音乐数字专辑解锁
-http-response https?:\/\/bmall\.camera360\.com\/api\/mix\/recovery requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/MIX.js,tag=mix相机
-http-response ^https:\/\/api\.polaxiong\.com\/v1\/payments\/appleiap\/receipts\/confirmation requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/JS/Polarr.js,tag=Polarr
+http-response https?:\/\/bmall\.camera360\.com\/api\/mix\/recovery requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/MIX.js,tag=mix相机
+http-response ^https:\/\/api\.polaxiong\.com\/v1\/payments\/appleiap\/receipts\/confirmation requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/JS/Polarr.js,tag=Polarr
 http-response https://api-mobile.soundcloud.com/configuration/ios script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/soundcloud.js,requires-body=1,max-size=0,tag=SoundCloud Go+
 http-response https://api.alohaprofile.com/v1/profile_info script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/aloha.js,requires-body=1,max-size=0,tag=AlohaVPN浏览器
 http-response https://buy.itunes.apple.com/verifyReceipt script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/bazaart.js,requires-body=1,max-size=0,tag=bazaart会员解锁

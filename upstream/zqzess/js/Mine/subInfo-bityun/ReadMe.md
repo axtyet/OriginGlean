@@ -14,7 +14,7 @@ Surge 4.2.0+ 脚本配置:
 
 ```
 [Script]
-机场订阅信息 = type=cron,cronexp=2 9 * * *,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/subInfo-bityun/subInfoForBY.js,script-update-interval=0
+机场订阅信息 = type=cron,cronexp=2 9 * * *,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/subInfo-bityun/subInfoForBY.js,script-update-interval=0
 ```
 
 ************************

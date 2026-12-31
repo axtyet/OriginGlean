@@ -69,7 +69,7 @@
   const TAB_ARG = (ARGS.tabbar == null || /^\s*(?:自动|auto)?\s*$/i.test(ARGS.tabbar)) ? (IS_OLD_APP ? "首页+会员+我的" : "好片") : String(ARGS.tabbar);
   const TAB_HAOPIAN = /好片/.test(TAB_ARG);
   const HAOPIAN_TYPE = 18;
-  const HAOPIAN_ICON = "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Hey-sayiwanna/TencentVideo/icons/haopian_";
+  const HAOPIAN_ICON = "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Hey-sayiwanna/TencentVideo/icons/haopian_";
   function pickTabs() {
     if (TAB_HAOPIAN) return null; // 「好片」不是「留哪几格」，别误开精简模式那一套
     const v = TAB_ARG;

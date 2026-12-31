@@ -5,7 +5,7 @@
 @ios151,可搭配Remini 
 说明：因为获取的图片不是高清 所以搭配Remini高清复原还是蛮不错的
 下载地址：Remini  https://t.cn/AiE8fHDr 
-Remini的脚本：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/bending.js
+Remini的脚本：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/bending.js
 if：
 获取的图片地址为：https://cdn-h.gongfudou.com/a2p/2023/8/29/ac245a40-5e8c-11ee-885b-31361ee24ee0-1.jpg
 那么这是第一张图片 你可以看第一张图片里面 页数说明 1/5 

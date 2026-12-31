@@ -12,7 +12,7 @@ For Quantumult-X / [task-local]
 const BASE_URL = 'https://www.netflix.com/title/'
 
 const FILM_ID = 81280792
-const link = { "media-url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/img/southpark/7.png" } 
+const link = { "media-url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/img/southpark/7.png" } 
 const policy_name = "Netflix" //填入你的 netflix 策略组名
 
 const arrow = "➟"

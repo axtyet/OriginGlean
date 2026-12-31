@@ -11,8 +11,8 @@
 www.flyert.com
 
 [Script]
-http-request ^https:\/\/www\.flyert\.com\/source\/plugin\/mobile\/mobile\.php\?module=getdata&.* script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/flyertea/flyertea.cookie.js
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/flyertea/flyertea.js
+http-request ^https:\/\/www\.flyert\.com\/source\/plugin\/mobile\/mobile\.php\?module=getdata&.* script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/flyertea/flyertea.cookie.js
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/flyertea/flyertea.js
 ```
 
 ## 配置 (QuanX)

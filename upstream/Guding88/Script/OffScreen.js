@@ -3,7 +3,7 @@
 OffScreen：https://apps.apple.com/app/id1474340105
 
 [rewrite_local]
-^https?:\/\/api\.revenuecat\.com\/v1\/(subscribers\/[^\/]+$|receipts$) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Guding88/Script/OffScreen.js
+^https?:\/\/api\.revenuecat\.com\/v1\/(subscribers\/[^\/]+$|receipts$) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Guding88/Script/OffScreen.js
 
 [MITM]
 hostname = api.revenuecat.com

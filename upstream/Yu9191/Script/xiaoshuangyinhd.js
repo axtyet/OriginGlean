@@ -7,9 +7,9 @@
 
 ******************************************
 
-https://h5.pornfm.+/webapi/(book/(info|chapterList)|user/info) url script-response-body  https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/xiaoshuangyinbody.js
+https://h5.pornfm.+/webapi/(book/(info|chapterList)|user/info) url script-response-body  https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/xiaoshuangyinbody.js
 
-https://h5.pornfm.+/webapi/book/chapterInfo url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/xiaoshuangyinhd.js
+https://h5.pornfm.+/webapi/book/chapterInfo url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/xiaoshuangyinhd.js
 
 hostname = h5.pornfm*
 ******************************************/

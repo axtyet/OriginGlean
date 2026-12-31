@@ -37,7 +37,7 @@ Surge模块需要在地址末尾加上sg
 
 **nore=** 为IP规则开启不解析域名（即no-resolve参数，仅需传入nore=）
 
-示例 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/filter/fenliu.listr_parser.list?x=baidu+jd&nore=
+示例 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/filter/fenliu.listr_parser.list?x=baidu+jd&nore=
 
 ## 关于需要开启binary-mode的脚本说明
 因为Quantumult X重写中对此类脚本没有特殊标记，仅能靠脚本名判断。如Maasea的YouTube去广告脚本没有以proto.js结尾，故转换后不会正确识别并开启，surge的可以正确识别并开启。

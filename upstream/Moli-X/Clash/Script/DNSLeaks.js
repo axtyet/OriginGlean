@@ -10,7 +10,7 @@ function main(config) {
     interval: 86400,
     behavior: "domain",
     format: "text",
-    url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Filter/DNSLeaks.list"
+    url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Filter/DNSLeaks.list"
   };
   config['rule-providers']['DNSLeaks'] = newProvider;
 

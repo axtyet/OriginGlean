@@ -74,20 +74,20 @@
 ## 安装链接
 ### 正式版
 * Loon:
-  * 🆕点击一键安装: [BiliBili.Enhanced.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.plugin "📺 BiliBili: ⚙ Enhanced") 
-  * `插件`链接: [BiliBili.Enhanced.plugin](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.plugin "📺 BiliBili: ⚙ Enhanced")
+  * 🆕点击一键安装: [BiliBili.Enhanced.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.plugin "📺 BiliBili: ⚙ Enhanced") 
+  * `插件`链接: [BiliBili.Enhanced.plugin](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.plugin "📺 BiliBili: ⚙ Enhanced")
 * Quantumult X:
   * 🆕点击一键安装: [BiliBili.Enhanced.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FBiliUniverse%2FEnhanced%2Fraw%2Fmain%2Fmodules%2FBiliBili.Enhanced.snippet%2Ctag%3D%F0%9F%93%BA%20BiliBili%3A%20%E2%9A%99%EF%B8%8F%20Enhanced%22%5D%7D "📺 BiliBili: ⚙ Enhanced")
-  * `重写`链接: [BiliBili.Enhanced.snippet](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.snippet "📺 BiliBili: ⚙ Enhanced")
+  * `重写`链接: [BiliBili.Enhanced.snippet](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.snippet "📺 BiliBili: ⚙ Enhanced")
 * Surge:
-  * 🆕点击一键安装: [BiliBili.Enhanced.sgmodule](https://api.boxjs.app/surge/install-module?url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.sgmodule "📺 BiliBili: ⚙ Enhanced")
-  * `模块`链接: [BiliBili.Enhanced.sgmodule](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.sgmodule "📺 BiliBili: ⚙ Enhanced")
+  * 🆕点击一键安装: [BiliBili.Enhanced.sgmodule](https://api.boxjs.app/surge/install-module?url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.sgmodule "📺 BiliBili: ⚙ Enhanced")
+  * `模块`链接: [BiliBili.Enhanced.sgmodule](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.sgmodule "📺 BiliBili: ⚙ Enhanced")
 * Stash:
-    * 🆕点击一键安装: [BiliBili.Enhanced.stoverride](https://link.stash.ws/install-override/raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.stoverride "📺 BiliBili: ⚙ Enhanced")
-  * `覆写`链接: [BiliBili.Enhanced.stoverride](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.stoverride "📺 BiliBili: ⚙ Enhanced")
+    * 🆕点击一键安装: [BiliBili.Enhanced.stoverride](https://link.stash.ws/install-override/raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.stoverride "📺 BiliBili: ⚙ Enhanced")
+  * `覆写`链接: [BiliBili.Enhanced.stoverride](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.stoverride "📺 BiliBili: ⚙ Enhanced")
 * Shadowrocket:
-  * 🆕点击一键安装: [BiliBili.Enhanced.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.srmodule "📺 BiliBili: ⚙ Enhanced")
-  * `模块`链接: [BiliBili.Enhanced.srmodule](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.srmodule "📺 BiliBili: ⚙ Enhanced")
+  * 🆕点击一键安装: [BiliBili.Enhanced.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.srmodule "📺 BiliBili: ⚙ Enhanced")
+  * `模块`链接: [BiliBili.Enhanced.srmodule](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/modules/BiliBili.Enhanced.srmodule "📺 BiliBili: ⚙ Enhanced")
 
 ### 🧪测试版
 * Surge:

@@ -49,8 +49,8 @@
       "author": "@blackmatrix7",
       "repo": "https://github.com/blackmatrix7/ios_rule_script/tree/master/script/bilibili",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/magicjs/images/logo_dark.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/magicjs/images/logo.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/magicjs/images/logo_dark.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/magicjs/images/logo.png"
       ]
     },
     {
@@ -126,8 +126,8 @@
       "author": "@blackmatrix7",
       "repo": "https://github.com/blackmatrix7/ios_rule_script/tree/master/script/bilibili",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/magicjs/images/qinglong_dark.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/magicjs/images/qinglong.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/magicjs/images/qinglong_dark.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/magicjs/images/qinglong.png"
       ]
     },
     {
@@ -148,8 +148,8 @@
       "author": "@blackmatrix7",
       "repo": "https://github.com/blackmatrix7/ios_rule_script/tree/master/script/bilibili",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/icon/matrix/dark/bark.jpg",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/icon/matrix/color/bark.jpg"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/icon/matrix/dark/bark.jpg",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/icon/matrix/color/bark.jpg"
       ]
     },
     {
@@ -165,8 +165,8 @@
       "author": "@blackmatrix7",
       "repo": "https://github.com/blackmatrix7/ios_rule_script/tree/master/script/zheye",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/zheye/zheye.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/zheye/zheye.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/zheye/zheye.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/zheye/zheye.png"
       ],
       "descs_html": [
         "<h4 align=\"left\">配置说明查看<a href=\"https://github.com/blackmatrix7/ios_rule_script/tree/master/script/zheye#readme\">README.md</a></h4>"
@@ -351,10 +351,10 @@
       "author": "@blackmatrix7",
       "repo": "https://github.com/blackmatrix7/ios_rule_script/tree/master/script/dingdong",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/dingdong/dingdong.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/dingdong/dingdong.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/dingdong/dingdong.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/dingdong/dingdong.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/dingdong/dingdong_checkin.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/dingdong/dingdong_checkin.js",
       "settings": [
         {
           "id": "dingdongmaicai_sync_qinglong",
@@ -376,10 +376,10 @@
       "author": "@blackmatrix7",
       "repo": "https://github.com/blackmatrix7/ios_rule_script/tree/master/script/famijia",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/famijia/famijia.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/famijia/famijia.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/famijia/famijia.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/famijia/famijia.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/famijia/famijia_checkin.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/famijia/famijia_checkin.js"
     },
     {
       "id": "blackmatrix7.luka",
@@ -388,10 +388,10 @@
       "author": "@blackmatrix7",
       "repo": "https://github.com/blackmatrix7/ios_rule_script/tree/master/script/luka",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/luka/luka.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/luka/luka.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/luka/luka.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/luka/luka.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/luka/luka_signin.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/luka/luka_signin.js"
     },
     {
       "id": "blackmatrix7.manmanbuy",
@@ -405,10 +405,10 @@
       "author": "@blackmatrix7",
       "repo": "https://github.com/blackmatrix7/ios_rule_script/tree/master/script/manmanbuy",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/manmanbuy/manmanmai.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/manmanbuy/manmanmai.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/manmanbuy/manmanmai.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/manmanbuy/manmanmai.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/manmanbuy/manmanbuy_checkin.js"
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/manmanbuy/manmanbuy_checkin.js"
     },
     {
       "id": "blackmatrix7.smzdm",
@@ -431,7 +431,7 @@
       "scripts": [
         {
           "name": "执行每日签到与任务",
-          "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/smzdm/smzdm_daily.js"
+          "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/smzdm/smzdm_daily.js"
         }
       ],
       "settings": [
@@ -482,7 +482,7 @@
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/tieba.png",
         "https://raw.githubusercontent.com/Orz-3/mini/master/Color/tieba.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/tieba/tieba_signin.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/tieba/tieba_signin.js",
       "settings": [
         {
           "id": "tieba_sync_qinglong",
@@ -547,13 +547,13 @@
       "author": "@blackmatrix7",
       "repo": "https://github.com/blackmatrix7/ios_rule_script/tree/master/script/synology",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/synology/icon/synology_dark.jpg",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/synology/icon/synology.jpg"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/synology/icon/synology_dark.jpg",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/synology/icon/synology.jpg"
       ],
       "scripts": [
         {
           "name": "登录Synology",
-          "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/synology/downloadstation.js"
+          "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/synology/downloadstation.js"
         }
       ]
     },
@@ -596,8 +596,8 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/applestore/icon/applestore_dark.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/applestore/icon/applestore.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/applestore/icon/applestore_dark.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/applestore/icon/applestore.png"
       ]
     },
     {
@@ -720,8 +720,8 @@
         }
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/testflight/icon/testflight.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/testflight/icon/testflight.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/testflight/icon/testflight.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/testflight/icon/testflight.png"
       ]
     }
   ]

@@ -4,7 +4,7 @@
  * 仓库地址：https://github.com/zqzess/rule_for_quantumultX
  * 点击通知可以跳转最新新闻网页，通过boxjs切换城市
  * 感谢@Peng-YM提供的OpenAPI
- * 定时任务添加： 0 7,10 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/covid19/covid19.js
+ * 定时任务添加： 0 7,10 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/covid19/covid19.js
  * surge panel面板添加详情见仓库
  * loon 插件添加详情见仓库
  */

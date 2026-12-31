@@ -3,7 +3,7 @@
 
 【仓库地址】https://github.com/evilbutcher/QuantumultX/tree/master（欢迎star🌟）
 
-【BoxJs】https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/evilbutcher.boxjs.json
+【BoxJs】https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/evilbutcher.boxjs.json
 
 【致谢】
 本脚本使用了Chavy的Env.js，感谢！
@@ -24,22 +24,22 @@
 【Quantumult X】
 ————————————————
 [rewrite_local]
-^https:\/\/h5\.youzan\.com\/wscump\/checkin\/checkinV2\.json\?checkinId\=.*?app\_id\=wx78a583887733efd0 url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/funko/mindstyle.js
+^https:\/\/h5\.youzan\.com\/wscump\/checkin\/checkinV2\.json\?checkinId\=.*?app\_id\=wx78a583887733efd0 url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/funko/mindstyle.js
 
 [task_local]
-5 8 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/funko/mindstyle.js
+5 8 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/funko/mindstyle.js
 
 【Surge】
 ————————————————
 [Script]
-mindstyle签到 = type=cron,cronexp=5 0 * * *,wake-system=1,timeout=20,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/funko/mindstyle.js
-mindstyle获取签到Cookie = type=http-request,pattern=^^https:\/\/h5\.youzan\.com\/wscump\/checkin\/checkinV2\.json\?checkinId\=.*?app\_id\=wx78a583887733efd0,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/funko/mindstyle.js
+mindstyle签到 = type=cron,cronexp=5 0 * * *,wake-system=1,timeout=20,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/funko/mindstyle.js
+mindstyle获取签到Cookie = type=http-request,pattern=^^https:\/\/h5\.youzan\.com\/wscump\/checkin\/checkinV2\.json\?checkinId\=.*?app\_id\=wx78a583887733efd0,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/funko/mindstyle.js
 
 【Loon】
 ————————————————
 [Script]
-cron "5 0 * * *" tag=mindstyle签到, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/funko/mindstyle.js
-http-request ^https:\/\/h5\.youzan\.com\/wscump\/checkin\/checkinV2\.json\?checkinId\=.*?app\_id\=wx78a583887733efd0 tag=mindstyle获取签到Cookie, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/funko/mindstyle.js
+cron "5 0 * * *" tag=mindstyle签到, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/funko/mindstyle.js
+http-request ^https:\/\/h5\.youzan\.com\/wscump\/checkin\/checkinV2\.json\?checkinId\=.*?app\_id\=wx78a583887733efd0 tag=mindstyle获取签到Cookie, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/funko/mindstyle.js
 
 【All App MitM】
 hostname = h5.youzan.com
@@ -101,7 +101,7 @@ function checkin() {
         }
         $.msg("MINDstyle", "", detail, {
           "media-url":
-            "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/img.png",
+            "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/img.png",
         });
         resolve();
       } else {

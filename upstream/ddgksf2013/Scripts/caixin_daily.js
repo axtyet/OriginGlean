@@ -25,9 +25,9 @@
  *************************
  *
  * [Script]
- * 财新每日任务 = type=cron,cronexp=5 0 * * *,wake-system=1,timeout=120,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/caixin_daily.js
+ * 财新每日任务 = type=cron,cronexp=5 0 * * *,wake-system=1,timeout=120,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/caixin_daily.js
  *
- * 财新Cookie抓取 = type=http-request,pattern=^https:\/\/gateway\.caixin\.com\/api\/(?:signin\/markRecord\/markRecordForCookie|answeractivity\/userParticipateActivity\/(?:userGetActivityForCookie|findUserActivityDetailForCookie)|integral\/assignmentConfig\/findAssignmentConfigList|app-api\/integral\/getUserIntegral),script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/caixin_daily.js,timeout=10
+ * 财新Cookie抓取 = type=http-request,pattern=^https:\/\/gateway\.caixin\.com\/api\/(?:signin\/markRecord\/markRecordForCookie|answeractivity\/userParticipateActivity\/(?:userGetActivityForCookie|findUserActivityDetailForCookie)|integral\/assignmentConfig\/findAssignmentConfigList|app-api\/integral\/getUserIntegral),script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/caixin_daily.js,timeout=10
  *
  * [MITM]
  * hostname = gateway.caixin.com
@@ -38,9 +38,9 @@
  *************************
  *
  * [Script]
- * cron "5 0 * * *" tag=财新每日任务, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/caixin_daily.js, timeout=120
+ * cron "5 0 * * *" tag=财新每日任务, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/caixin_daily.js, timeout=120
  *
- * http-request ^https:\/\/gateway\.caixin\.com\/api\/(?:signin\/markRecord\/markRecordForCookie|answeractivity\/userParticipateActivity\/(?:userGetActivityForCookie|findUserActivityDetailForCookie)|integral\/assignmentConfig\/findAssignmentConfigList|app-api\/integral\/getUserIntegral) tag=财新Cookie抓取, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/caixin_daily.js, timeout=10, enable=true
+ * http-request ^https:\/\/gateway\.caixin\.com\/api\/(?:signin\/markRecord\/markRecordForCookie|answeractivity\/userParticipateActivity\/(?:userGetActivityForCookie|findUserActivityDetailForCookie)|integral\/assignmentConfig\/findAssignmentConfigList|app-api\/integral\/getUserIntegral) tag=财新Cookie抓取, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/caixin_daily.js, timeout=10, enable=true
  *
  * [MITM]
  * hostname = gateway.caixin.com
@@ -52,11 +52,11 @@
  *
  * [task_local]
  * # 财新每日任务
- * 5 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/caixin_daily.js, tag=财新每日任务, enabled=true
+ * 5 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/caixin_daily.js, tag=财新每日任务, enabled=true
  *
  * [rewrite_local]
  * # 财新Cookie抓取
- * ^https:\/\/gateway\.caixin\.com\/api\/(?:signin\/markRecord\/markRecordForCookie|answeractivity\/userParticipateActivity\/(?:userGetActivityForCookie|findUserActivityDetailForCookie)|integral\/assignmentConfig\/findAssignmentConfigList|app-api\/integral\/getUserIntegral) url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/caixin_daily.js
+ * ^https:\/\/gateway\.caixin\.com\/api\/(?:signin\/markRecord\/markRecordForCookie|answeractivity\/userParticipateActivity\/(?:userGetActivityForCookie|findUserActivityDetailForCookie)|integral\/assignmentConfig\/findAssignmentConfigList|app-api\/integral\/getUserIntegral) url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/caixin_daily.js
  *
 [mitm]
 hostname = gateway.caixin.com
@@ -234,7 +234,7 @@ hostname = gateway.caixin.com
  【脚本地址】:
  *************************
  *
- * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ddgksf2013/Scripts/caixin_daily.js
+ * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/caixin_daily.js
  *
  *
  *************************

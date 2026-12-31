@@ -9,7 +9,7 @@
 
 [rewrite_local]
 
-^https:\/\/ggs\.manmeng168\.com url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/fanshuxiaoshuo.js
+^https:\/\/ggs\.manmeng168\.com url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/fanshuxiaoshuo.js
 
 [mitm]
 

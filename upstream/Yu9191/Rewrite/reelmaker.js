@@ -3,7 +3,7 @@ reelmaker
 
 [rewrite_local]
 
-https:\/\/us-central1-imin-aa206\.cloudfunctions\.net\/(validateSubscription|checkIfUserVip) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/reelmaker.js
+https:\/\/us-central1-imin-aa206\.cloudfunctions\.net\/(validateSubscription|checkIfUserVip) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/reelmaker.js
 
 [mitm]
 hostname = us-central1-imin-aa206.cloudfunctions.net

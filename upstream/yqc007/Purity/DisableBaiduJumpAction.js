@@ -12,7 +12,7 @@
 [rewrite_local]
 
 # > 百度不跳转
-^https?:\/\/.*\.baidu\.com\/.+ url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/yqc007/Purity/DisableBaiduJumpAction.js
+^https?:\/\/.*\.baidu\.com\/.+ url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/yqc007/Purity/DisableBaiduJumpAction.js
 
 [mitm] 
 

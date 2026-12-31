@@ -14,19 +14,19 @@ QuantumultX、Loon则无此限制，正则表达式可筛选所有"策略组"内
 
 *********************************
 Surge(iOS 5.9.0+/macOS 5.5.0+) 模块：
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/Module/GoogleCAPTCHA.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/Module/GoogleCAPTCHA.sgmodule
 
 *********************************
 QuantumultX(1.0.26+) 重写资源引用：
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/QuantumultX/Snippet/GoogleCAPTCHA.snippet
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/QuantumultX/Snippet/GoogleCAPTCHA.snippet
 
 *********************************
 Loon(3.1.9[694]+) 插件：
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Loon/Loon_Google_CAPTCHA.plugin
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Loon/Loon_Google_CAPTCHA.plugin
 
 *********************************
 BoxJs 订阅地址：
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/NobyDa_BoxJs.json
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/NobyDa_BoxJs.json
 
 *********************************/
 

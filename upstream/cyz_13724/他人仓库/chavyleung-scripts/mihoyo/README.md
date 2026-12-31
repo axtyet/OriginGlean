@@ -9,8 +9,8 @@
 api-takumi.mihoyo.com
 
 [Script]
-http-request ^https:\/\/api-takumi.mihoyo.com\/apihub\/api\/getGameList script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mihoyo/mihoyo.cookie.js
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/mihoyo/mihoyo.js
+http-request ^https:\/\/api-takumi.mihoyo.com\/apihub\/api\/getGameList script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mihoyo/mihoyo.cookie.js
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/mihoyo/mihoyo.js
 ```
 
 ## 配置 (QuanX)

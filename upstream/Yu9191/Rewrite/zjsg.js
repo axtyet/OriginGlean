@@ -2,7 +2,7 @@
 指尖时光
 [rewrite_local]
 
-https://integral2.zhijiantime.com url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/zjsg.js
+https://integral2.zhijiantime.com url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/zjsg.js
 
 
 [mitm]

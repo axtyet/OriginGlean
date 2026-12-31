@@ -54,7 +54,7 @@
 下方的抖音分流就可以实现修改IP（需要代理IP干净）：
 ```plaintext
 # 抖音修改IP (QuanX 打开解析器，Loon，Surge，Egern直接引用)
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/Douyin.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/Douyin.list
 ```
 
 ### 2️⃣ 为什么有些软件明明很热门，却没有人做去广告的规则
@@ -77,22 +77,22 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loo
 
 | # | 配置类型  | 配置名称    | 配置链接                                                                                                | 作者                                | 特别说明                     | 使用教程                           |
 |---|-----------|-------------|---------------------------------------------------------------------------------------------------------|-------------------------------------|------------------------------|------------------------------------|
-| # | icons图标 | `icons图标` | [icons-all.json](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/icons-all.json)       | [fmz200](https://github.com/fmz200) | 包含APP，机场，LPL等大量图标 | 暂无                               |
-| # | BoxJS订阅 | `BoxJS订阅` | [fmz200_boxjs.json](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/boxjs/fmz200_boxjs.json) | [fmz200](https://github.com/fmz200) | 先查看使用教程               | [点击查看](https://docs.boxjs.app) |
+| # | icons图标 | `icons图标` | [icons-all.json](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/icons-all.json)       | [fmz200](https://github.com/fmz200) | 包含APP，机场，LPL等大量图标 | 暂无                               |
+| # | BoxJS订阅 | `BoxJS订阅` | [fmz200_boxjs.json](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/boxjs/fmz200_boxjs.json) | [fmz200](https://github.com/fmz200) | 先查看使用教程               | [点击查看](https://docs.boxjs.app) |
 
 
 ### 1️⃣ Loon配置
 
 | # | 配置类型 | 配置名称               | 配置链接                                                                                         | 作者                                | 特别说明                                               | 使用教程 |
 |---|----------|------------------------|--------------------------------------------------------------------------------------------------|-------------------------------------|--------------------------------------------------------|----------|
-| # | 配置     | `懒人配置`             | [Loon.conf](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/config/Loon.conf)    | [fmz200](https://github.com/fmz200) | 下载此文件会覆盖原本所有配置，小白慎用                 | 暂无     |
-| # | 插件     | `去广告合集`           | [blockAds.plugin](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/plugin/blockAds.plugin)   | [fmz200](https://github.com/fmz200) | (支持约538款APP/小程序)针对部分APP和小程序广告进行拦截 | 暂无     |
-| # | 插件     | `获取cookie&token合集` | [cookies.plugin](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/plugin/cookies.plugin)     | [fmz200](https://github.com/fmz200) | 包含fmz200/NobyDa/chavyleung/Sunert等                  | 暂无     |
-| # | 脚本     | `Task订阅`             | [tasks.scripts](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/script/tasks.scripts)       | [fmz200](https://github.com/fmz200) | 需要先获取cookie或token再运行                          | 暂无     |
-| # | 脚本     | `工具合集`             | [tools.scripts](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/script/tools.scripts)       | [fmz200](https://github.com/fmz200) | 节点测试工具，导入后长按节点使用                       | 暂无     |
-| # | 规则     | `去广告合集`           | [rejectAd.plugin](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/rejectAd.list)       | [fmz200](https://github.com/fmz200) | 从QX的分流去广告转换而来                               | 暂无     |
-| # | 规则     | `AI分流规则合集`       | [AI.list](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/AI.list)                     | [fmz200](https://github.com/fmz200) | 汇集常用的AI模型                                       | 暂无     |
-| # | 规则     | `屏蔽苹果系统更新`     | [apple_update.list](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/apple_update.list) | [fmz200](https://github.com/fmz200) | 无                                                     | 暂无     |
+| # | 配置     | `懒人配置`             | [Loon.conf](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/config/Loon.conf)    | [fmz200](https://github.com/fmz200) | 下载此文件会覆盖原本所有配置，小白慎用                 | 暂无     |
+| # | 插件     | `去广告合集`           | [blockAds.plugin](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/plugin/blockAds.plugin)   | [fmz200](https://github.com/fmz200) | (支持约538款APP/小程序)针对部分APP和小程序广告进行拦截 | 暂无     |
+| # | 插件     | `获取cookie&token合集` | [cookies.plugin](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/plugin/cookies.plugin)     | [fmz200](https://github.com/fmz200) | 包含fmz200/NobyDa/chavyleung/Sunert等                  | 暂无     |
+| # | 脚本     | `Task订阅`             | [tasks.scripts](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/script/tasks.scripts)       | [fmz200](https://github.com/fmz200) | 需要先获取cookie或token再运行                          | 暂无     |
+| # | 脚本     | `工具合集`             | [tools.scripts](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/script/tools.scripts)       | [fmz200](https://github.com/fmz200) | 节点测试工具，导入后长按节点使用                       | 暂无     |
+| # | 规则     | `去广告合集`           | [rejectAd.plugin](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/rejectAd.list)       | [fmz200](https://github.com/fmz200) | 从QX的分流去广告转换而来                               | 暂无     |
+| # | 规则     | `AI分流规则合集`       | [AI.list](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/AI.list)                     | [fmz200](https://github.com/fmz200) | 汇集常用的AI模型                                       | 暂无     |
+| # | 规则     | `屏蔽苹果系统更新`     | [apple_update.list](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/apple_update.list) | [fmz200](https://github.com/fmz200) | 无                                                     | 暂无     |
 
 
 ### 2️⃣ QuantumultX配置
@@ -108,13 +108,13 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loo
 
 | # | 配置类型 | 配置名称             | 配置链接                                                                                                                     | 作者                                | 特别说明                           | 使用教程                                                   |
 |---|----------|----------------------|------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|------------------------------------|------------------------------------------------------------|
-| # | 配置     | `懒人配置`           | [QuanX.conf](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/config/QuanX.conf)                       | [fmz200](https://github.com/fmz200) | 下载此文件会覆盖原本所有配置       | [点击查看](./QuantumultX/config/00-How-To-Use-Config.md)   |
-| # | 重写     | `去广告合集`         | [rewrite.snippet](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/rewrite/rewrite.snippet)            | [fmz200](https://github.com/fmz200) | 去广告合集             | [点击查看](./QuantumultX/rewrite/00-How-To-Use-Rewrite.md) |
-| # | 重写     | `获取cookie合集`     | [cookies.snippet](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/rewrite/cookies.snippet)            | [fmz200](https://github.com/fmz200) | 包含NobyDa，chavyleung，Sunert等   | 暂无                                                       |
-| # | 重写     | `App&小程序净化合集` | [cleanup.snippet](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/rewrite/cleanup.snippet)                       | [fmz200](https://github.com/fmz200) | 常见的微信小程序净化（有误杀慎用） | 暂无                                                       |
-| # | 分流     | `去广告合集`         | [filter.list](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/filter/filter.list)                     | [fmz200](https://github.com/fmz200) | 无                                 | [点击查看](./QuantumultX/filter/00-How-To-Use-Filter.md)   |
-| # | 分流     | `屏蔽苹果系统更新`   | [blockAppleUpdate.list](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/filter/blockAppleUpdate.list) | [fmz200](https://github.com/fmz200) | 有效                               | [点击查看](./QuantumultX/filter/00-How-To-Use-Filter.md)   |
-| # | Task订阅 | `Task订阅`           | [fmz200_tasks.json](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/tasks/fmz200_tasks.json)          | [fmz200](https://github.com/fmz200) | 需要先获取cookie或token再运行      | 暂无                                                       |
+| # | 配置     | `懒人配置`           | [QuanX.conf](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/config/QuanX.conf)                       | [fmz200](https://github.com/fmz200) | 下载此文件会覆盖原本所有配置       | [点击查看](./QuantumultX/config/00-How-To-Use-Config.md)   |
+| # | 重写     | `去广告合集`         | [rewrite.snippet](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/rewrite/rewrite.snippet)            | [fmz200](https://github.com/fmz200) | 去广告合集             | [点击查看](./QuantumultX/rewrite/00-How-To-Use-Rewrite.md) |
+| # | 重写     | `获取cookie合集`     | [cookies.snippet](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/rewrite/cookies.snippet)            | [fmz200](https://github.com/fmz200) | 包含NobyDa，chavyleung，Sunert等   | 暂无                                                       |
+| # | 重写     | `App&小程序净化合集` | [cleanup.snippet](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/rewrite/cleanup.snippet)                       | [fmz200](https://github.com/fmz200) | 常见的微信小程序净化（有误杀慎用） | 暂无                                                       |
+| # | 分流     | `去广告合集`         | [filter.list](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/filter/filter.list)                     | [fmz200](https://github.com/fmz200) | 无                                 | [点击查看](./QuantumultX/filter/00-How-To-Use-Filter.md)   |
+| # | 分流     | `屏蔽苹果系统更新`   | [blockAppleUpdate.list](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/filter/blockAppleUpdate.list) | [fmz200](https://github.com/fmz200) | 有效                               | [点击查看](./QuantumultX/filter/00-How-To-Use-Filter.md)   |
+| # | Task订阅 | `Task订阅`           | [fmz200_tasks.json](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/tasks/fmz200_tasks.json)          | [fmz200](https://github.com/fmz200) | 需要先获取cookie或token再运行      | 暂无                                                       |
 
 > ⚠️ 当远程图标更新时如果你的图表库不更新多半是缓存的问题，请手动清理图标缓存(`点击右下角风车->划到最下面->选择其他设置->找到资源模块`，选择`删除图片缓存`)，并重启 Quantumult X，远程图标会重新下载并生效。
 
@@ -143,7 +143,7 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loo
 
 ## 🍟 规则列表
 
-### 🧬 规则文件超长无法显示完全，点击右侧链接跳转，[点我点我](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/README-RULE.md#-%E8%A7%84%E5%88%99%E5%88%97%E8%A1%A8)
+### 🧬 规则文件超长无法显示完全，点击右侧链接跳转，[点我点我](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/README-RULE.md#-%E8%A7%84%E5%88%99%E5%88%97%E8%A1%A8)
 
 
 ---

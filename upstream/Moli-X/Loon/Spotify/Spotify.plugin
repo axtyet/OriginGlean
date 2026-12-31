@@ -2,11 +2,11 @@
 #!desc = 将Spotify的外语歌词翻译为简体中文
 #!openUrl = 
 #!author =app2smile[https://DualSubs.github.io/guide/spotify]
-#!homepage = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/Spotify/Spotify.plugin
-#!icon = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/Spotify.png
+#!homepage = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/Spotify/Spotify.plugin
+#!icon = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/Spotify.png
 #!Edit = https://github.com/Moli-X/Resources/edit/main/Loon/Spotify/Spotify.plugin
 
-# 原链接：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/plugin/spotify.plugin
+# 原链接：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/plugin/spotify.plugin
 # 原链接: https://github.com/DualSubs/Spotify/releases/latest/download/DualSubs.Spotify.plugin
 # 原链接：https://DualSubs.github.io/guide/spotify
 
@@ -24,8 +24,8 @@ LrcVendor = select,"NeteaseMusic","QQMusic","NeteaseMusicNodeJS",tag=[歌词] �
 hostname =spclient.wg.spotify.com
 
 [Script]
-http-request ^https:\/\/spclient\.wg\.spotify\.com\/(artistview\/v1\/artist|album-entity-view\/v2\/album)\/ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/spotify-json.js, timeout=10, tag=spotifyJson
-http-response ^https:\/\/spclient\.wg\.spotify\.com\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)$ script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/spotify-proto.js, requires-body=true, binary-body-mode=true, timeout=10, tag=spotifyProto
+http-request ^https:\/\/spclient\.wg\.spotify\.com\/(artistview\/v1\/artist|album-entity-view\/v2\/album)\/ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/spotify-json.js, timeout=10, tag=spotifyJson
+http-response ^https:\/\/spclient\.wg\.spotify\.com\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)$ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/spotify-proto.js, requires-body=true, binary-body-mode=true, timeout=10, tag=spotifyProto
 
 # 歌词翻译
 http-response ^https?:\/\/api\.spotify\.com\/v1\/tracks\? requires-body=1, script-path=https://github.com/DualSubs/Spotify/releases/download/v1.9.4/response.bundle.js, tag=🍿️ DualSubs.Spotify.Tracks.response.json, argument=[{Types},{Languages[0]},{Languages[1]},{Vendor},{LrcVendor}]

@@ -9,8 +9,8 @@
 www.maomicd.com
 
 [Script]
-http-request https:\/\/www.maomicd.com\/plugin.php\?id=k_misign:sign&operation=qiandao script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/maomicd/maomicd.cookie.js
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/maomicd/maomicd.js
+http-request https:\/\/www.maomicd.com\/plugin.php\?id=k_misign:sign&operation=qiandao script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/maomicd/maomicd.cookie.js
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/maomicd/maomicd.js
 ```
 
 ## 配置 (QuanX)

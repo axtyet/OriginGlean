@@ -3,7 +3,7 @@ surge 国区
 只测试部分功能
 
 [rewrite_local]
-https://api-production.surgeapp.com/premium url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/surge.js
+https://api-production.surgeapp.com/premium url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/surge.js
 [mitm]
 hostname = api-production.surgeapp.com
 

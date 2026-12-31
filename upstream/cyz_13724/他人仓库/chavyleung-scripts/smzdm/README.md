@@ -7,8 +7,8 @@
 *.smzdm.com
 
 [Script]
-http-request ^https:\/\/www\.smzdm\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/smzdm/smzdm.cookie.js
-cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/smzdm/smzdm.js
+http-request ^https:\/\/www\.smzdm\.com\/?.? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/smzdm/smzdm.cookie.js
+cron "10 0 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/smzdm/smzdm.js
 ```
 
 ## 说明

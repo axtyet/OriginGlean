@@ -18,7 +18,7 @@ out_fname2='./rtmp/AppleTmp.list'
 
 def download():
     DATA_URL='https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Apple.list'
-    DATA_URL4='https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/QuantumultX/Apple/Apple.list'
+    DATA_URL4='https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/QuantumultX/Apple/Apple.list'
     if os.path.exists(in_fname):
         os.remove(in_fname)
         print("Apple.list临时文件存在，已执行删除")

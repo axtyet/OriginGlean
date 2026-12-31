@@ -11,13 +11,13 @@
       "author": "@FoKit",
       "descs_html": ["用于青龙和BoxJS之间的数据同步(自用脚本)"],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/sync.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/sync.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/sync.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/sync.png"
       ],
       "scripts": [
         {
           "name": "青龙同步到BoxJS",
-          "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/ql_to_boxjs"
+          "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/ql_to_boxjs"
         }
       ],
       "keys": [
@@ -84,13 +84,13 @@
       "author": "@FoKit",
       "descs_html": ["自用工具"],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/debug.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/debug.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/debug.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/debug.png"
       ],
       "scripts": [
         {
           "name": "reRequest",
-          "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/reRequest.js"
+          "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/reRequest.js"
         }
       ],
       "keys": ["reRequest", "_barkKey", "is_debug"],
@@ -146,11 +146,11 @@
       "id": "jparking",
       "name": "捷停车",
       "author": "@FoKit",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/jparking_sign.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/jparking_sign.js",
       "descs_html": ["捷停车签到"],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/jparking.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/jparking.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/jparking.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/jparking.png"
       ],
       "keys": ["jtc_userId"],
       "settings": [
@@ -171,7 +171,7 @@
       "name": "新浪微博",
       "author": "@sunert",
       "descs_html": [
-        "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/weibo_sign.js\">配置说明</a></h4>",
+        "<h4 align=\"center\">获取Cookie以及脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/weibo_sign.js\">配置说明</a></h4>",
         "<br />",
         "<p>其中<font color='#FF0000',font-weight: bold>wb_nick</font>为账号昵称, 无需另外获取, 脚本运行可自动生成, wb_cookie为任务红包余额, 获取后方可显示, 可选, sy_token_wb为微博签到token, 必选</p>"
       ],
@@ -179,7 +179,7 @@
         "https://cdn.jsdelivr.net/gh/Orz-3/mini@master/Alpha/weibo.png",
         "https://cdn.jsdelivr.net/gh/Orz-3/mini@master/Color/weibo.png"
       ],
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/weibo_sign.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/weibo_sign.js",
       "keys": ["sy_token_wb", "wb_cookie", "wb_nick"],
       "settings": [
         {
@@ -211,8 +211,8 @@
       "author": "@FoKit",
       "descs_html": ["用于自动抓取京东WSKEY"],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/jdjoy.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/jdjoy.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/jdjoy.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/jdjoy.png"
       ],
       "keys": [
         "WSKEY_AUTO_UPLOAD",
@@ -259,8 +259,8 @@
       "author": "@FoKit",
       "descs_html": ["字符串替换工具"],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/default.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/default.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/default.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/default.png"
       ],
       "keys": ["string_replace", "string_replace_all"],
       "settings": [
@@ -290,8 +290,8 @@
       "author": "@FoKit",
       "descs_html": ["中国电信 Cookie"],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/china_telecom.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/china_telecom.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/china_telecom.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/china_telecom.png"
       ],
       "keys": ["china_telecom_cookie", "china_telecom_login_url"],
       "settings": [
@@ -315,7 +315,7 @@
       "id": "feng.com",
       "name": "威锋论坛",
       "author": "@FoKit",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/weifeng.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/weifeng.js",
       "descs_html": [""],
       "icons": [
         "https://raw.githubusercontent.com/Orz-3/mini/master/Alpha/feng.png",
@@ -350,11 +350,11 @@
       "id": "ThomasCook",
       "name": "托迈酷客",
       "author": "@FoKit",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/ThomasCook.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/ThomasCook.js",
       "descs_html": [""],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/ThomasCook.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/ThomasCook.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/ThomasCook.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/ThomasCook.png"
       ],
       "keys": ["ThomasCook_Cookie"],
       "settings": [
@@ -374,8 +374,8 @@
       "script": "",
       "descs_html": [""],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/iMaoTai.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/iMaoTai.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/iMaoTai.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/iMaoTai.png"
       ],
       "keys": [
         "MT_TOKENS",
@@ -455,8 +455,8 @@
       "script": "",
       "descs_html": [""],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/mi_sport.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/mi_sport.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/mi_sport.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/mi_sport.png"
       ],
       "keys": ["xmUsers", "xmPasswords", "xmMinStep", "xmMaxStep"],
       "settings": [
@@ -505,8 +505,8 @@
         "用于京东、京喜和京喜特价京粉转链, 支持慢慢买、购物党和什么值得买跳转比价。"
       ],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/jingfen.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/jingfen.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/jingfen.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/jingfen.png"
       ],
       "keys": [
         "jd_unionId",
@@ -603,11 +603,11 @@
       "id": "jhsh",
       "name": "建行生活",
       "author": "@FoKit",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/jhsh_checkIn.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/jhsh_checkIn.js",
       "descs_html": [""],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/jhsh.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/jhsh.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/jhsh.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/jhsh.png"
       ],
       "keys": [
         "JHSH_GIFT",
@@ -710,11 +710,11 @@
       "id": "Hisense",
       "name": "海信爱家",
       "author": "@FoKit",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/Hisense.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/Hisense.js",
       "descs_html": [""],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/hisense.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/hisense.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/hisense.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/hisense.png"
       ],
       "keys": ["HISENSE_CPS", "HISENSE_SWEIXIN"],
       "settings": [
@@ -745,8 +745,8 @@
       "script": "",
       "descs_html": ["用于自动翻译 Geocaching log。"],
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/geocaching.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/geocaching.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/geocaching.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/geocaching.png"
       ],
       "keys": [
         "geocaching_translate",
@@ -913,8 +913,8 @@
       "author": "@FoKit",
       "repo": "",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/WeChat.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/WeChat.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/WeChat.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/WeChat.png"
       ],
       "keys": ["codeServer"],
       "settings": [
@@ -958,11 +958,11 @@
       "id": "YueRanHui",
       "name": "悦然荟",
       "author": "@FoKit",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/yueran_sign.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/yueran_sign.js",
       "repo": "",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/yrh.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/yrh.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/yrh.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/yrh.png"
       ],
       "descs_html": [],
       "keys": ["yueranhui"],
@@ -994,11 +994,11 @@
       "id": "huachenghui",
       "name": "花城汇",
       "author": "@FoKit",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/hch_sign.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/hch_sign.js",
       "repo": "",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/hch.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/hch.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/hch.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/hch.png"
       ],
       "descs_html": [],
       "keys": ["hch"],
@@ -1018,8 +1018,8 @@
       "author": "@FoKit",
       "repo": "",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/10086.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/10086.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/10086.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/10086.png"
       ],
       "descs_html": [],
       "keys": ["wx10086_token", "wx10086_count", "wx10086_wait"],
@@ -1053,11 +1053,11 @@
       "id": "pp_parking",
       "name": "PP 停车",
       "author": "@FoKit",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/pp_parking.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/pp_parking.js",
       "repo": "",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/pp_parking.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/pp_parking.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/pp_parking.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/pp_parking.png"
       ],
       "descs_html": ["PP 停车每日任务"],
       "keys": ["pp_token"],
@@ -1077,11 +1077,11 @@
       "id": "tuhu",
       "name": "途虎养车",
       "author": "@FoKit",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/tuhu.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/tuhu.js",
       "repo": "",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/tuhu.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/tuhu.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/tuhu.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/tuhu.png"
       ],
       "descs_html": ["途虎养车签到"],
       "keys": ["tuhu_token", "tuhu_blackbox"],
@@ -1108,11 +1108,11 @@
       "id": "livingmall",
       "name": "丽影云街",
       "author": "@FoKit",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/livingmall.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/livingmall.js",
       "repo": "",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/livingmall.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/livingmall.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/livingmall.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/livingmall.png"
       ],
       "descs_html": ["丽影云街签到"],
       "keys": ["living_info"],
@@ -1132,11 +1132,11 @@
       "id": "wechat_pay_coupon",
       "name": "微信支付有优惠",
       "author": "@FoKit",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/wechat_pay_coupon.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/wechat_pay_coupon.js",
       "repo": "",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/wechat_pay_coupon.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/wechat_pay_coupon.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/wechat_pay_coupon.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/wechat_pay_coupon.png"
       ],
       "descs_html": ["微信支付有优惠 - 领金币"],
       "keys": [
@@ -1182,11 +1182,11 @@
       "id": "aeon_sign",
       "name": "永旺 Aeon",
       "author": "@FoKit",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/aeon_sign.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/aeon_sign.js",
       "repo": "",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/aeon.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/aeon.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/aeon.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/aeon.png"
       ],
       "descs_html": ["永旺 Aeon - 签到"],
       "keys": ["aeon_data"],
@@ -1206,11 +1206,11 @@
       "id": "tsl_sign",
       "name": "谢瑞麟 TSL",
       "author": "@FoKit",
-      "script": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/tsl_sign.js",
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/tsl_sign.js",
       "repo": "",
       "icons": [
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/tsl.png",
-        "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/tsl.png"
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/tsl.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/tsl.png"
       ],
       "descs_html": ["谢瑞麟 TSL - 签到"],
       "keys": ["tsl_data"],

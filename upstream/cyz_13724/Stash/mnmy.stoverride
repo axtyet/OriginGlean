@@ -26,6 +26,6 @@ http:
 
 script-providers:
   "蒙牛母婴官方自营店签到_8":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/mnmy.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/mnmy.js
     interval: 86400
 

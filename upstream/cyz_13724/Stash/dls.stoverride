@@ -26,6 +26,6 @@ http:
 
 script-providers:
   "杜蕾斯会员中心小程序签到_8":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/dls.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/dls.js
     interval: 86400
 

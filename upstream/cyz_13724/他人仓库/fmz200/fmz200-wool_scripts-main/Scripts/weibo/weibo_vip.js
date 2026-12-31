@@ -3,7 +3,7 @@
  *
  * hostname=new.vip.weibo.cn
  * [rewrite_local]
- * ^https?://new\.vip\.weibo\.cn/aj/appicon/list url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/weibo/weibo_vip.js
+ * ^https?://new\.vip\.weibo\.cn/aj/appicon/list url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/weibo/weibo_vip.js
  *
  */
 

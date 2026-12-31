@@ -65,7 +65,7 @@ function gofans() {
 
 
 // 来自 @chavyleung 大佬
-// https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/Env.js
+// https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/Env.js
 function Env(name, opts) {
 	class Http {
 		constructor(env) {

@@ -11,7 +11,7 @@ payload:
 ## EasyList: 47716 Domains/IP/Others From https://easylist.to/easylist/easylist.txt
 ## EasyPrivacy: 43038 Domains/IP/Others From https://easylist.to/easylist/easyprivacy.txt
 ## EasyList China: 5942 Domains/IP/Others From https://raw.githubusercontent.com/easylist/easylistchina/master/easylistchina.txt
-## ACL4SSR BadAD: 588 Domains/IP/Others From https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ACL4SSR/Clash/BanAD.list
+## ACL4SSR BadAD: 588 Domains/IP/Others From https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ACL4SSR/Clash/BanAD.list
 ## 以上共计: 101391 Domains/IP/Others (非去重统计)
 ## Last updated at  5/9月/2026/12:45
 ## */

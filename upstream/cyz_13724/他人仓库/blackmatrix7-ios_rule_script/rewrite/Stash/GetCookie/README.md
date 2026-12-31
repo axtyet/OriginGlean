@@ -29,15 +29,15 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Stash/GetCookie/GetCookie.stoverride
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Stash/GetCookie/GetCookie.stoverride
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Stash/GetCookie/GetCookie.stoverride
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Stash/GetCookie/GetCookie.stoverride
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Stash/GetCookie/GetCookie.stoverride
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Stash/GetCookie/GetCookie.stoverride
 
 **RELEASE分支 (不定时更新)**
 
@@ -60,12 +60,12 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 
 《获取签到脚本Cookie》的数据来自以下链接，如与本项目的《获取签到脚本Cookie》规则混合使用，可能造成部分重写重复。
 
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/manmanbuy/manmanbuy_checkin.lnscript
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/dingdong/dingdong_checkin.sgmodule
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/famijia/famijia_checkin.sgmodule
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/luka/luka_signin.sgmodule
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/tieba/tieba_signin.sgmodule
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/script/smzdm/smzdm_daily.sgmodule
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/manmanbuy/manmanbuy_checkin.lnscript
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/dingdong/dingdong_checkin.sgmodule
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/famijia/famijia_checkin.sgmodule
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/luka/luka_signin.sgmodule
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/tieba/tieba_signin.sgmodule
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/script/smzdm/smzdm_daily.sgmodule
 
 
 感谢以上规则作者的辛勤付出（排名不分先后）。

@@ -19,6 +19,6 @@ http:
 
 script-providers:
   "语言类iTunes合集（此合集只包含learn xx with flashcards）_8":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/Language_iTunes.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/Language_iTunes.js
     interval: 86400
 

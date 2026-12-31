@@ -2,7 +2,7 @@
 /*
 图卡壁纸
 [rewrite_local]
-https://smallatom.xyz/bz/img006/periodList url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/tukabizhi.js
+https://smallatom.xyz/bz/img006/periodList url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/tukabizhi.js
 
 [mitm]
 hostname = smallatom.xyz

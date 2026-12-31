@@ -3,16 +3,16 @@
  * hostname = my.ruanmei.com
  *
  * # Surge
- * Rewrite: ithome = type=http-request,pattern=^https:\/\/my\.ruanmei\.com\/api\/usersign\/getsigninfo?,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ithome/ithome.cookie.js,debug=true
- * Tasks: ithome-签到 = type=cron,cronexp=10 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ithome/ithome.js,wake-system=true
+ * Rewrite: ithome = type=http-request,pattern=^https:\/\/my\.ruanmei\.com\/api\/usersign\/getsigninfo?,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ithome/ithome.cookie.js,debug=true
+ * Tasks: ithome-签到 = type=cron,cronexp=10 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ithome/ithome.js,wake-system=true
  *
  * # QuanX
- * ^https:\/\/my\.ruanmei\.com\/api\/usersign\/getsigninfo? url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ithome/ithome.cookie.js
- * 10 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ithome/ithome.js, tag=ithome-签到
+ * ^https:\/\/my\.ruanmei\.com\/api\/usersign\/getsigninfo? url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ithome/ithome.cookie.js
+ * 10 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ithome/ithome.js, tag=ithome-签到
  *
  * # Loon
- * http-response ^https:\/\/my\.ruanmei\.com\/api\/usersign\/getsigninfo? script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ithome/ithome.cookie.js
- * cron "10 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/ithome/ithome.js
+ * http-response ^https:\/\/my\.ruanmei\.com\/api\/usersign\/getsigninfo? script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ithome/ithome.cookie.js
+ * cron "10 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/ithome/ithome.js
  * 
  * # 获取方式:app进入签到页面获取
  * # 解密参考GitHub @Grergo  @daimiaopeng

@@ -32,15 +32,15 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Surge/BlockHTTPDNS/BlockHTTPDNS.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Surge/BlockHTTPDNS/BlockHTTPDNS.sgmodule
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Surge/BlockHTTPDNS/BlockHTTPDNS.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Surge/BlockHTTPDNS/BlockHTTPDNS.sgmodule
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rewrite/Surge/BlockHTTPDNS/BlockHTTPDNS.sgmodule
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rewrite/Surge/BlockHTTPDNS/BlockHTTPDNS.sgmodule
 
 **RELEASE分支 (不定时更新)**
 

@@ -7,7 +7,7 @@
  具体使用步骤
  1、先获取需要的账户信息
  2、添加定时任务
-  0 0/3 * * * ? https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/TestFlight/AutoJoinTF.js
+  0 0/3 * * * ? https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/TestFlight/AutoJoinTF.js
 */
 
 const $ = new Env('自动加入TestFlight');

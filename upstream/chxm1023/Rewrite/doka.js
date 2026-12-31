@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/www\.yindoka\.com\/apple\/(vip-detail|check-subscription-status|validate-receipt) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/doka.js
+^https?:\/\/www\.yindoka\.com\/apple\/(vip-detail|check-subscription-status|validate-receipt) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/doka.js
 
 [mitm]
 hostname = www.yindoka.com

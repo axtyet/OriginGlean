@@ -1,9 +1,9 @@
 # Shadowrocket
 
 ## 模块
-- [番茄小说广告屏蔽](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Shadowrocket/module/FanQieNovel.module)
-- [QQ音乐开屏广告屏蔽](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Shadowrocket/module/QMusicAd.module)
-- [疫情信息监控](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Shadowrocket/module/COVID19.module)
+- [番茄小说广告屏蔽](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Shadowrocket/module/FanQieNovel.module)
+- [QQ音乐开屏广告屏蔽](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Shadowrocket/module/QMusicAd.module)
+- [疫情信息监控](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Shadowrocket/module/COVID19.module)
 
 ## 脚本列表
 

@@ -1,7 +1,7 @@
 /*
 豚小蒙
 [rewrite_local]
-https:\/\/readapi\.dolphinmedia\.cn\/rdapi\/(res\/(query(AlbumInfo|BookInfo)|searchBookByLabelsForChineseLibray)|course\/v2\/queryCourseInfor) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/txm.js
+https:\/\/readapi\.dolphinmedia\.cn\/rdapi\/(res\/(query(AlbumInfo|BookInfo)|searchBookByLabelsForChineseLibray)|course\/v2\/queryCourseInfor) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/txm.js
 [mitm]
 hostname = readapi.dolphinmedia.cn
 

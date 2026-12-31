@@ -11,7 +11,7 @@ Sub-Store订阅管理器: https://github.com/Peng-YM/Sub-Store
 
 您的APP更新Sub-Store订阅链接时, 将自动发送流量通知.
 
-脚本链接: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Sub-store-parser/DataQuery.js
+脚本链接: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Sub-store-parser/DataQuery.js
 
 ******************************/
 
@@ -48,7 +48,7 @@ async function operator(proxies, client) {
     return proxies;
 }
 
-function parseInfo(resp) { //reference to https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/resource-parser.js
+function parseInfo(resp) { //reference to https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/resource-parser.js
     var sinfo = JSON.stringify(resp.headers || '').replace(/ /g, "").toLowerCase();
     if (sinfo.indexOf("total=") == -1 && sinfo.indexOf("download=") == -1)
         throw new Error('该订阅不包含流量信息');

@@ -17,11 +17,11 @@
 ^http[s]?:\/\/api\.bilibili\.com\/x\/member\/app\/uname\/update\?_device url reject-200
 ^http[s]?:\/\/passport\.bilibili\.com\/x\/passport-login\/revoke url reject
 ^http[s]?:\/\/app\.bilibili\.com\/x\/v2\/splash\/show url reject-dict
-^http[s]?:\/\/((app)|(passport)|(api))\.bilibili\.com\/x\/.*(account\/mine\?|passport-login|vip|show\/tab|account\/myinfo\?).*$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Bilibili/DHYbilibili.js
-^http[s]?:\/\/((app)|(passport)|(api))\.bilibili\.com\/(bilibili|x\/v2|x\/vip|x\/resource|x\/passport).*$ url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Bilibili/CKbilibili.js
+^http[s]?:\/\/((app)|(passport)|(api))\.bilibili\.com\/x\/.*(account\/mine\?|passport-login|vip|show\/tab|account\/myinfo\?).*$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Bilibili/DHYbilibili.js
+^http[s]?:\/\/((app)|(passport)|(api))\.bilibili\.com\/(bilibili|x\/v2|x\/vip|x\/resource|x\/passport).*$ url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Bilibili/CKbilibili.js
 
 #去播放页面Ad原作者脚本库 https://github.com/app2smile/rules
-^https:\/\/app\.bilibili\.com\/bilibili\.app\.(view\.v1\.View\/View|dynamic\.v2\.Dynamic\/DynAll|playurl\.v1\.PlayURL\/PlayView)$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/bilibili-proto.js
+^https:\/\/app\.bilibili\.com\/bilibili\.app\.(view\.v1\.View\/View|dynamic\.v2\.Dynamic\/DynAll|playurl\.v1\.PlayURL\/PlayView)$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/bilibili-proto.js
 
 
 [mitm]

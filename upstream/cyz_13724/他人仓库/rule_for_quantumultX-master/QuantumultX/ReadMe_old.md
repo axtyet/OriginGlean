@@ -6,7 +6,7 @@
 ```
 
 ***ps:***
--->[详细广告屏蔽列表](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/AdBlockList.md)
+-->[详细广告屏蔽列表](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/AdBlockList.md)
 
 --------------------------------
 
@@ -47,32 +47,32 @@ static=Others, Outside, direct, ♻️ 自动选择,🔮 负载均衡,🚀 手�
 ```
 [filter_remote]
 #规则分流修复
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/ReFix.list, tag=ReFix规则修正, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/ReFix.list, tag=ReFix规则修正, update-interval=86400, opt-parser=false, enabled=true
 #广告屏蔽
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/AdBlock.list, force-policy=AdBlock,tag=AdBlock , enabled=true
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/FanQieNovel.list, tag=番茄小说广告, update-interval=86400, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/AdBlock.list, force-policy=AdBlock,tag=AdBlock , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/FanQieNovel.list, tag=番茄小说广告, update-interval=86400, enabled=true
 #苹果服务
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/Apple.list, force-policy=Apple,tag=Apple , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/Apple.list, force-policy=Apple,tag=Apple , enabled=true
 #苹果ios更新屏蔽
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/AppleIOSUpdate.list, force-policy=AppleIOSUpdate,tag=AppleIOSUpdate,enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/AppleIOSUpdate.list, force-policy=AppleIOSUpdate,tag=AppleIOSUpdate,enabled=true
 #微软
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/Microsoft.list, force-policy=Microsoft,tag=Microsoft , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/Microsoft.list, force-policy=Microsoft,tag=Microsoft , enabled=true
 #奈飞
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/Netflix.list, force-policy=Netflix,tag=Netflix , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/Netflix.list, force-policy=Netflix,tag=Netflix , enabled=true
 #油管
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/YouTube.list, force-policy=YouTube,tag=YouTube , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/YouTube.list, force-policy=YouTube,tag=YouTube , enabled=true
 #spotify
 https://raw.githubusercontent.com/DivineEngine/Profiles/master/Quantumult/Filter/StreamingMedia/Music/Spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=false, enabled=true
 #国际媒体
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/GMedia.list, force-policy=GMedia,tag=GMedia , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/GMedia.list, force-policy=GMedia,tag=GMedia , enabled=true
 #国内媒体
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/CMedia.list, force-policy=CMedia,tag=CMedia , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/CMedia.list, force-policy=CMedia,tag=CMedia , enabled=true
 #speedtest测速
 https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list, force-policy=Speedtest,tag=Speedtest , enabled=true
 #国外网站
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/Outside.list, force-policy=Outside,tag=Outside , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/Outside.list, force-policy=Outside,tag=Outside , enabled=true
 #大陆
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/Mainland.list, force-policy=Mainland,tag=Mainland , enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/Mainland.list, force-policy=Mainland,tag=Mainland , enabled=true
 ```
 ```
 [filter_local]
@@ -126,7 +126,7 @@ final, Others
 包含广告屏蔽与fakevip
 ```
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/MyRewrite.conf, tag=zqzess自用rewrite, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/MyRewrite.conf, tag=zqzess自用rewrite, update-interval=86400, opt-parser=false, enabled=true
 ```
 
 **单文件订阅**
@@ -137,57 +137,57 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Quantumul
 
 ```
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/youtube.qxrewrite, tag=youtube广告屏蔽, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/youtube.qxrewrite, tag=youtube广告屏蔽, update-interval=86400, opt-parser=false, enabled=true
 ```
 
 - 百度系app广告屏蔽
 ```
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/baiduAd.qxrewrite, tag=百度系广告屏蔽, update-interval=604800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/baiduAd.qxrewrite, tag=百度系广告屏蔽, update-interval=604800, opt-parser=false, enabled=true
 ```
 - Safari聚合搜索百度引擎版
 ```
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/Qsearch.qxrewrite, tag=safari聚合搜索百度版, update-interval=604800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/Qsearch.qxrewrite, tag=safari聚合搜索百度版, update-interval=604800, opt-parser=false, enabled=true
 ```
 - 聚合搜索mac版-适配多浏览器
 ```
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/QsearchMac.qxrewrite, tag=聚合搜索mac版, update-interval=604800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/QsearchMac.qxrewrite, tag=聚合搜索mac版, update-interval=604800, opt-parser=false, enabled=true
 ```
 - 常规广告屏蔽
 ```
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/MyAdBlock.qxrewrite, tag=zqzess常规广告屏蔽, update-interval=604800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/MyAdBlock.qxrewrite, tag=zqzess常规广告屏蔽, update-interval=604800, opt-parser=false, enabled=true
 ```
 - 番茄小说广告屏蔽
 ```
 [filter_remote]
 # ReFix.list与FanQieNovel.list两个任选一个即可，ReFix.list包含FanQieNovel.list
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/ReFix.list, tag=ReFix规则修正, update-interval=86400, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rules/FanQieNovel.list, update-interval=86400, tag=番茄小说广告, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/ReFix.list, tag=ReFix规则修正, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rules/FanQieNovel.list, update-interval=86400, tag=番茄小说广告, enabled=true
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/FanQieNovel.qxrewrite, tag=番茄小说广告屏蔽, update-interval=604800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/FanQieNovel.qxrewrite, tag=番茄小说广告屏蔽, update-interval=604800, opt-parser=false, enabled=true
 ```
 - 哔哩哔哩重写合集
 ```
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/bilibili.qxrewrite, tag=哔哩哔哩重写合集, update-interval=604800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/bilibili.qxrewrite, tag=哔哩哔哩重写合集, update-interval=604800, opt-parser=false, enabled=true
 ```
 - 酷我音乐vip解锁及广告屏蔽
 ```
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/kuwo.qxrewrite, tag=酷我音乐增强重写, update-interval=604800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/kuwo.qxrewrite, tag=酷我音乐增强重写, update-interval=604800, opt-parser=false, enabled=true
 ```
 - fake vip脚本搬运合集
 ```
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/MyJsRewrite.conf, tag=zqzess自用搬运脚本, update-interval=604800, opt-parser=true, enabled=false
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/MyJsRewrite.conf, tag=zqzess自用搬运脚本, update-interval=604800, opt-parser=true, enabled=false
 ```
 - 谷歌重定向
 ```
 [rewrite_remote]
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/rewrite/googleRedirect.qxrewrite, tag=谷歌重定向, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/rewrite/googleRedirect.qxrewrite, tag=谷歌重定向, update-interval=86400, opt-parser=false, enabled=true
 ```
 </details>
 
@@ -196,8 +196,8 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Quantumul
 ### 完整配置文件
 
 **两个版本配置文件均无定时任务**
-- [简洁版-->](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/zqzess_lite.conf)
-- [策略组复杂带节点地区分类-->](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/QuantumultX/zqzess.conf)
+- [简洁版-->](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/zqzess_lite.conf)
+- [策略组复杂带节点地区分类-->](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/QuantumultX/zqzess.conf)
 
 **使用方法：**
 Quan X主界面，点击右下角风车，然后弹出界面下拉至 配置文件-下载，点击下载,将任一配置文件地址粘贴

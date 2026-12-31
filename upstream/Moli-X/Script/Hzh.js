@@ -1,6 +1,6 @@
 /*
 【华住会签到】作者:@evilbutcher
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/hzh/hzh.js
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/hzh/hzh.js
 
 
 ⚠️【免责声明】
@@ -20,29 +20,29 @@ https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/chec
 【Surge】
 -----------------
 [Script]
-华住会获取签到Cookie = type=http-request, pattern = https:\/\/appgw\.huazhu\.com\/game\/sign_header, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Hzh.js, requires-body=false
-华住会 = type=cron,cronexp=5 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Hzh.js
+华住会获取签到Cookie = type=http-request, pattern = https:\/\/appgw\.huazhu\.com\/game\/sign_header, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Hzh.js, requires-body=false
+华住会 = type=cron,cronexp=5 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Hzh.js
 
 【Loon】
 -----------------
 [Script]
-http-request https:\/\/appgw\.huazhu\.com\/game\/sign_header tag=华住会获取签到Cookie, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Hzh.js, requires-body=false
-cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Hzh.js, tag=华住会
+http-request https:\/\/appgw\.huazhu\.com\/game\/sign_header tag=华住会获取签到Cookie, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Hzh.js, requires-body=false
+cron "5 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Hzh.js, tag=华住会
 
 【Quantumult X】
 -----------------
 [rewrite_local]
-https:\/\/appgw\.huazhu\.com\/game\/sign_header url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Hzh.js
+https:\/\/appgw\.huazhu\.com\/game\/sign_header url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Hzh.js
 
 [task_local]
-5 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Hzh.js, tag=华住会
+5 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Hzh.js, tag=华住会
 
 【All App MitM】
 hostname = appgw.huazhu.com
 
 【Icon】
-透明：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/hzh_tran.png
-彩色：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/picture/hzh.png
+透明：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/hzh_tran.png
+彩色：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/picture/hzh.png
 */
 
 const $ = new API("hzh", true);
@@ -167,7 +167,7 @@ function getCookie() {
 /**
  * OpenAPI
  * @author: Peng-YM
- * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/OpenAPI/README.md
+ * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/OpenAPI/README.md
  */
 function ENV() {
   const isQX = typeof $task !== "undefined";

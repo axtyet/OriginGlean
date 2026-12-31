@@ -9,7 +9,7 @@
 **************************************
 
 [rewrite_local]
-^https:\/\/api(-cn)?\.adapty(tech(-alt)?)?\.(io|com)\/api\/v\d\/sdk\/(analytics\/profiles|attribution\/asa|purchase\/app-store|in-apps\/(apple\/receipt\/validate|purchase-containers)) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/adapty.js
+^https:\/\/api(-cn)?\.adapty(tech(-alt)?)?\.(io|com)\/api\/v\d\/sdk\/(analytics\/profiles|attribution\/asa|purchase\/app-store|in-apps\/(apple\/receipt\/validate|purchase-containers)) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/adapty.js
 
 [mitm]
 hostname = api*.adapty*.io, api*.adaptytech*.com

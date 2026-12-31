@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/glass\.photo\/api\/v\d\/(account|users\/[^\/?]+$|token|membership) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Glass.js
+^https?:\/\/glass\.photo\/api\/v\d\/(account|users\/[^\/?]+$|token|membership) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Glass.js
 
 [mitm]
 hostname = glass.photo

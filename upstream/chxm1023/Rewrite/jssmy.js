@@ -9,7 +9,7 @@
 **************************************
 
 [rewrite_local]
-^https:\/\/scanner\.jianse\.tv\/api\/users url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/jssmy.js
+^https:\/\/scanner\.jianse\.tv\/api\/users url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/jssmy.js
 
 [mitm]
 hostname = scanner.jianse.tv

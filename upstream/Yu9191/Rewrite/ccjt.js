@@ -3,7 +3,7 @@
 
 [rewrite_local]
 
-http://cc.lzjoy.com url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/ccjt.js
+http://cc.lzjoy.com url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/ccjt.js
 
 */
 

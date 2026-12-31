@@ -1,10 +1,10 @@
 /*
 脚本作者：Maasea
-引用地址：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Maasea/Script/Enpass/enpass.js
+引用地址：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Maasea/Script/Enpass/enpass.js
 
 [rewrite_local]
 # Enpass Password Manager解锁订阅 //license.enpass.io
-^https?:\/\/license\.enpass\.io\/api\/v1\/subscription\/me  url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/Enpass/enpass.js
+^https?:\/\/license\.enpass\.io\/api\/v1\/subscription\/me  url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/Enpass/enpass.js
 
 [mitm]
 hostname = license.enpass.io

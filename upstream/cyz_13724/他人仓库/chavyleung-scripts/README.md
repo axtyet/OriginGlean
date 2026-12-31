@@ -29,7 +29,7 @@ Telegram讨论组:[Chavy Scripts Group](https://t.me/chavyscripts)
 ---
 
 # 🧰BoxJs
-<image src="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/BoxJS.gif" width="30%" height="55%">
+<image src="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/BoxJS.gif" width="30%" height="55%">
 
 ## 简介
 A SPA Appliction be used for scripts utils
@@ -38,11 +38,11 @@ A SPA Appliction be used for scripts utils
 安装对应模块/插件后，浏览器访问: [boxjs.com](http://boxjs.com "BoxJs")
 
 ## 安装链接
-  * Shadowrocket: [boxjs.rewrite.surge.sgmodule](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule "BoxJs")
-  * Loon: [boxjs.rewrite.loon.plugin](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.loon.plugin "BoxJs")
-  * Quantumult X: [boxjs.rewrite.quanx.conf](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.quanx.conf "BoxJs")
-  * Surge: [boxjs.rewrite.surge.sgmodule](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule "BoxJs")
-  * Stash: [boxjs.rewrite.stash.stoverride](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.stash.stoverride "BoxJs")
+  * Shadowrocket: [boxjs.rewrite.surge.sgmodule](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule "BoxJs")
+  * Loon: [boxjs.rewrite.loon.plugin](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.loon.plugin "BoxJs")
+  * Quantumult X: [boxjs.rewrite.quanx.conf](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.quanx.conf "BoxJs")
+  * Surge: [boxjs.rewrite.surge.sgmodule](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule "BoxJs")
+  * Stash: [boxjs.rewrite.stash.stoverride](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.stash.stoverride "BoxJs")
 
 ---
 
@@ -104,4 +104,4 @@ A SPA Appliction be used for scripts utils
 1. [CloudFlare](https://www.cloudflare.com/)
 
 # 📃LICENSE
-Copyright © 2019-present chavyleung. This project is [GPL](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/LICENSE) licensed.
+Copyright © 2019-present chavyleung. This project is [GPL](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/LICENSE) licensed.

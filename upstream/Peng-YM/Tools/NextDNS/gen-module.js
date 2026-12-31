@@ -44,6 +44,6 @@ DOMAIN-KEYWORD,nextdns,DIRECT
 link-ip.nextdns.io = server:${servers[0]}
 
 [Script]
-event network-changed script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/NextDNS/next-dns.js
+event network-changed script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/NextDNS/next-dns.js
 `;
 }

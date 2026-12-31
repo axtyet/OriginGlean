@@ -1,11 +1,11 @@
 #!name = 远程资源转换器
 #!desc = 适用于Loon的远程资源转换器
 #!author= 莫离
-#!homepage= https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/Convert/Convert.plugin
-#!icon = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/Converter.png
+#!homepage= https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/Convert/Convert.plugin
+#!icon = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/Converter.png
 #!edit= https://github.com/Moli-X/Resources/edit/main/Loon/Convert/Convert.plugin
 #!home= https://script.hub/ 
-# 使用方法:https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/Convert/README.md 
+# 使用方法:https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/Convert/README.md 
 # 参考链接:https://raw.githubusercontent.com/chengkongyiban/Loon/main/Loon-Gallery/Rewrite_to_Loon.plugin  AND  https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.loon.plugin
 
 #!select = 启用插件随机图标, 启用, 禁用

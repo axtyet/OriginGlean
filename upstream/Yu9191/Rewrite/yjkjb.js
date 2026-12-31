@@ -5,7 +5,7 @@
 [rewrite_local]
 
 
-https://music.hjyywh.com/api/Exam. url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/yjkjb.js
+https://music.hjyywh.com/api/Exam. url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/yjkjb.js
 
 [mitm] 
 

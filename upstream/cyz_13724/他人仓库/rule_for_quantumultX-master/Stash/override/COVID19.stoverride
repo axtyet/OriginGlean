@@ -11,5 +11,5 @@ tiles:
 
 script-providers:
   COVID19:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/covid19/covid19_CLEnv.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/covid19/covid19_CLEnv.js
     interval: 86400

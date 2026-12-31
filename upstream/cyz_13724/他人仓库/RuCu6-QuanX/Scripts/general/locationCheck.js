@@ -1,5 +1,5 @@
 /*
-引用地址 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/IP_API.js
+引用地址 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/IP_API.js
 */
 
 if ($response.statusCode != 200) {

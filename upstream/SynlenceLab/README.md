@@ -40,7 +40,7 @@ Automated, deduplicated proxy rulesets with clean &amp; stable links.
 更新后链接不变：
 
 ```text
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/SynlenceLab/Rules/<平台>/<服务>/<服务>.<后缀>
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/SynlenceLab/Rules/<平台>/<服务>/<服务>.<后缀>
 ```
 
 `_Resolve` 变体：默认 `.list` 的 IP/ASN 规则带 `,no-resolve`（按 IP 段
@@ -54,9 +54,9 @@ QuantumultX 除外：其 IP 行不带 `,no-resolve`（fork 原格式，
 在配置中添加分流规则，引用需要的服务文件：
 
 ```text
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/SynlenceLab/Rules/Shadowrocket/Telegram/Telegram.list
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/SynlenceLab/Rules/Shadowrocket/YouTube/YouTube.list
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/SynlenceLab/Rules/Shadowrocket/China/China.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/SynlenceLab/Rules/Shadowrocket/Telegram/Telegram.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/SynlenceLab/Rules/Shadowrocket/YouTube/YouTube.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/SynlenceLab/Rules/Shadowrocket/China/China.list
 ```
 
 常用组合：`China.list`（直连国内）+ `Proxy.list`（代理其余）+
@@ -68,8 +68,8 @@ Loon 引用 `Rules/Loon/` 下的同名文件。
 Surge 的规则集（Rule Set）支持远程引用 `.list` 文件：
 
 ```text
-RULE-SET,https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/SynlenceLab/Rules/Surge/Telegram/Telegram.list,Proxy
-RULE-SET,https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/SynlenceLab/Rules/Surge/China/China.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/SynlenceLab/Rules/Surge/Telegram/Telegram.list,Proxy
+RULE-SET,https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/SynlenceLab/Rules/Surge/China/China.list,DIRECT
 ```
 
 当某服务包含多条 `IP-ASN` 规则时，Surge 文件会将其合并为末尾的一条
@@ -80,7 +80,7 @@ RULE-SET,https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Synlenc
 引用 `Rules/QuantumultX/` 下的文件，规则类型为 `HOST-…`，策略为服务名：
 
 ```text
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/SynlenceLab/Rules/QuantumultX/Telegram/Telegram.list
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/SynlenceLab/Rules/QuantumultX/Telegram/Telegram.list
 ```
 
 ### Clash / Mihomo
@@ -95,7 +95,7 @@ rule-providers:
   Telegram:
     type: http
     behavior: classical
-    url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/SynlenceLab/Rules/Clash/Telegram/Telegram.yaml"
+    url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/SynlenceLab/Rules/Clash/Telegram/Telegram.yaml"
     path: ./Telegram.yaml
     interval: 86400
 ```
@@ -109,7 +109,7 @@ Stash 引用 `Rules/Stash/<Service>/<Service>.yaml`（与 Clash `classical`
 rule-providers:
   Telegram:
     behavior: classical
-    url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/SynlenceLab/Rules/Stash/Telegram/Telegram.yaml"
+    url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/SynlenceLab/Rules/Stash/Telegram/Telegram.yaml"
     interval: 86400
 ```
 
@@ -126,7 +126,7 @@ Sing-box 引用 `Rules/SingBox/<Service>/<Service>.json`（source 格式，
         "tag": "telegram",
         "type": "remote",
         "format": "source",
-        "url": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/SynlenceLab/Rules/SingBox/Telegram/Telegram.json"
+        "url": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/SynlenceLab/Rules/SingBox/Telegram/Telegram.json"
       }
     ]
   }
@@ -141,7 +141,7 @@ IP/ASN 规则时自动设置 `no_resolve: true`）：
 ```yaml
 rules:
   - rule_set:
-      match: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/SynlenceLab/Rules/Egern/Telegram/Telegram.yaml"
+      match: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/SynlenceLab/Rules/Egern/Telegram/Telegram.yaml"
       policy: Proxy
 ```
 

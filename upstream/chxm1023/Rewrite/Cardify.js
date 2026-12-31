@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/api-growing\.blynkaiapp\.cn\/v\d\/user url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Cardify.js
+^https?:\/\/api-growing\.blynkaiapp\.cn\/v\d\/user url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Cardify.js
 
 [mitm]
 hostname = api-growing.blynkaiapp.cn

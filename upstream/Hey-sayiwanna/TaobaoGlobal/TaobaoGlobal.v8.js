@@ -29,7 +29,7 @@
 function heyGlobal() {
   const url = (typeof $request !== "undefined" && $request && $request.url) || "";
   const SET_KEY = "TaobaoGlobal_settings", POOL_KEY = "TaobaoGlobal_icon_pool", TAB_POOL_KEY = "TaobaoGlobal_tab_pool", MTB_POOL_KEY = "TaobaoGlobal_mtb_pool";
-  const ADSET = "去广告设置", ADSET_ICON = "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Hey-sayiwanna/TaobaoGlobal/adset.png";
+  const ADSET = "去广告设置", ADSET_ICON = "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Hey-sayiwanna/TaobaoGlobal/adset.png";
   const PAGE = "https://guide-acs.m.taobao.com/heyglobal/settings";
   const rStore = (k) => { try { return $persistentStore.read(k); } catch (_) { return null; } };
   const wStore = (v, k) => { try { return $persistentStore.write(v, k); } catch (_) { return false; } };

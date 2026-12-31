@@ -12,7 +12,7 @@
 
 (?<=vip=)false url 302 true
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/chatai.js
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/chatai.js
 
 [mitm] 
 

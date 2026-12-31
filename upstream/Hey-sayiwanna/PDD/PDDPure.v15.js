@@ -23,7 +23,7 @@
   // v5：App 内「去广告设置」
   const SET_KEY = "PDDPure_settings";
   const SET_URL = "https://m.pinduoduo.net/pddpure/settings.html";  // 拼多多会把站内网页统一换到 m.pinduoduo.net 打开
-  const SET_ICON = "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Hey-sayiwanna/PDD/pddpure-settings.png";
+  const SET_ICON = "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Hey-sayiwanna/PDD/pddpure-settings.png";
   const REPO_URL = "https://github.com/Hey-sayiwanna/Surge-Modules";
   const rStore = (k) => { try { return IS_QX ? $prefs.valueForKey(k) : $persistentStore.read(k); } catch (_) { return null; } };
   const wStore = (v, k) => { try { return IS_QX ? $prefs.setValueForKey(v, k) : $persistentStore.write(v, k); } catch (_) { return false; } };

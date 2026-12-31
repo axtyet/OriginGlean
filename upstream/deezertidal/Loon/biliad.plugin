@@ -59,7 +59,7 @@ http-response ^https?:\/\/app\.bilibili\.com\/x\/resource\/show\/tab requires-bo
 #～BiliBili_哔哩哔哩_我的页面处理@ddgksf2013
 http-response ^https?:\/\/app\.bilibili\.com\/x\/v2\/account\/mine requires-body=1,script-path=https://raw.githubusercontent.com/deezertidal/private/master/js-backup/Script/bilibili_json.js
 #～BiliBili_哔哩哔哩_Proto去广告@app2smile
-http-response ^https:\/\/app\.bilibili\.com\/bilibili\.app\.(view\.v1\.View\/View|dynamic\.v2\.Dynamic\/DynAll)$ requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/bilibili-proto.js
+http-response ^https:\/\/app\.bilibili\.com\/bilibili\.app\.(view\.v1\.View\/View|dynamic\.v2\.Dynamic\/DynAll)$ requires-body=1,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/bilibili-proto.js
 #～BiliBili_哔哩哔哩_动态广告@yjqiang
 http-response ^https://app\.bilibili\.com/bilibili\.app\.dynamic\.v2\.Dynamic/DynAll$ requires-body=1,script-path=https://raw.githubusercontent.com/yjqiang/surge_scripts/main/scripts/bilibili/bilibili_dynamic.js
 #～BiliBili_哔哩哔哩_繁体CC字幕转中文简体[自行启用]@ddgksf2013

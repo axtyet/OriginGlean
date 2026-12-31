@@ -1528,9 +1528,9 @@
         {
           "name": "新的重写订阅",
           "descs": [
-            "Surge: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule",
-            "QuanX: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.quanx.conf",
-            "Loon: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.loon.conf"
+            "Surge: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.surge.sgmodule",
+            "QuanX: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.quanx.conf",
+            "Loon: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/rewrite/boxjs.rewrite.loon.conf"
           ]
         },
         {
@@ -1670,7 +1670,7 @@
           "name": "调整",
           "descs": [
             "迁移 吾爱破解、爱奇艺 至原作者订阅: @NobyDa (野比)",
-            "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/NobyDa_BoxJs.json"
+            "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/NobyDa_BoxJs.json"
           ]
         }
       ]
@@ -1889,7 +1889,7 @@
         {
           "name": "调整",
           "descs": [
-            "迁移内置应用至订阅: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/box/chavy.boxjs.json (需要手动更新订阅)"
+            "迁移内置应用至订阅: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/box/chavy.boxjs.json (需要手动更新订阅)"
           ]
         }
       ]
@@ -2092,7 +2092,7 @@
         {
           "name": "调整",
           "descs": [
-            "京东, 请使用野比大佬的订阅: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/NobyDa_BoxJs.json"
+            "京东, 请使用野比大佬的订阅: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/NobyDa_BoxJs.json"
           ]
         }
       ]

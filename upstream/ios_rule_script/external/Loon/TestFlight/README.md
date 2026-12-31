@@ -27,15 +27,15 @@
 #### 规则链接
 **MASTER分支 (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/external/Loon/TestFlight/TestFlight.plugin
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/external/Loon/TestFlight/TestFlight.plugin
 
 **MASTER分支 CDN (每日更新)**
 
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/external/Loon/TestFlight/TestFlight.plugin
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/external/Loon/TestFlight/TestFlight.plugin
 
 **MASTER分支 GHProxy (每日更新)**
 
-https://ghproxy.com/https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/external/Loon/TestFlight/TestFlight.plugin
+https://ghproxy.com/https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/external/Loon/TestFlight/TestFlight.plugin
 
 **RELEASE分支 (不定时更新)**
 
@@ -58,7 +58,7 @@ https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_scri
 
 《TestFlight下载修正》的数据来自以下链接，如与本项目的《TestFlight下载修正》规则混合使用，可能造成部分重写重复。
 
-- https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/Module/TestFlightDownload.sgmodule
+- https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/Module/TestFlightDownload.sgmodule
 
 
 感谢以上规则作者的辛勤付出（排名不分先后）。

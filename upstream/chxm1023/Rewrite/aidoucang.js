@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/api\.aidoucang\.cn\/api\/me url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/aidoucang.js
+^https?:\/\/api\.aidoucang\.cn\/api\/me url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/aidoucang.js
 
 [mitm]
 hostname = api.aidoucang.cn

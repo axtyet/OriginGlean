@@ -201,7 +201,7 @@ function zqzess() {
         }
     })()
     const notify = (title, subtitle, message, rawopts) => {
-        const Opts = (rawopts) => { //Modified from https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/Env.js
+        const Opts = (rawopts) => { //Modified from https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/Env.js
             if (!rawopts) return rawopts
             if (typeof rawopts === 'string') {
                 if (isLoon) return rawopts

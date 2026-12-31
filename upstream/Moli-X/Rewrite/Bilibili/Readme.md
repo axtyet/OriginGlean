@@ -4,7 +4,7 @@
 # 哔哩哔哩自动换区教程
 
 ## ❶ 添加重写：
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Rewrite/Bilibili/AutoBilibili.conf
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Rewrite/Bilibili/AutoBilibili.conf
 
 ## ❷ 添加规则集：
 
@@ -24,22 +24,22 @@ ip-cidr, 203.107.1.1/24, reject
 
 ## ❸ BOXJS设置：添加哔哩哔哩自动换区
 
-BoxJs订阅地址: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/NobyDa_BoxJs.json
+BoxJs订阅地址: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/NobyDa_BoxJs.json
 <p align="left">
-<img src="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Other/bo.png" width="250" height="500" />
+<img src="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Other/bo.png" width="250" height="500" />
 </p>
 
 
 在哔哩哔哩自动换区下面填写策略组名：换区服务 
 <p align="left">
-<img src="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Other/CZ.png" width="250" height="500" />
+<img src="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Other/CZ.png" width="250" height="500" />
 </p>
     
 ## ❹ 温和策略机制处于关闭状态
 
 使用切换地区功能请确保您的QX=>其他设置=>温和策略机制处于关闭状态
 <p align="left">
-<img src="https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Other/mp.png" width="250" height="500" />
+<img src="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Other/mp.png" width="250" height="500" />
 </p>
 
 

@@ -567,7 +567,7 @@ function done(object = {}) {
 
 const log = (...logs) => console.log(logs.join("\n"));
 
-// refer: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tools/XMLParser/xml-parser.js
+// refer: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tools/XMLParser/xml-parser.js
 // refer: https://goessner.net/download/prj/jsonxml/
 class XML {
 	static name = "XML";

@@ -4,7 +4,7 @@
 
 [rewrite_local]
 
-^https:\/\/lcs-mobile-cops\.adobe\.io\/mobile_profile url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/PS.js
+^https:\/\/lcs-mobile-cops\.adobe\.io\/mobile_profile url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/PS.js
 
 [mitm] 
 hostname= lcs-mobile-cops.adobe.io, photos.adobe.io

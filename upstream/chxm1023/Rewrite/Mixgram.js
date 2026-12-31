@@ -11,8 +11,8 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/.+\.cloudfunctions\.net\/validateSubscription url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Mixgram.js
-^https?:\/\/.+\.appsflyersdk\.com\/api\/v\d\/ios\/validate_subscription url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Mixgram.js
+^https?:\/\/.+\.cloudfunctions\.net\/validateSubscription url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Mixgram.js
+^https?:\/\/.+\.appsflyersdk\.com\/api\/v\d\/ios\/validate_subscription url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Mixgram.js
 
 [mitm]
 hostname = *.cloudfunctions.net, *.appsflyersdk.com

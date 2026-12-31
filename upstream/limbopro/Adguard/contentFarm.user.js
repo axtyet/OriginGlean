@@ -16,7 +16,7 @@
 
 // 仅限于屏蔽内容农场在谷歌搜索中出现
 // https://limbopro.com/Adguard/contentFarm/contentFarm.js 实时更新
-// https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/contentFarm/contentFarm.js push 后更新
+// https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/contentFarm/contentFarm.js push 后更新
 // 脚本安装后可自行更改脚本URL路径
 
 var javaScript = document.createElement("script");

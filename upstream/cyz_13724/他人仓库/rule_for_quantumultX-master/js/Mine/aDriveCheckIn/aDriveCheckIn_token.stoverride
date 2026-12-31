@@ -17,5 +17,5 @@ http:
 
 script-providers:
   aDriveCheckIn_cookie:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/aDriveCheckIn/aDriveCheckIn.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/aDriveCheckIn/aDriveCheckIn.js
     interval: 86400

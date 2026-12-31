@@ -13,4 +13,4 @@
 [MITM]
 hostname = *.oracle.bendingspoonsapps.com
 [Script]
-http-response ^https?:\/\/.*\.oracle\.bendingspoonsapps\.com\/v\d\/(users\/.+|purchases\/verify),script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/ReminiLifetime.js, requires-body=true, timeout=60, tag=Remini
+http-response ^https?:\/\/.*\.oracle\.bendingspoonsapps\.com\/v\d\/(users\/.+|purchases\/verify),script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/ReminiLifetime.js, requires-body=true, timeout=60, tag=Remini

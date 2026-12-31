@@ -9,7 +9,7 @@
 
 
 [rewrite_local]
-^https:\/\/api\.xunjiapp\.cn\/whole_user_info_v4 url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Script/xunji61109.js
+^https:\/\/api\.xunjiapp\.cn\/whole_user_info_v4 url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Script/xunji61109.js
 
 
 [mitm]

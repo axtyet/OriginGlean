@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/api\.shuaika\.com\/api\/v\d\/vip$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/shuaika.js
+^https?:\/\/api\.shuaika\.com\/api\/v\d\/vip$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/shuaika.js
 
 [mitm]
 hostname = api.shuaika.com

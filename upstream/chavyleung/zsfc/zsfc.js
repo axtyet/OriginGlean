@@ -12,24 +12,24 @@
  *
  * type: http-request
  * regex: ^https?://(comm\.ams\.game\.qq\.com/ams/ame/amesvr*|bang\.qq\.com/app/speed/mall/main2\?*)
- * script-path: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.js
+ * script-path: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.js
  * requests-body: 1
  *
  * type: cron
  * cron: 0 10 0,21 * * *
- * script-path: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.js
+ * script-path: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.js
  *
  * =============== Surge ===============
- * 掌上飞车Cookie = type=http-request, pattern=^https?://(comm\.ams\.game\.qq\.com/ams/ame/amesvr*|bang\.qq\.com/app/speed/mall/main2\?*), requires-body=true, max-size=-1, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.js, script-update-interval=0, timeout=5
- * 掌上飞车 =type=cron, cronexp="0 10 0,21 * * *", wake-system=1, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.js, script-update-interval=0, timeout=60
+ * 掌上飞车Cookie = type=http-request, pattern=^https?://(comm\.ams\.game\.qq\.com/ams/ame/amesvr*|bang\.qq\.com/app/speed/mall/main2\?*), requires-body=true, max-size=-1, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.js, script-update-interval=0, timeout=5
+ * 掌上飞车 =type=cron, cronexp="0 10 0,21 * * *", wake-system=1, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.js, script-update-interval=0, timeout=60
  *
  * =============== Loon ===============
- * http-request ^https?://(comm\.ams\.game\.qq\.com/ams/ame/amesvr*|bang\.qq\.com/app/speed/mall/main2\?*) script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.js, requires-body=true, timeout=60, tag=掌上飞车Cookie
- * cron "0 10 0,21 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.js, tag=掌上飞车
+ * http-request ^https?://(comm\.ams\.game\.qq\.com/ams/ame/amesvr*|bang\.qq\.com/app/speed/mall/main2\?*) script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.js, requires-body=true, timeout=60, tag=掌上飞车Cookie
+ * cron "0 10 0,21 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.js, tag=掌上飞车
  *
  * =============== Quan X ===============
- * ^https?://(comm\.ams\.game\.qq\.com/ams/ame/amesvr*|bang\.qq\.com/app/speed/mall/main2\?*) url script-request-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.js
- * 0 10 0,21 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/zsfc/zsfc.js, tag=掌上飞车, enabled=true
+ * ^https?://(comm\.ams\.game\.qq\.com/ams/ame/amesvr*|bang\.qq\.com/app/speed/mall/main2\?*) url script-request-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.js
+ * 0 10 0,21 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/zsfc/zsfc.js, tag=掌上飞车, enabled=true
  *
 */
 

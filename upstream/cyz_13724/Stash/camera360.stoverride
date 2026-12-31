@@ -19,6 +19,6 @@ http:
 
 script-providers:
   "camera360_8":
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/cyz_13724/scripts/camera360.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/cyz_13724/scripts/camera360.js
     interval: 86400
 

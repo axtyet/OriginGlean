@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/translator\.felo\.me\/api\/plan\/current url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/Felo.js
+^https?:\/\/translator\.felo\.me\/api\/plan\/current url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/Felo.js
 
 [mitm]
 hostname = translator.felo.me

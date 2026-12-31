@@ -3,7 +3,7 @@
  * 原作者 @Meeta
  * @author: Peng-YM
  * 修改增加多机场信息显示，以及支持多平台，图标。优化通知显示。
- * 更新地址：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Peng-YM/Tasks/flow.js
+ * 更新地址：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Peng-YM/Tasks/flow.js
  * 推荐使用mini图标组：https://github.com/Orz-3/mini
  * @update YangZhaocool
  */

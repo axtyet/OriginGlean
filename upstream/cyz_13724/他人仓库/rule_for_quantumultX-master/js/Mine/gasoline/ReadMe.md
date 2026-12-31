@@ -5,12 +5,12 @@
 
 **需要配合 boxJs 使用**
 ### Panel面板
-[模块订阅](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/gasoline/gasolinePricePanel.sgmodule)
+[模块订阅](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/gasoline/gasolinePricePanel.sgmodule)
 
 ### 定时任务
-[模块订阅](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/gasoline/gasolinePrice.sgmodule)
+[模块订阅](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/gasoline/gasolinePrice.sgmodule)
 
 ### boxJs
 在 boxJs 内填写省份即可
 
-[boxJs应用内订阅](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/boxjs.json)
+[boxJs应用内订阅](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/boxjs.json)

@@ -8,7 +8,7 @@
 [rewrite_local]
 
 
-http://dancefit.dailyyogac.com/dancefit url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/rehanwudao.js
+http://dancefit.dailyyogac.com/dancefit url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/rehanwudao.js
 
 
 **/

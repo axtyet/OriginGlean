@@ -60,7 +60,7 @@ JS脚本：后添加_script-converter-loon.js
   
    **cron=参数使用示例** https://raw.githubusercontent.com/chengkongyiban/shadowrocket/main/Block/task.modulesg?cron=BiliBili+hifini+ali&cronexp=0.8.*.*.*+0.9.*.*.*+0.10.*.*.*&n=test  
   
-   **arg=参数使用示例** https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/app2smile/js/spotify-lyric.jsloon?arg=spotify&argv=appid=useridt;amp;securityKey=password
+   **arg=参数使用示例** https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/app2smile/js/spotify-lyric.jsloon?arg=spotify&argv=appid=useridt;amp;securityKey=password
   
    **其余参数使用示例** https://raw.githubusercontent.com/chengkongyiban/Quantumultx/main/js/i4AdBlock.jsqx?x=info&del=  
 
@@ -69,7 +69,7 @@ JS脚本：后添加_script-converter-loon.js
    **x=**  根据关键词排除规则(即添加注释符#) 多关键词以"+"分隔  
    **nore=**  为IP规则开启不解析域名(即no-resolve,仅需传入nore=)  
 
-   示例 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/QuantumultX/filter/fenliu.listr_parser.list?x=baidu+jd&nore=  
+   示例 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/filter/fenliu.listr_parser.list?x=baidu+jd&nore=  
 
 ## 关于需要开启binary-mode的脚本说明:  
    因为qx重写中对此类脚本没有特殊标记，仅能靠脚本名判断，如Maasea佬的YouTube去广告脚本没有以proto.js结尾，故转换后不会正确识别并开启  
@@ -78,7 +78,7 @@ JS脚本：后添加_script-converter-loon.js
 ## 鸣谢  
 原脚本作者@小白脸  
 脚本修改[*@chengkongyiban*](https://github.com/chengkongyiban)  
-大量借鉴[*@KOP-XIAO*](https://github.com/KOP-XIAO)佬的[resource-parser.js](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/resource-parser.js)  
+大量借鉴[*@KOP-XIAO*](https://github.com/KOP-XIAO)佬的[resource-parser.js](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/resource-parser.js)  
 感谢[*@xream*](https://github.com/xream) 佬提供的[replace-header.js](https://github.com/xream/scripts/raw/main/surge/modules/replace-header/index.js)，[echo-response.js](https://github.com/xream/scripts/raw/main/surge/modules/echo-response/index.js)，[script-converter.js](https://raw.githubusercontent.com/xream/scripts/main/surge/modules/script-converter/script-converter.js)  
 感谢[*@mieqq*](https://github.com/mieqq) 佬提供的[replace-body.js](https://github.com/mieqq/mieqq/raw/master/replace-body.js)  
 插件图标用的 [*@Keikinn*](https://github.com/Keikinn) 佬的 [StickerOnScreen](https://github.com/KeiKinn/StickerOnScreen)项目，以及 [*@Toperlock*](https://github.com/Toperlock) 佬的 [QX图标库](https://github.com/Toperlock/Quantumult/tree/main/icon)项目，感谢  

@@ -1,4 +1,4 @@
-// 引用地址 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/contentFarm/surge_contentFarm_qx.js
+// 引用地址 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/contentFarm/surge_contentFarm_qx.js
 
 let rHead = "<head>";
 let newStyle =

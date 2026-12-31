@@ -2,7 +2,7 @@
 脚本原作：DecoAri
 原作地址：https://github.com/DecoAri/JavaScript/blob/main/Surge/TF_keys.js
 脚本修改：fmz200
-修改地址：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Scripts/TestFlight/AutoJoinTFKeys.js
+修改地址：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/TestFlight/AutoJoinTFKeys.js
 具体使用步骤
 1: 导入插件
 2: 到Mitm页面启用 Mitm over Http2

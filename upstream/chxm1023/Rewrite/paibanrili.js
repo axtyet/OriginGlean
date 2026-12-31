@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/schedule-api\.julanling\.com\/.+\/(get_member_info|vip_detail|get_splash) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/paibanrili.js
+^https?:\/\/schedule-api\.julanling\.com\/.+\/(get_member_info|vip_detail|get_splash) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/paibanrili.js
 
 [mitm]
 hostname = schedule-api.julanling.com

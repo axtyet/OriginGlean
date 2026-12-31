@@ -2,8 +2,8 @@
 #!desc=仅收录国内直连不可用、需走代理节点的 AI 服务
 #!author=lodepuly, fmz200
 #!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/icons/author/NaiSi_01.png
-#!raw-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/wool_scripts/Loon/rule/AI.list
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/icons/author/NaiSi_01.png
+#!raw-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/AI.list
 #!tg-channel=https://t.me/inaisi
 #!date=2026-11-28 02:10:00
 #############################################

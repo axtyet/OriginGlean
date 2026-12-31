@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/apiv2\.somuseai\.com\/userinfo url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/aixiege.js
+^https?:\/\/apiv2\.somuseai\.com\/userinfo url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/aixiege.js
 
 [mitm]
 hostname = apiv2.somuseai.com

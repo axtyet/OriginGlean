@@ -1,8 +1,8 @@
 #!name=财新周刊
 #!desc=解锁订阅，财新去广告
 #!author=莫离
-#!homepage=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/CaixinWeekly.plugin
-#!icon=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Other/CaixinWeekly.png
+#!homepage=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/CaixinWeekly.plugin
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Other/CaixinWeekly.png
 #!edit=https://github.com/Moli-X/Resources/edit/main/Loon/CaixinWeekly.plugin
 
 # 链接参考：https://raw.githubusercontent.com/RuCu6/QuanX/main/Rewrites/Cube/caixin.snippet

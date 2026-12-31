@@ -2,20 +2,20 @@
 #!desc = 去除爱奇艺&腾讯视频&芒果TV&优酷
 #!openUrl = 
 #!author = Cube
-#!homepage = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/Cnftp.plugin
-#!icon = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/AdBlocker.png
+#!homepage = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/Cnftp.plugin
+#!icon = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/AdBlocker.png
 #!edit = https://github.com/Moli-X/Resources/edit/main/Loon/Cnftp.plugin
 #!update = 2024-07-16 23:15
 
 # 原链接:https://raw.githubusercontent.com/RuCu6/QuanX/main/Rewrites/Cube/cnftp.snippet
 
 # 以下去广告已被挑出,单独配置
-# 微博去广告:https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/Weibo.plugin
-# 小红书去广告:https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/XHS.plugin
-# YouTube去广告:https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/YouTube.plugin
-# 知乎去广告:https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/Zhuihu.plugin
-# 屏蔽系统更新https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/Update.plugin
-# 高德地图广告:https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/Gaode.plugin
+# 微博去广告:https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/Weibo.plugin
+# 小红书去广告:https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/XHS.plugin
+# YouTube去广告:https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/YouTube.plugin
+# 知乎去广告:https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/Zhuihu.plugin
+# 屏蔽系统更新https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/Update.plugin
+# 高德地图广告:https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/Gaode.plugin
 
 
 

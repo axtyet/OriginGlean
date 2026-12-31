@@ -2,7 +2,7 @@
             
 [rewrite_local]
 # YouDaoDictionary - 网易有道词典
-^https:\/\/dict\.youdao\.com\/vip\/user\/status url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/YDictionary.js
+^https:\/\/dict\.youdao\.com\/vip\/user\/status url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/YDictionary.js
 [mitm]
 hostname= dict.youdao.com
 ***********************************/

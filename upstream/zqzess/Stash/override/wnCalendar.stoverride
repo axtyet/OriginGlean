@@ -11,5 +11,5 @@ tiles:
 
 script-providers:
   wnCalendar:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/js/Mine/wnCalendar/wnCalendar.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/js/Mine/wnCalendar/wnCalendar.js
     interval: 86400

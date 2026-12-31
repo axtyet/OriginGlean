@@ -3,16 +3,16 @@
  * hostname = user-api-prd-mx.wandafilm.com
  *
  * # Surge
- * Rewrite: wanda = type=http-request,pattern=^https:\/\/user-api-prd-mx\.wandafilm\.com,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wanda/wanda.cookie.js,debug=true
- * Tasks: wanda-签到 = type=cron,cronexp=10 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wanda/wanda.js,wake-system=true
+ * Rewrite: wanda = type=http-request,pattern=^https:\/\/user-api-prd-mx\.wandafilm\.com,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wanda/wanda.cookie.js,debug=true
+ * Tasks: wanda-签到 = type=cron,cronexp=10 0 * * *,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wanda/wanda.js,wake-system=true
  *
  * # QuanX
- * ^https:\/\/user-api-prd-mx\.wandafilm\.com url script-request-header https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wanda/wanda.cookie.js
- * 10 0 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wanda/wanda.js, tag=wanda-签到
+ * ^https:\/\/user-api-prd-mx\.wandafilm\.com url script-request-header https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wanda/wanda.cookie.js
+ * 10 0 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wanda/wanda.js, tag=wanda-签到
  *
  * # Loon
- * http-request ^https:\/\/user-api-prd-mx\.wandafilm\.com script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wanda/wanda.cookie.js, tag=万达电影
- * cron "10 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chavyleung/wanda/wanda.js
+ * http-request ^https:\/\/user-api-prd-mx\.wandafilm\.com script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wanda/wanda.cookie.js, tag=万达电影
+ * cron "10 0 * * *" script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chavyleung/wanda/wanda.js
  * 
  * # 获取方式:进入签到页面获取，网页端:https://act-m.wandacinemas.com/2005/17621a8caacc4d190dadd/
  */

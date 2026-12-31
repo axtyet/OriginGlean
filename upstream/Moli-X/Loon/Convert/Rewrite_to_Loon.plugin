@@ -1,8 +1,8 @@
 #!name = 远程资源转换器
 #!desc = 适用于Loon的远程资源转换器
 #!author= chengkongyiban
-#!homepage= https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Loon/Convert/README.md
-#!icon = https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/Converter.png
+#!homepage= https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Loon/Convert/README.md
+#!icon = https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/Converter.png
 #!source=https://raw.githubusercontent.com/chengkongyiban/Loon/main/Loon-Gallery/Rewrite_to_Loon.plugin
 #!Edit=https://github.com/Moli-X/Resources/edit/main/Loon/Convert/Rewrite_to_Loon.plugin
 #!select = 启用插件随机图标, 启用, 禁用

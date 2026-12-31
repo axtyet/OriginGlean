@@ -1,7 +1,7 @@
 /*
 
 [rewrite_local]
-^https?:\/\/api\.everyday\.app\/users url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Guding88/Script/everyday.js
+^https?:\/\/api\.everyday\.app\/users url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Guding88/Script/everyday.js
 
 [MITM]
 hostname = api.every.day.app

@@ -1,7 +1,7 @@
 /*
 加密来源 @PayNe
 [rewrite_local]
-^https?:\/\/api\.x-storm\.com\/app\/user-profile\/$ url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/sniffer.js
+^https?:\/\/api\.x-storm\.com\/app\/user-profile\/$ url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/sniffer.js
 
 [mitm]
 hostname = *.x-storm.com

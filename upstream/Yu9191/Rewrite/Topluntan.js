@@ -5,7 +5,7 @@ Top论坛
 [rewrite_local]
 
 
-https://super.toppps.com/app-api/v1/toppps/(live/getLiveSpaceDetailsV|products) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/Topluntan.js
+https://super.toppps.com/app-api/v1/toppps/(live/getLiveSpaceDetailsV|products) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/Topluntan.js
 
 [mitm] 
 

@@ -1,7 +1,7 @@
 /*
 电话助手通杀 
 [rewrite_local]
-https://kkyun.com/api/(accounts|numbers|apps)/(user|start_task) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/dhzs.js
+https://kkyun.com/api/(accounts|numbers|apps)/(user|start_task) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/dhzs.js
 [mitm]
 hostname = kkyun.com
 

@@ -10,7 +10,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/www\.focustodo\.net\/v\d+\/user\/(config|expired-d) url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/PomodoroToDo.js
+^https?:\/\/www\.focustodo\.net\/v\d+\/user\/(config|expired-d) url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/PomodoroToDo.js
 
 [mitm]
 hostname = www.focustodo.net

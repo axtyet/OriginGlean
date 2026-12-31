@@ -3,7 +3,7 @@
 
 [rewrite_local]
 
-http://www.yunshangxiezuo.com/api/getAuthenticate_2 url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/ysxz.js
+http://www.yunshangxiezuo.com/api/getAuthenticate_2 url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/ysxz.js
 
 [mitm]
 hostname = www.yunshangxiezuo.com

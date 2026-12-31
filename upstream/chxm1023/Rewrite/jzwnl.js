@@ -11,7 +11,7 @@
 **************************************
 
 [rewrite_local]
-^https?:\/\/calendarsrv\.iwzwh\.com\/api\/.+\/user\/getvipinfo url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/jzwnl.js
+^https?:\/\/calendarsrv\.iwzwh\.com\/api\/.+\/user\/getvipinfo url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/jzwnl.js
 
 [mitm]
 hostname = calendarsrv.iwzwh.com

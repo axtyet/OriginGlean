@@ -117,8 +117,8 @@ DOMAIN,acs4baichuan.m.taobao.com,DIRECT
 ^https?:\/\/web\.xinyifm\.cn\/oss\/xc-app-assets\/images\/lynx\/shopping-rebate\/tab_shopping_rebate_guide\.svga reject
 
 [Script]
-http-request ^https?:\/\/(?:(?:tm\.sigmob\.cn|c\.tobidad\.cn|c\.etoolads\.cn)\/strategy\/|api-access\.pangolin-sdk-toutiao(?:-b|1)?\.com\/api\/ad\/union\/(?:mediation\/exchange|sdk\/get_ads)\/) script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Hey-sayiwanna/Xiaocan/XiaocanPure.Gate.v13.js, requires-body=false, timeout=5, tag=小蚕开屏收起时机
-http-response ^https?:\/\/gw\.xiaocantech\.com\/rpc(?:\?|$) script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Hey-sayiwanna/Xiaocan/XiaocanPure.v17.js, requires-body=true, timeout=8, argument=[{kk},{jg}], tag=小蚕去广告
+http-request ^https?:\/\/(?:(?:tm\.sigmob\.cn|c\.tobidad\.cn|c\.etoolads\.cn)\/strategy\/|api-access\.pangolin-sdk-toutiao(?:-b|1)?\.com\/api\/ad\/union\/(?:mediation\/exchange|sdk\/get_ads)\/) script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Hey-sayiwanna/Xiaocan/XiaocanPure.Gate.v13.js, requires-body=false, timeout=5, tag=小蚕开屏收起时机
+http-response ^https?:\/\/gw\.xiaocantech\.com\/rpc(?:\?|$) script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Hey-sayiwanna/Xiaocan/XiaocanPure.v17.js, requires-body=true, timeout=8, argument=[{kk},{jg}], tag=小蚕去广告
 
 [Mitm]
 hostname = gw.xiaocantech.com, web.xinyifm.cn, api-access.pangolin-sdk-toutiao.com, api-access.pangolin-sdk-toutiao1.com, api-access.pangolin-sdk-toutiao-b.com, log-api.pangolin-sdk-toutiao.com, log-api.pangolin-sdk-toutiao-b.com, c.tobidad.cn, c.etoolads.cn, mi.gdt.qq.com, v2.gdt.qq.com, tm.sigmob.cn, adservice.sigmob.cn, dc.sigmob.cn, sdk-api.beizi.biz, sdk-report.beizi.biz, sdkconf.adbiding.com, bid.adbiding.com, sdkconf.buluken.com, bid.buluken.com, mssdk.volces.com, tnc3-alisc1.zijieapi.com, buryingapi.xiaocantech.com, sensorsdata.xiaocanapp.com

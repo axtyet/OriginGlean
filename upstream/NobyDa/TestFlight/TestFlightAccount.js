@@ -19,19 +19,19 @@ Surge4 添加脚本：
 *********************************
 
 Surge模块地址：
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Surge/Module/TestFlightAccount.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/Module/TestFlightAccount.sgmodule
 
 *********************************
 QuantumultX 添加脚本：
 *********************************
 
 QuantumultX重写引用地址：
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/TestFlight/TestFlightAccount.js
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/TestFlight/TestFlightAccount.js
 
 注：以上引用地址需要打开并使用KOP-XIAO资源解析器，如没有解析器请使用脚本配置：
 
 [rewrite_local]
-^https:\/\/testflight\.apple\.com\/v\d\/(app|account|invite)s\/ url script-analyze-echo-response https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/TestFlight/TestFlightAccount.js
+^https:\/\/testflight\.apple\.com\/v\d\/(app|account|invite)s\/ url script-analyze-echo-response https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/TestFlight/TestFlightAccount.js
 
 [mitm]
 hostname = testflight.apple.com
@@ -41,7 +41,7 @@ Loon 添加脚本：
 *********************************
 
 Loon插件地址：
-https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/NobyDa/Loon/Loon_TF_Account.plugin
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Loon/Loon_TF_Account.plugin
 
 *********************************/
 

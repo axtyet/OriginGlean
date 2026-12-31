@@ -1,12 +1,12 @@
 #Title: AWAvenue Ads Rule (Only.Ads)
 #--------------------------------------
-#Total lines: 680
+#Total lines: 682
 #Version: 1.8.0-release
-#Update time: 2026-12-29 02:52:01 UTC+8
-#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
+#Update time: 2026-12-30 22:03:39 UTC+8
+#Update content: 细分拦截极光广告sdk域名
 
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
-#License: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/TG-Twilight/LICENSE
+#License: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/TG-Twilight/LICENSE
 
 
 #This rule is only used with AdClose
@@ -567,6 +567,8 @@ domain, smad.ms.zhangyue.net
 domain, smartad.10010.com
 domain, sms.ads.oppomobile.com
 domain, ssapi.anythinktech.com
+domain, ssp-sdk-api.jiguang.cn
+domain, ssp-sdk-status.jiguang.cn
 domain, ssp.cloooud.com
 domain, static-s.iqiyi.com
 domain, static.ads-twitter.com

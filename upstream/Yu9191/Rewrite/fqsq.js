@@ -2,7 +2,7 @@
 番茄闪轻
 [rewrite_local]
 
-https://tomato-health.imfasting.cn/api/user_info url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/fqsq.js
+https://tomato-health.imfasting.cn/api/user_info url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/fqsq.js
 
 [mitm]
 hostname = tomato-health.imfasting.cn

@@ -11,7 +11,7 @@
 
 [rewrite_local]
 
-^https:\/\/.*\.sharedaka\.com url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/xcx/xiaodaka.js
+^https:\/\/.*\.sharedaka\.com url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/xcx/xiaodaka.js
 
 [mitm]
 

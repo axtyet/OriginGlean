@@ -8,7 +8,7 @@
 
 [rewrite_local]
 
-^https:\/\/www2\.tigeroom\.com url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/chxm1023/Rewrite/zpqlds.js
+^https:\/\/www2\.tigeroom\.com url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/chxm1023/Rewrite/zpqlds.js
 
 [mitm] 
 

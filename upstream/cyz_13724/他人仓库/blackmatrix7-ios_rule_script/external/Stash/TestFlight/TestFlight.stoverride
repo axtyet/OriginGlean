@@ -25,6 +25,6 @@ http:
 
 script-providers:
   tf_download.js_17e9174f:
-    url: https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/source/javascript/043922e05c79445b6da818d0864c1b7d.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/source/javascript/043922e05c79445b6da818d0864c1b7d.js
     interval: 86400
 

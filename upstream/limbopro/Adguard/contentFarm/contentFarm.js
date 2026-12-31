@@ -18,7 +18,7 @@
  
 /* 源码地址
 // https://limbopro.com/Adguard/contentFarm/contentFarm.js 每日更新；供 Quantumult X / Surge 等代理软件调用；
-// https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/limbopro/Adguard/contentFarm/contentFarm.js push 后更新至GitHub 方便查看历史更新内容
+// https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/contentFarm/contentFarm.js push 后更新至GitHub 方便查看历史更新内容
 */
 
 /*

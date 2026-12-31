@@ -61,7 +61,7 @@
 
 #### 2020-07-10
 > ##### 更新
-> - 订阅转换器引用[KOP-XIAO的资源转换器](https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/KOP-XIAO/Scripts/resource-parser.js)（我就简单的支持了surge，就测试过vmess格式的订阅）
+> - 订阅转换器引用[KOP-XIAO的资源转换器](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/KOP-XIAO/Scripts/resource-parser.js)（我就简单的支持了surge，就测试过vmess格式的订阅）
 
 #### 2020-07-08
 > ##### 新增

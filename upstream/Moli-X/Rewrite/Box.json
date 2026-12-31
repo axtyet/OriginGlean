@@ -2,7 +2,7 @@
   "id": "Moli",  
   "name": "莫离自用订阅",  
   "author": "@Moli-X",  
-  "icon": "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/XX100.png",  
+  "icon": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/XX100.png",  
   "repo": "https://github.com/Moli-X",  
   "apps": 
     [  
@@ -318,7 +318,7 @@
            "install": {
              "Surge": "",
              "QuanX": "quantumult-x:///add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2Fchavyleung%2Fscripts%2Fraw%2Fmaster%2Fbox%2Frewrite%2Fboxjs.rewrite.quanx.conf%2Ctag%3Dboxjs%22%5D%7D",
-             "Loon": "loon://import?plugin=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/zqzess/Loon/Plugin/DaysMatter.plugin",
+             "Loon": "loon://import?plugin=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/zqzess/Loon/Plugin/DaysMatter.plugin",
              "Shadowrocket": "",
              "Stash": ""
            }
@@ -458,8 +458,8 @@
 			"author": "@BiliUniverse",
 			"repo": "https://github.com/BiliUniverse/ADBlock",
 			"icons":[
-				"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/ADBlock/database/icon_circled_108x.png",
-				"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/ADBlock/database/icon_circled_108x.png"
+				"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/ADBlock/database/icon_circled_108x.png",
+				"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/ADBlock/database/icon_circled_108x.png"
 			]
 		},
 	    {
@@ -710,8 +710,8 @@
 		     "author": "@BiliUniverse",
 		      "repo": "https://github.com/BiliUniverse/Enhanced",
 		     "icons": [
-			  "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png",
-			  "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png"
+			  "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png",
+			  "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png"
 		      ]
 		},
 {
@@ -815,8 +815,8 @@
 			 "author": "@BiliUniverse",
 			 "repo": "https://github.com/BiliUniverse/Global",
 			 "icons": [
-				"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Global/database/icon_circled_108x.png",
-				"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Global/database/icon_circled_108x.png"
+				"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Global/database/icon_circled_108x.png",
+				"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Global/database/icon_circled_108x.png"
 			]
 		},
 		{
@@ -1052,8 +1052,8 @@
 			"author": "@BiliUniverse",
 			"repo": "https://github.com/BiliUniverse/Enhanced",
 			"icons": [
-				"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png",
-				"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png"
+				"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png",
+				"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png"
 			]
 		},
 		{
@@ -1227,8 +1227,8 @@
 			"author": "@BiliUniverse",
 			"repo": "https://github.com/BiliUniverse/Enhanced/tree/beta",
 			"icons": [
-				"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png",
-				"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png"
+				"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png",
+				"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png"
 			]
 		},
 		
@@ -1348,8 +1348,8 @@
 			"author": "@BiliUniverse",
 			"repo": "https://github.com/BiliUniverse/Enhanced",
 			"icons": [
-				"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png",
-				"https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png"
+				"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png",
+				"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BiliUniverse/Enhanced/database/icon_circled_108x.png"
 			]
 		}
 

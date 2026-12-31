@@ -10,27 +10,27 @@ function main(params) {
 function overwriteRules(params) {
 
     const ruleProviders = {
-        Direct:      {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Direct/Direct.yaml"          , path: "./RuleSet/Direct.yaml"      , interval: 86400, },
-        Taida:       {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Taida.yaml"                               , path: "./RuleSet/Taida.yaml"       , interval: 86400, },
-        Lan:         {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Lan/Lan.yaml"                , path: "./RuleSet/Lan.yaml"         , interval: 86400, },
-        Google:      {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Google/Google.yaml"          , path: "./RuleSet/Google.yaml"      , interval: 86400, },
+        Direct:      {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Direct/Direct.yaml"          , path: "./RuleSet/Direct.yaml"      , interval: 86400, },
+        Taida:       {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Taida.yaml"                               , path: "./RuleSet/Taida.yaml"       , interval: 86400, },
+        Lan:         {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Lan/Lan.yaml"                , path: "./RuleSet/Lan.yaml"         , interval: 86400, },
+        Google:      {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Google/Google.yaml"          , path: "./RuleSet/Google.yaml"      , interval: 86400, },
         Unbreak:     {type: "http",behavior: "classical", url: "https://cdn.jsdelivr.net/gh/DivineEngine/Profiles@master/Clash/RuleSet/Unbreak.yaml"                    , path: "./RuleSet/Unbreak.yaml"     , interval: 86400, },
-        OpenAI:      {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/OpenAI/OpenAI.yaml"          , path: "./RuleSet/OpenAI.yaml"      , interval: 86400, },
-        Bing:        {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Bing.yaml"                                , path: "./RuleSet/Bing.yaml"        , interval: 86400, },
-        Microsoft:   {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Microsoft.yaml"                           , path: "./RuleSet/Microsoft.yaml"   , interval: 86400, },
+        OpenAI:      {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/OpenAI/OpenAI.yaml"          , path: "./RuleSet/OpenAI.yaml"      , interval: 86400, },
+        Bing:        {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Bing.yaml"                                , path: "./RuleSet/Bing.yaml"        , interval: 86400, },
+        Microsoft:   {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Microsoft.yaml"                           , path: "./RuleSet/Microsoft.yaml"   , interval: 86400, },
         Github:      {type: "http",behavior: "classical", url: "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/GitHub/GitHub.yaml"         , path: "./RuleSet/Github.yaml"      , interval: 86400, },
-        GitLab:      {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/GitLab/GitLab.yaml"          , path: "./RuleSet/GitLab.yaml"      , interval: 86400, },
-        YouTube:     {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/YouTube/YouTube.yaml"        , path: "./RuleSet/YouTube.yaml"     , interval: 86400, },
-        Video:       {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Video.yaml"                               , path: "./RuleSet/Video.yaml"       , interval: 86400, },
+        GitLab:      {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/GitLab/GitLab.yaml"          , path: "./RuleSet/GitLab.yaml"      , interval: 86400, },
+        YouTube:     {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/YouTube/YouTube.yaml"        , path: "./RuleSet/YouTube.yaml"     , interval: 86400, },
+        Video:       {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Video.yaml"                               , path: "./RuleSet/Video.yaml"       , interval: 86400, },
         Telegram:    {type: "http",behavior: "classical", url: "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/Telegram/Telegram.yaml"     , path: "./RuleSet/Telegram.yaml"    , interval: 86400, },
-        Discord:     {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Discord.yaml"                             , path: "./RuleSet/Discord.yaml"     , interval: 86400, },
-        Global:      {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Global.yaml"                              , path: "./RuleSet/Global.yaml"      , interval: 86400, },
+        Discord:     {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Discord.yaml"                             , path: "./RuleSet/Discord.yaml"     , interval: 86400, },
+        Global:      {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Global.yaml"                              , path: "./RuleSet/Global.yaml"      , interval: 86400, },
         China:       {type: "http",behavior: "classical", url: "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/China/China.yaml"           , path: "./RuleSet/China.yaml"       , interval: 86400, },
         ChinaIP:     {type: "http",behavior: "ipcidr"   , url: "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@release/rule/Clash/ChinaIPs/ChinaIPs_IP.yaml"  , path: "./RuleSet/ChinaIP.yaml"     , interval: 86400, },
-        Advertising: {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Advertising/Advertising.yaml", path: "./RuleSet/Advertising.yaml" , interval: 86400, },
-        Privacy:     {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/ios_rule_script/rule/Clash/Hijacking/Hijacking.yaml"    , path: "./RuleSet/Privacy.yaml"     , interval: 86400, },
-        HKlist:      {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/HKlist.yaml"                              , path: "./RuleSet/HKlist.yaml"      , interval: 86400, },
-        Trendmicro:  {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Clash/Rules/Trendmicro.yaml"                          , path: "./RuleSet/Trendmicro.yaml"  , interval: 86400, },
+        Advertising: {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Advertising/Advertising.yaml", path: "./RuleSet/Advertising.yaml" , interval: 86400, },
+        Privacy:     {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ios_rule_script/rule/Clash/Hijacking/Hijacking.yaml"    , path: "./RuleSet/Privacy.yaml"     , interval: 86400, },
+        HKlist:      {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/HKlist.yaml"                              , path: "./RuleSet/HKlist.yaml"      , interval: 86400, },
+        Trendmicro:  {type: "http",behavior: "classical", url: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Clash/Rules/Trendmicro.yaml"                          , path: "./RuleSet/Trendmicro.yaml"  , interval: 86400, },
         Anti:        {type: "http",behavior: "domain"   , url: "https://anti-ad.net/clash.yaml"                                                                         , path: "./RuleSet/Anti.yaml"        , interval: 86400, },
 		};
     const rules = [
@@ -135,7 +135,7 @@ function overwriteProxyGroups(params) {
             name: "中达监控",
             type: "select",
             proxies: ["PASS","DIRECT", "REJECT"],
-            icon: "https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Icon/Image/TrendMicro.png"
+            icon: "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Icon/Image/TrendMicro.png"
         },
         {
             name: "广告拦截",

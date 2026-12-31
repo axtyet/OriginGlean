@@ -2,7 +2,7 @@
  * 脚本名称：请求重放
  * 脚本说明：此脚本用于调试 Api 接口服务
  * 更新时间：2024-05-08
- * BoxJs地址：https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/boxjs/fokit.boxjs.json
+ * BoxJs地址：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/boxjs/fokit.boxjs.json
 
 -------------- Quantumult X 配置 --------------
 
@@ -10,10 +10,10 @@
 hostname = m.360.cn
 
 [rewrite_local]
-^https:\/\/m\.360\.cn url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/reRequest.js
+^https:\/\/m\.360\.cn url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/reRequest.js
 
 [task_local]
-7 7 7 7 7 https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/scripts/reRequest.js, tag=请求重放, img-url=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Fokit/images/debug.png?raw=true, enabled=true
+7 7 7 7 7 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/scripts/reRequest.js, tag=请求重放, img-url=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Fokit/images/debug.png?raw=true, enabled=true
 
  */
 

@@ -3,7 +3,7 @@
 #  https://t.me/QuantX  
 
 [rewrite_local]
-^https:\/\/photos\.adobe\.io\/v2\/accounts* url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Moli-X/Script/Lightroom.js
+^https:\/\/photos\.adobe\.io\/v2\/accounts* url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Moli-X/Script/Lightroom.js
 
 [mitm]
 hostname= lcs-mobile-cops.adobe.io, photos.adobe.io

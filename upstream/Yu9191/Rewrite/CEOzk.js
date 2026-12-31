@@ -6,7 +6,7 @@ CEO周课
 
 [rewrite_local]
 
-https://user.xiaozaoapp.com/app/ceouser/loginAuto url script-response-body https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/Yu9191/Rewrite/CEOzk.js
+https://user.xiaozaoapp.com/app/ceouser/loginAuto url script-response-body https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/Yu9191/Rewrite/CEOzk.js
 
 [mitm] 
 

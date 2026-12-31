@@ -3,7 +3,7 @@
 
 【仓库地址】https://github.com/evilbutcher/QuantumultX/tree/master（欢迎star🌟）
 
-【BoxJs】https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/evilbutcher.boxjs.json
+【BoxJs】https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/evilbutcher.boxjs.json
 
 【致谢】
 本脚本使用了Chavy的Env.js，感谢！
@@ -24,18 +24,18 @@ BoxJs填写地区即可食用。
 【Quantumult X】
 ————————————————
 [task_local]
-5 8 * * * https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/hjjc/hjjc.js
+5 8 * * * https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/hjjc/hjjc.js
 
 【Surge】
 ————————————————
 [Script]
-环境辐射检测 = type=cron,cronexp=5 0 * * *,wake-system=1,timeout=20,script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/hjjc/hjjc.js
+环境辐射检测 = type=cron,cronexp=5 0 * * *,wake-system=1,timeout=20,script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/hjjc/hjjc.js
 
 
 【Loon】
 ————————————————
 [Script]
-cron "5 0 * * *" tag=环境辐射检测, script-path=https://raw.githubusercontent.com/axtyet/Luminous/main/upstream/evilbutcher/check_in/hjjc/hjjc.js
+cron "5 0 * * *" tag=环境辐射检测, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/evilbutcher/check_in/hjjc/hjjc.js
 
 */
 
