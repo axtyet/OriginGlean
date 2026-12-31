@@ -24,6 +24,7 @@ MAPPINGS = [
     ("Cats-Team/AdRules", "main", "Cats-Team"),
     ("Moli-X/Resources", "main", "Moli-X"),
     ("Maasea/sgmodule", "master", "Maasea"),
+    ("fkingikelee/fkikelee", "main", "Kelee"),
     ("SynlenceLab/SynlenceRule", "main", "SynlenceLab"),
     ("TG-Twilight/AWAvenue-Ads-Rule", "main", "TG-Twilight"),
     ("Hey-sayiwanna/Surge-Modules", "main", "Hey-sayiwanna"),
@@ -68,7 +69,7 @@ MAPPINGS = [
 
 AUTHORS = [
     "ACL4SSR", "Cats-Team", "DivineEngine", 
-    "Fokit", "KOP-XIAO", "Keywos", "Maasea", "Moli-X",
+    "Fokit", "KOP-XIAO", "Kelee", "Keywos", "Maasea", "Moli-X",
     "NobyDa", "Peng-YM", "Repcz", "RuCu6", "VirgilClyne", "Yu9191",
     "app2smile", "chavyleung", "chxm1023", 
     "evilbutcher", "ios_rule_script", "limbopro",
