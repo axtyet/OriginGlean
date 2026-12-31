@@ -42,7 +42,7 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 
 ## 已停更的镜像（保留，不再同步）
 
-`upstream/DivineEngine`、`upstream/Keywos`、`upstream/RuCu6`、`upstream/Yu9191`、`upstream/sooyaabo`
+`upstream/DivineEngine`、`upstream/Keywos`、`upstream/RuCu6`、`upstream/sooyaabo`
 
 ## 说明
 

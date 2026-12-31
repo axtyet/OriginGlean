@@ -67,7 +67,7 @@ MAPPINGS = [
 AUTHORS = [
     "ACL4SSR", "Cats-Team", "DivineEngine", 
     "Fokit", "KOP-XIAO", "Kelee", "Keywos", "Maasea", "Moli-X",
-    "NobyDa", "Peng-YM", "Repcz", "RuCu6", "VirgilClyne", "Yu9191",
+    "NobyDa", "Peng-YM", "Repcz", "RuCu6", "VirgilClyne",
     "app2smile", "chavyleung",
     "evilbutcher", "ios_rule_script", "limbopro",
     "sooyaabo", "wool_scripts", "yqc007", "zqzess", "SynlenceLab", "TG-Twilight", "Hey-sayiwanna", "xingjiu29",
@@ -120,10 +120,25 @@ def build_subs():
 
 SUBS = build_subs()
 
+# fast prefilter: most mirrored files (rule lists etc.) contain no links
+# at all; scanning all SUBS against every file made each hourly run take
+# over an hour after the 37 xingjiu29 mirrors were added.
+_MARKERS = ("raw.githubusercontent.com", "github.com", "jsdelivr.net",
+            "axtyet/")
+_SUBS_BY_MARKER = {m: [(a, b) for a, b in SUBS if m in a] for m in _MARKERS}
+
 def rewrite_text(text):
-    for a, b in SUBS:
-        if a in text:
-            text = text.replace(a, b)
+    hits = [m for m in _MARKERS if m in text]
+    if not hits:
+        return text
+    seen = set()
+    for m in hits:
+        for a, b in _SUBS_BY_MARKER[m]:
+            if a in seen:
+                continue
+            seen.add(a)
+            if a in text:
+                text = text.replace(a, b)
     return text
 
 def rewrite_tree(root="."):
