@@ -3,9 +3,6 @@ import os
 
 # (upstream owner/repo, branch, mirror path under upstream/)
 MAPPINGS = [
-    ("chxm1023/Rewrite", "main", "chxm1023/Rewrite"),
-    ("chxm1023/Advertising", "main", "chxm1023/Advertising"),
-    ("chxm1023/Script_X", "main", "chxm1023/Script_X"),
     ("yqc007/QuantumultX", "master", "yqc007"),
     ("Peng-YM/QuanX", "master", "Peng-YM"),
     ("NobyDa/Script", "master", "NobyDa"),
@@ -71,7 +68,7 @@ AUTHORS = [
     "ACL4SSR", "Cats-Team", "DivineEngine", 
     "Fokit", "KOP-XIAO", "Kelee", "Keywos", "Maasea", "Moli-X",
     "NobyDa", "Peng-YM", "Repcz", "RuCu6", "VirgilClyne", "Yu9191",
-    "app2smile", "chavyleung", "chxm1023", 
+    "app2smile", "chavyleung",
     "evilbutcher", "ios_rule_script", "limbopro",
     "sooyaabo", "wool_scripts", "yqc007", "zqzess", "SynlenceLab", "TG-Twilight", "Hey-sayiwanna", "xingjiu29",
 ]

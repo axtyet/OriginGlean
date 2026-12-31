@@ -27,12 +27,11 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 | `upstream/NobyDa` | [NobyDa/Script](https://github.com/NobyDa/Script) | iOS 代理工具脚本（Surge/Quantumult X 等） |
 | `upstream/Peng-YM` | [Peng-YM/QuanX](https://github.com/Peng-YM/QuanX) | Quantumult X / Loon / Surge / Shadowrocket 脚本 |
 | `upstream/Repcz` | [Repcz/Tool](https://github.com/Repcz/Tool) | 代理工具与脚本集合 |
-| `upstream/SynlenceLab` | [SynlenceLab/SynlenceRule](https://github.com/SynlenceLab/SynlenceRule)（纯净规则集） | 自动构建的纯净代理规则集 |
+| `upstream/SynlenceLab` | [SynlenceLab/SynlenceRule](https://github.com/SynlenceLab/SynlenceRule) | 自动构建的纯净代理规则集 |
 | `upstream/TG-Twilight` | [TG-Twilight/AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) | 秋风广告规则：拦截无良广告的规则集 |
 | `upstream/VirgilClyne` | [VirgilClyne/iRingo](https://github.com/VirgilClyne/iRingo) | 解锁 Apple 功能与集成服务（iRingo） |
 | `upstream/app2smile` | [app2smile/rules](https://github.com/app2smile/rules) | iOS App 去广告规则 |
 | `upstream/chavyleung` | [chavyleung/scripts](https://github.com/chavyleung/scripts) | BoxJs 及脚本 |
-| `upstream/chxm1023` | chxm1023 的 Rewrite / Advertising / Script_X | 重写规则与脚本（去广告/解锁等） |
 | `upstream/evilbutcher` | [evilbutcher/QuantumultX](https://github.com/evilbutcher/QuantumultX) | Quantumult X 代码与脚本 |
 | `upstream/ios_rule_script` | [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) | 分流规则、重写规则及脚本 |
 | `upstream/limbopro` | [limbopro/Adblock4limbo](https://github.com/limbopro/Adblock4limbo) | 网页去广告脚本（搜索引擎/视频站等） |
