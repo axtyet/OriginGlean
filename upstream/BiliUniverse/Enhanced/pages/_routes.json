@@ -1,5 +1,0 @@
-{
-	"version": 1,
-	"include": ["/app.bilibili.com/*", "/app.biliapi.net/*"],
-	"exclude": []
-}
