@@ -45,13 +45,6 @@ def main():
             ok += 1
         else:
             fail += 1
-    # removed mirrors: prune whole author dirs
-    for name in ("ddgksf2013", "KeLee", "Guding88", "deezertidal",
-                 "cyz_13724", "BiliUniverse", "DualSubs"):
-        path = os.path.join("upstream", name)
-        if os.path.isdir(path):
-            shutil.rmtree(path)
-            print("removed mirror", path)
     changed = rewrite_tree("upstream") + rewrite_tree("lists")
     print(f"done: {ok} synced, {fail} failed, {changed} files rewritten")
     # partial failures must not block committing the rest
