@@ -9,6 +9,7 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 | `upstream/<作者>/` | 上游仓库镜像（见下表） |  |
 | `lists/` | 规则列表（`Adblock.list`） |
 | `.github/scripts/` | 同步与链接改写脚本 |
+| `STRUCTURE.md` | 各上游目录结构说明（用途/子目录/订阅形式） |
 
 引用格式：`https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/<作者>/<路径>`
 
