@@ -53,7 +53,7 @@ def main():
     if os.path.isdir(legacy):
         shutil.rmtree(legacy)
         print("removed legacy", legacy)
-    changed = rewrite_tree("upstream")
+    changed = rewrite_tree("upstream") + rewrite_tree("lists")
     print(f"done: {ok} synced, {fail} failed, {changed} files rewritten")
     # partial failures must not block committing the rest
     return 0 if ok > 0 else 1
