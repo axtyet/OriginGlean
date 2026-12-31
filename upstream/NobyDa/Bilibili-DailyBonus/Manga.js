@@ -14,7 +14,7 @@
 Surge(iOS 5.9.0+/macOS 5.5.0+)模块：
 *********************************
 
-https://raw.githubusercontent.com/NobyDa/Script/refs/heads/master/Surge/Module/BiliComicsDailyBonus.sgmodule
+https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/NobyDa/Surge/Module/BiliComicsDailyBonus.sgmodule
 
 *********************************
 QuantumultX 任务仓库(Gallery)订阅：

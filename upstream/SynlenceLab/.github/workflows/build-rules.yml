@@ -149,7 +149,7 @@ jobs:
           # for unified cross-validation.
           if curl -fsSL --retry 3 --retry-delay 3 --max-time 60 \
             -o refine/fmz200/AI.list \
-            https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Loon/rule/AI.list; then
+            https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Loon/rule/AI.list; then
             cp refine/fmz200/AI.list watch/ai/fmz200/AI.list
           else
             rm -f refine/fmz200/AI.list

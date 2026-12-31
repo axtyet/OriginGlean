@@ -1,4 +1,4 @@
-[<img src="https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/refs/heads/main/data/IMG/SynlenceRule.png" width="100%">](https://github.com/SynlenceLab/SynlenceRule)
+[<img src="https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/SynlenceLab/data/IMG/SynlenceRule.png" width="100%">](https://github.com/SynlenceLab/SynlenceRule)
 
 # SynlenceRule
 

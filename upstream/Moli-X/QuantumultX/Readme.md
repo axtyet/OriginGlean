@@ -6,7 +6,7 @@
 |  | Orz-3 | [Orz-3.conf](https://raw.githubusercontent.com/Orz-3/QuantumultX/master/Orz-3.conf) |
 |  | fmz200 | [QuanX.conf](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/QuantumultX/config/QuanX.conf) |
 |  | 大飞 | [w37fhy_diy.conf](https://raw.githubusercontent.com/w37fhy/QuantumultX/master/w37fhy_diy.conf) |
-|  | 墨鱼 | [QuantumultX.conf](https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Profile/QuantumultX.conf) |
+|  | 墨鱼 | [QuantumultX.conf](https://github.com/ddgksf2013/Profile/raw/master/QuantumultX.conf) |
 |  | 毒奶 | [full.conf](https://raw.githubusercontent.com/limbopro/Profiles4limbo/main/full.conf) |
 |  | 耳东橙 | [QuantumultX_EDC-Lazy.conf](https://raw.githubusercontent.com/erdongchanyo/Rules/main/Quantumult%20X/LazyConf/QuantumultX_EDC-Lazy.conf) |
 |  | 烧烤哥 | [QuanX.conf](https://raw.githubusercontent.com/Tartarus2014/QuantumultX-Script/main/QuanX.conf) |

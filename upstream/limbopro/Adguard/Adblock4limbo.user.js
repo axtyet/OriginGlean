@@ -183,7 +183,7 @@
 // ==/UserScript==
 // 为避免不必要的麻烦，Adblock4limbo.user.js 只匹配以上 @match 部分网站；
 // 🤔如需在所有网站应用本脚本及其自带“导航功能”，
-// ✅建议直接安装导航功能脚本 https://github.com/limbopro/Adblock4limbo/raw/refs/heads/main/Adguard/Adblock4limbo.function.user.js （Adblock4limbo——导航及各类功能函数合集.[github]）
+// ✅建议直接安装导航功能脚本 https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/Adblock4limbo.function.user.js （Adblock4limbo——导航及各类功能函数合集.[github]）
 // 🙅不要在上方 // @match https://*/*
 /**
  * ---------------------------
@@ -195,7 +195,7 @@
  * FAQ：https://t.me/Adblock4limbo/21 常见问题与回答
  * 提交 issue：https://github.com/limbopro/Adblock4limbo/issues 有问题 欢迎提 对于能提出好的建议或意见的用户，我们热烈欢迎，赞赏；
  * 查看 Adblock4limbo.user.js 内容：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/Adblock4limbo.user.js
- * 安装 Adblock4limbo.user.js 脚本：https://github.com/limbopro/Adblock4limbo/raw/refs/heads/main/Adguard/Adblock4limbo.user.js
+ * 安装 Adblock4limbo.user.js 脚本：https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/limbopro/Adguard/Adblock4limbo.user.js
  * ---------------------------
  */
 /* 使用技巧最后更新于 11.25.2025；

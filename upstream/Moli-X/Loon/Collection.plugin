@@ -41,9 +41,9 @@ http-response ^https\:\/\/(weixin110\.qq|security.wechat)\.com\/cgi-bin\/mmspams
 # ✅京东比价
 # http-response ^https?://api\.m\.jd\.com/client\.action\?functionId=(wareBusiness|serverConfig|basicConfig) script-path=https://raw.githubusercontent.com/zwf234/rules/master/js/jd_price.js, requires-body=true, timeout=10, tag=京东比价, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/jd.png
 # ✅🔞PornHub  *.pornhub.com
-http-request ^https?:/\/(cn|www)\.pornhub\.com\/($|(view|video).*$) script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/pornhub.js
+http-request ^https?:/\/(cn|www)\.pornhub\.com\/($|(view|video).*$) script-path=https://github.com/ddgksf2013/Scripts/raw/master/pornhub.js
 # ✅豆瓣  m.douban.com
-http-response ^https?:\/\/m\.douban\.com\/(home_guide|movie|tv|book|group|music) script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/ddgksf2013/Scripts/douban.js, requires-body=true, timeout=60 ,tag=douban_15
+http-response ^https?:\/\/m\.douban\.com\/(home_guide|movie|tv|book|group|music) script-path=https://github.com/ddgksf2013/Scripts/raw/master/douban.js, requires-body=true, timeout=60 ,tag=douban_15
 [MITM]
 hostname=boxjs.com, boxjs.net, *.boxjs.com, *.boxjs.net,  xn--ck8h.com, restore-access.indream.app,mp.weixin.qq.com,weixin110.qq.com,security.wechat.com, api.aliyundrive.com, api.m.jd.com,*.pornhub.com,cn-acs.m.cainiao.com, guide-acs.m.taobao.com,m.douban.com
 

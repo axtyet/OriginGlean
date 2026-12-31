@@ -6,8 +6,8 @@
 ! Description: Lite version of the AdRules AdBlock List, optimized for mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! Upstream Sources: https://github.com/Cats-Team/AdRules/blob/script/Source.md
-! Version: 2026-12-31 12:42:11(GMT+8)
-! Total count: 40914
+! Version: 2026-12-31 21:46:08(GMT+8)
+! Total count: 40931
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -21823,6 +21823,7 @@ zzzyk.com###Tinfo
 ||am3ydgq1h.com^
 ||amazingarch.org^
 ||amazingaster.com^
+||amazingbeam.biz^
 ||amazingfork.com^
 ||amazonaws.com.cn/static-documents/marketing/uda_banner_
 ||amazonaws.com/s?z=
@@ -22534,6 +22535,8 @@ zzzyk.com###Tinfo
 ||balanceddesert.com^
 ||balancedgalaxy.com^
 ||balancedpasta.info^
+||balancedradish.biz^
+||balancedradish.org^
 ||balancedradish.pro^
 ||balancedrose.com^
 ||balancedtrail.pro^
@@ -23020,6 +23023,7 @@ zzzyk.com###Tinfo
 ||blog.xuite.net/_public/js/ysmad.js
 ||blogpeak.com^
 ||blogspot.com^*/s1600/drug.gif
+||bloomrock.info^
 ||bloomsend.com^
 ||blossomfx.cn^
 ||blossomrainbow.pro^
@@ -23761,6 +23765,7 @@ zzzyk.com###Tinfo
 ||cbjs.baidu.com^
 ||cboufsrelp.com^
 ||cbqh4uqmzm.com^
+||cbrbbe4dv.com^
 ||cbsi.com.cn/js/mlt.js
 ||cbu01.alicdn.com/img/ibank/2020/714/563/22725365417_967741881.jpg
 ||cbxp9xqbnh.com^
@@ -24414,6 +24419,7 @@ zzzyk.com###Tinfo
 ||colorfulbonsai.com^
 ||colorfulcandle.info^
 ||colorfulpet.com^
+||colorfulrain.pro^
 ||colorfulsunset.com^
 ||coloringisland.com^
 ||coloroptimizer.com^
@@ -26977,6 +26983,7 @@ zzzyk.com###Tinfo
 ||financefear.com^
 ||findingmid.com/session/$domain=billboard.com
 ||findingmid.com^
+||finebagel.com^
 ||finebucket.info^
 ||finecereal.com^
 ||finecomet.biz^
@@ -27762,6 +27769,7 @@ zzzyk.com###Tinfo
 ||gl0r6d2uyy.com^
 ||gla3sr9r1m.com^
 ||glacier48.top^
+||gladeclover.com^
 ||gladeriver.pro^
 ||gladglen.com^
 ||gladlythattoady.com^
@@ -29236,6 +29244,7 @@ zzzyk.com###Tinfo
 ||i6nnwepgm.com^
 ||i7akpd1.xyz^
 ||i7bqmgn87.com^
+||i7ehpuusw.com^
 ||i7kawpnwhb.com^
 ||i7pnx0t.cn^
 ||i7xkqmhjw.com^
@@ -31091,11 +31100,13 @@ zzzyk.com###Tinfo
 ||lenovo.com.cn/cms/2018-07-20/201807201014498251793.png
 ||lenovo.com.cn/lenovo/bid?clientType=
 ||lensdump.com/i/*.gif$badfilter
+||leopardbirch.com^
 ||leopardmoss.com^
 ||leotard54.com^
 ||leparisien.fr/espace-securise/shield/read-article/*?fingerprint=
 ||leperedverges.rest^
 ||lepidpomps.com^
+||leqeitdrii.icu^
 ||lequipe.fr/v6/js/popinVideo.js$script
 ||lessonsnetwork.com^
 ||lestv1.icu^
@@ -32163,6 +32174,7 @@ zzzyk.com###Tinfo
 ||minixiazai.com/others/all_soft.js
 ||minixiazai.com/statics/js/soft/index.js
 ||miniye.xjts.cn^
+||minkspark.biz^
 ||minorcattle.com^
 ||minuteburst.com^
 ||minutes20.com^
@@ -34024,6 +34036,7 @@ zzzyk.com###Tinfo
 ||possibleboats.com^
 ||possiblepencil.com^
 ||possumleaf.com^
+||possumocean.com^
 ||poster.weather.com.cn^
 ||postimg.cc^*-960x60.
 ||postserviceuk.com^
@@ -35432,6 +35445,7 @@ zzzyk.com###Tinfo
 ||sales-frontier.com^$3p
 ||salmonearth.com^
 ||salmonfin.com^
+||salmonleaf.pro^
 ||salsacartel.com^
 ||saltsacademy.com^
 ||sam*.baby-kingdom.com^
@@ -36209,6 +36223,7 @@ zzzyk.com###Tinfo
 ||soft.mumayi.net/images/download.gif
 ||soft.mumayi.net/js/
 ||soft4fun.net/wp-content/themes/arthemia/js/common_footer_min.js
+||softazalea.com^
 ||softbrass.com^
 ||softlyacrossany.com^
 ||softlyextremely.com^
@@ -36347,6 +36362,7 @@ zzzyk.com###Tinfo
 ||sparkbeach.me^
 ||sparkgoal.com^
 ||sparklingshelf.com^
+||sparksea.info^
 ||sparksunset.org^
 ||sparoidgeneal.com^
 ||spathalwayward.com^
@@ -39470,6 +39486,7 @@ zzzyk.com###Tinfo
 ||xav*.icu/base/js/other.js
 ||xayjbz.com/static/images/apc.
 ||xazbts.com^
+||xb5lywbfg.com^
 ||xbam7box6.com^
 ||xbiqu5.com/12345678.
 ||xbiqu5.com/12345678.js

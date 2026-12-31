@@ -8375,7 +8375,7 @@ script-providers:
     url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/meiyou/meiyou_ads.js
     interval: 86400
   "咪咕视频个人中心去广告_28":
-    url: https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Scripts/miguvideo/miguvideo_ads.js
+    url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/miguvideo/miguvideo_ads.js
     interval: 86400
   "朴朴超市_32":
     url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Scripts/PupuSplashAds.js

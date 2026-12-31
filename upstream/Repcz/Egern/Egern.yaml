@@ -336,7 +336,7 @@ modules:
   enabled: true
 - url: https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx
   enabled: true
-- url: https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Surge/module/XWebAds.module
+- url: https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/wool_scripts/Surge/module/XWebAds.module
   enabled: true
 - url: https://raw.githubusercontent.com/Keywos/rule/main/script/wy/wy.sgmodule
   enabled: true
