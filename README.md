@@ -36,6 +36,7 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 | `upstream/evilbutcher` | [evilbutcher/QuantumultX](https://github.com/evilbutcher/QuantumultX) | Quantumult X 代码与脚本 |
 | `upstream/ios_rule_script` | [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) | 分流规则、重写规则及脚本 |
 | `upstream/limbopro` | [limbopro/Adblock4limbo](https://github.com/limbopro/Adblock4limbo) | 网页去广告脚本（搜索引擎/视频站等） |
+| `upstream/mingforge` | [mingforge/ios-rules](https://github.com/mingforge/ios-rules) | 分流、重写与去广告规则集，多源合并每日更新 |
 | `upstream/wool_scripts` | [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) | Loon/Surge/Quantumult X 等配置与去广告规则收集 |
 | `upstream/xingjiu29` | [xingjiu29/XinG9](https://github.com/xingjiu29/XinG9) | 杏九 Loon/Surge 去广告插件集合（37 个 App） |
 | `upstream/yqc007` | [yqc007/QuantumultX](https://github.com/yqc007/QuantumultX) | JavaScript 重写脚本集合 |
