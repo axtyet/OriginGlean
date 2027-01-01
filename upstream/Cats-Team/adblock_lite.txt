@@ -6,8 +6,8 @@
 ! Description: Lite version of the AdRules AdBlock List, optimized for mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! Upstream Sources: https://github.com/Cats-Team/AdRules/blob/script/Source.md
-! Version: 2027-01-01 14:44:51(GMT+8)
-! Total count: 40958
+! Version: 2027-01-01 22:20:45(GMT+8)
+! Total count: 40966
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -23226,6 +23226,7 @@ zzzyk.com###Tinfo
 ||branchborder.com^
 ||branchdrizzle.me^
 ||branchflame.com^
+||branchmeadow.mobi^
 ||branchorchid.mobi^
 ||branchwind.info^
 ||branchwind.org^
@@ -26727,6 +26728,7 @@ zzzyk.com###Tinfo
 ||fabulousclover.com^
 ||fabulouskite.pro^
 ||fabulouskoala.com^
+||fabulouspotato.org^
 ||facebook.com/*/instream/vast.xml?*&pageurl=http*.4gtv.tv$script,xhr,other,redirect=noopvast-2.0
 ||facebook.com/tr$third-party
 ||facebook.com/v2.6/plugins/video.$domain=storm.mg
@@ -28013,6 +28015,7 @@ zzzyk.com###Tinfo
 ||gratefullime.info^
 ||gratefulmeadow.info^
 ||gratefulpencil.com^
+||gratefulscarf.info^
 ||gravitygive.com^
 ||gravitykick.com^
 ||grayoranges.com^
@@ -29936,6 +29939,7 @@ zzzyk.com###Tinfo
 ||j7ifivzy.icu^
 ||j7kuo30qtn.com^
 ||j7kv55pr70.com^
+||j7yfj0pn6.com^
 ||j85izots6.com^
 ||j8n60aooj.com^
 ||j93557g.com^
@@ -31270,6 +31274,7 @@ zzzyk.com###Tinfo
 ||linuxidc.com/linuxfile/linux$script
 ||linuxidc.com/linuxfile/list
 ||linyongming.top^
+||liondesert.com^
 ||liquidateliar.com^
 ||lirdawkin.com^
 ||lishuaibin.cn^
@@ -32833,6 +32838,7 @@ zzzyk.com###Tinfo
 ||nhu33dnzd.com^
 ||nhuk707eex.com^
 ||nhwqjyn.icu^
+||nhxtomb39.com^
 ||nhyvhmvw.com^
 ||niaideren.icu^
 ||niangaoxiansheng.com^
@@ -33504,6 +33510,7 @@ zzzyk.com###Tinfo
 ||p78vz5tcho.com^
 ||p7kgoxrho.com^
 ||p7w3bmhmns.com^
+||p86ynzme7.com^
 ||p8u.hinet.net^
 ||p8v8ww8rs.com^
 ||p99c3kwxg.com^
@@ -37446,6 +37453,7 @@ zzzyk.com###Tinfo
 ||tkpenntaispfdm.com^
 ||tkqwurl.icu^
 ||tkvfayv59.com^
+||tkwb4poq9.com^
 ||tl86tv.com/52
 ||tl9q49ffi.com^
 ||tlanyan.pp.ua/wp-content/uploads/meomiao.png
