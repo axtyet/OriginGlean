@@ -335,6 +335,27 @@ limbopro/
 
 - **订阅形式**：根目录成品直链，如 `.../upstream/limbopro/Adblock4limbo.sgmodule`
 
+### upstream/mingforge
+
+- **用途**：分流、重写与去广告规则集（Ordiluna，多源合并、每日自动更新，支持 QX/Loon/Surge/Mihomo 等 11 个客户端；上游 mingforge/ios-rules）
+- **结构**：文件量大（约 2.6 万文件），按类型与客户端分目录
+
+```text
+mingforge/
+├── rule/       # 分流规则：按客户端分子目录（Loon/QuantumultX/Surge/Mihomo/Clash/
+│               #   Shadowrocket/Stash/SingBox/Egern/AdGuard/Anywhere/Surfboard/Extra），
+│               #   每客户端下按服务分文件（Loon 约 700 项）；rule/Clash 为 Mihomo 兼容目录
+├── rewrite/    # 重写/去广告入口：约 800 个 .snippet/.conf（按 App 分），另有 Egern/
+├── filter/     # 拦截规则列表：约 269 个 .list（按站点/App 分）
+├── scripts/    # 脚本本体：大量 .js（去广告/签到/Cookie 等），rewrite 内引用此处
+├── icons/      # 图标合集订阅：19 个 .json
+├── custom/     # 自定义规则示例（Example.list）
+├── docs/       # 搜索订阅站点文件（index.html/index.json）
+└── tools/ tests/  # 规则生成/转换工具与测试（非订阅用）
+```
+
+- **订阅形式**：文件直链，如 `.../upstream/mingforge/rule/Loon/<服务>/...`、`.../upstream/mingforge/rewrite/<App>.snippet`；脚本引用链接已改指本仓库。注意上游文件多、含大小写近似名，Mac 本地克隆可能 checkout 失败，订阅直链不受影响
+
 ### upstream/wool_scripts
 
 - **用途**：Loon/Surge/Quantumult X 等配置与去广告规则收集（上游 fmz200/wool_scripts）
