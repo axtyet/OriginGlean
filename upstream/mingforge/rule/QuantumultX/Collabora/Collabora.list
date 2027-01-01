@@ -1,0 +1,10 @@
+# NAME: Collabora
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2024-01-08 16:02:55
+# HOST-SUFFIX: 4
+# TOTAL: 4
+HOST-SUFFIX,collabora.co.uk,Collabora
+HOST-SUFFIX,collabora.com,Collabora
+HOST-SUFFIX,collabora.org,Collabora
+HOST-SUFFIX,collaboraoffice.com,Collabora

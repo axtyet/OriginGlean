@@ -1,0 +1,10 @@
+# NAME: growingio
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,datayi.cn,Proxy
+HOST-SUFFIX,gio.ren,Proxy
+HOST-SUFFIX,giocdn.com,Proxy
+HOST-SUFFIX,growin.cn,Proxy
+HOST-SUFFIX,growingio.cn,Proxy
+HOST-SUFFIX,growingio.com,Proxy

@@ -1,0 +1,8 @@
+# NAME: FitnessPlus
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:15:11
+# HOST: 2
+# TOTAL: 2
+HOST,amp-api.fitness.apple.com,FitnessPlus
+HOST,hls-svod.itunes.apple.com,FitnessPlus

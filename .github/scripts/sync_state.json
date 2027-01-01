@@ -1,0 +1,311 @@
+{
+ "repos": {
+  "ACL4SSR/ACL4SSR@master": {
+   "sha": "a901ebd628df86146e4cea79a458b13c1c824843",
+   "synced_at": 1798789906,
+   "target": "ACL4SSR"
+  },
+  "Cats-Team/AdRules@main": {
+   "sha": "a5225c64975040cc4099e470291fabffbf85907f",
+   "synced_at": 1798789906,
+   "target": "Cats-Team"
+  },
+  "FoKit/Scripts@main": {
+   "sha": "cf504ecbf82aec07504d1bbf5140a58067a8e190",
+   "synced_at": 1798789906,
+   "target": "Fokit"
+  },
+  "Hey-sayiwanna/Surge-Modules@main": {
+   "sha": "489efdace0fffb3a35f576d5ab91b9e4c08d1f59",
+   "synced_at": 1798789906,
+   "target": "Hey-sayiwanna"
+  },
+  "KOP-XIAO/QuantumultX@master": {
+   "sha": "59910404f03aa6346b21e7f8ff2c043590aa3e50",
+   "synced_at": 1798789906,
+   "target": "KOP-XIAO"
+  },
+  "Maasea/sgmodule@master": {
+   "sha": "65075cdb388fc5e3094afd7e7314c67b243f3525",
+   "synced_at": 1798789906,
+   "target": "Maasea"
+  },
+  "Moli-X/Resources@main": {
+   "sha": "36ac4db2c7f6712894c30b7874561c4396d0a26a",
+   "synced_at": 1798789906,
+   "target": "Moli-X"
+  },
+  "NobyDa/Script@master": {
+   "sha": "0b8d083d444f4476700cb9d5d059c07b42da85eb",
+   "synced_at": 1798789906,
+   "target": "NobyDa"
+  },
+  "Peng-YM/QuanX@master": {
+   "sha": "b6afaad882c335a5136e6b6ef54bac8c7ace0838",
+   "synced_at": 1798789906,
+   "target": "Peng-YM"
+  },
+  "Repcz/Tool@X": {
+   "sha": "03d02a81c77d5e8cbacc12ab5c62018d492cb5d3",
+   "synced_at": 1798789906,
+   "target": "Repcz"
+  },
+  "SynlenceLab/SynlenceRule@main": {
+   "sha": "98cacd0f1e6e81c98fba5ac777d62c86d040eeef",
+   "synced_at": 1798789906,
+   "target": "SynlenceLab"
+  },
+  "TG-Twilight/AWAvenue-Ads-Rule@main": {
+   "sha": "0fa882e1479d6482d3311d8913de878e018585f0",
+   "synced_at": 1798789906,
+   "target": "TG-Twilight"
+  },
+  "VirgilClyne/iRingo.wiki@HEAD": {
+   "sha": "099de8ac090011b92b8de20671baea6828fe14d0",
+   "synced_at": 1798789906,
+   "target": "VirgilClyne/WiKi"
+  },
+  "VirgilClyne/iRingo@main": {
+   "sha": "838d8d252e533b86f4692502cacd4be3bd03dd74",
+   "synced_at": 1798789906,
+   "target": "VirgilClyne"
+  },
+  "app2smile/rules@master": {
+   "sha": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+   "synced_at": 1798789906,
+   "target": "app2smile"
+  },
+  "blackmatrix7/ios_rule_script@master": {
+   "sha": "0b6897dc17e0c513d25449c935a9694818e32f0c",
+   "synced_at": 1798789906,
+   "target": "ios_rule_script"
+  },
+  "chavyleung/scripts@master": {
+   "sha": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
+   "synced_at": 1798789906,
+   "target": "chavyleung"
+  },
+  "evilbutcher/QuantumultX@main": {
+   "sha": "9e5f2d4494d2e7a54da8ffeacb92203cf217de34",
+   "synced_at": 1798789906,
+   "target": "evilbutcher"
+  },
+  "fkingikelee/fkikelee@main": {
+   "sha": "6e55da903337e0c2414f8f3b76478b795a0c23be",
+   "synced_at": 1798789906,
+   "target": "Kelee"
+  },
+  "fmz200/wool_scripts@main": {
+   "sha": "20ffaf000b6b452db93423a4ae25b9aea929d5d5",
+   "synced_at": 1798789906,
+   "target": "wool_scripts"
+  },
+  "limbopro/Adblock4limbo@main": {
+   "sha": "e15f12cdfbc3764e3e339abee1828fb34b9a57ef",
+   "synced_at": 1798789906,
+   "target": "limbopro"
+  },
+  "mingforge/ios-rules@main": {
+   "sha": "de7f524b1b38c9457251d67e9765bff890197b79",
+   "synced_at": 1798789906,
+   "target": "mingforge"
+  },
+  "xingjiu29/1688@main": {
+   "sha": "7274dec18b2a7e9b17691e8f06be147d8c835b53",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/1688"
+  },
+  "xingjiu29/3HK@main": {
+   "sha": "e2a9af8adf133ccce0efeda2c0c3df0238ff6023",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/3HK"
+  },
+  "xingjiu29/Atour@main": {
+   "sha": "defad752cf660dd4ff2133d538cba519efbdd6bf",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Atour"
+  },
+  "xingjiu29/BTG-Homeinns@main": {
+   "sha": "81ac4c607accd415498ed395b44fd749a361d936",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/BTG-Homeinns"
+  },
+  "xingjiu29/BaiduMap@main": {
+   "sha": "45b3980691c3b7f77135f0854796947b2b3811cf",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/BaiduMap"
+  },
+  "xingjiu29/BurgerKing@main": {
+   "sha": "de0984c0dc9d88f0cb722208411e361564b06d3f",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/BurgerKing"
+  },
+  "xingjiu29/CAR-Inc.@main": {
+   "sha": "9cc26a92ccad347eea467f87e269045689cae41f",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/CAR-Inc."
+  },
+  "xingjiu29/CHAGEE@main": {
+   "sha": "df5491f7fd694938eda57429e6fb4fed9e4bcac5",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/CHAGEE"
+  },
+  "xingjiu29/Cainiao@main": {
+   "sha": "2f2c36acb7eed386c297def13919c312d67fa9b4",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Cainiao"
+  },
+  "xingjiu29/Damai@main": {
+   "sha": "7026391d33b4cbd80b9efa5061b65c41f35855db",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Damai"
+  },
+  "xingjiu29/Dianping@main": {
+   "sha": "49d3042ff9116fc5fe4dba27d6609a92bb035d8f",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Dianping"
+  },
+  "xingjiu29/Fliggy@main": {
+   "sha": "92b78476c5a9081468965ce9abf7d397c9e7366d",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Fliggy"
+  },
+  "xingjiu29/Freshippo@main": {
+   "sha": "c03fb2ec116848d5d927b1cda3102283d9833535",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Freshippo"
+  },
+  "xingjiu29/H-Would-Group@main": {
+   "sha": "4ad2ec4a4d780c6e7f9186fcbb28c9c2c5dd155a",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/H-Would-Group"
+  },
+  "xingjiu29/Haidilao@main": {
+   "sha": "bfb1cfc3c349606a540fadbd2c812fb8e7a795f6",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Haidilao"
+  },
+  "xingjiu29/Hilton@main": {
+   "sha": "17f22be894a0cdd623c92f870838b9ccfcb97649",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Hilton"
+  },
+  "xingjiu29/Jin-Jiang-Hotels@main": {
+   "sha": "18684e04d6f7cfa17b4b917b880247718b755b34",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Jin-Jiang-Hotels"
+  },
+  "xingjiu29/KFC@main": {
+   "sha": "144e9848c602ac5e7b5fa8ef81581f3ad050e334",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/KFC"
+  },
+  "xingjiu29/LuckinCoffee@main": {
+   "sha": "fcff62e6edea3b6270e29bb0405710313a659b80",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/LuckinCoffee"
+  },
+  "xingjiu29/Maoyan@main": {
+   "sha": "0756e8154f3f995fa463d4e2420a5e4981610da2",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Maoyan"
+  },
+  "xingjiu29/McDonalds@main": {
+   "sha": "264748b5fb69a45c16caa94916e3a5f376a74c43",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/McDonalds"
+  },
+  "xingjiu29/Meituan-Waimai@main": {
+   "sha": "dae3fe683d17b4a48f96ac5df0a06784f5458d18",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Meituan-Waimai"
+  },
+  "xingjiu29/Meruki@main": {
+   "sha": "329e7a1f997f23e5675f0f27dc6ce82a88bc6b19",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Meruki"
+  },
+  "xingjiu29/Paijitang@main": {
+   "sha": "18bb18d31d5fd750057c14c90ff9c4d02be31e95",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Paijitang"
+  },
+  "xingjiu29/PizzaHut@main": {
+   "sha": "d34044709e0a280059394242dc45922b398ae0b2",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/PizzaHut"
+  },
+  "xingjiu29/Poizon@main": {
+   "sha": "2d99c0a2986a9ef090c430c42da66513a254e9f1",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Poizon"
+  },
+  "xingjiu29/RT-MART@main": {
+   "sha": "57378a28bd9d6ccc87e7412b14abd725d310f382",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/RT-MART"
+  },
+  "xingjiu29/SamsClub@main": {
+   "sha": "5c10e85ee2d467dadb63fc03194dddeca7e1ca3e",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/SamsClub"
+  },
+  "xingjiu29/Starbucks@main": {
+   "sha": "ee4171bf775d4b30021e8571780e0088d579a1e3",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Starbucks"
+  },
+  "xingjiu29/Taobao@main": {
+   "sha": "d6a9bee6470b0633caca23569b4c1238858af45d",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Taobao"
+  },
+  "xingjiu29/Tmall@main": {
+   "sha": "4dc73f0c73de55163c9db17afdb04f7fe58664c6",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Tmall"
+  },
+  "xingjiu29/Umetrip@main": {
+   "sha": "a810ecec884ec9fd3a88caa721578b58251360f4",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Umetrip"
+  },
+  "xingjiu29/Walmart@main": {
+   "sha": "db6cb01942d19b3bf62ecf3d880db6c15dfa6c8e",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Walmart"
+  },
+  "xingjiu29/Xiaoxiang-Supermarket@main": {
+   "sha": "d1f5380d5e630d3c3c67a8db4ac2b013dc1a2fcf",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Xiaoxiang-Supermarket"
+  },
+  "xingjiu29/Youku@main": {
+   "sha": "95b71c702b9e36e782779391abee942419f2da85",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Youku"
+  },
+  "xingjiu29/Zhihu@main": {
+   "sha": "bf3513c0cff42e6ad9821d1789711413b5e0da94",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/Zhihu"
+  },
+  "xingjiu29/foodpanda@main": {
+   "sha": "af63325f36d25d3775f0b3f66ada84a753b2b44d",
+   "synced_at": 1798789906,
+   "target": "xingjiu29/foodpanda"
+  },
+  "yqc007/QuantumultX@master": {
+   "sha": "08eada498e940f8ec190fb4233a781d1628abc80",
+   "synced_at": 1798789906,
+   "target": "yqc007"
+  },
+  "zqzess/rule_for_quantumultX@master": {
+   "sha": "97d9aa430ccd8e2c012ad2f12119b61d4afff72a",
+   "synced_at": 1798789906,
+   "target": "zqzess"
+  }
+ },
+ "rules_hash": "a3fbee3db405ab0a",
+ "version": 1
+}

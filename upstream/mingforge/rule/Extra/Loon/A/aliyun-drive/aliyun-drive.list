@@ -1,0 +1,9 @@
+# NAME: aliyun-drive
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,alipan.com
+DOMAIN-SUFFIX,aliyundrive.cloud
+DOMAIN-SUFFIX,aliyundrive.com
+DOMAIN-SUFFIX,aliyundrive.net
+DOMAIN-SUFFIX,yunpan.aliyun.com

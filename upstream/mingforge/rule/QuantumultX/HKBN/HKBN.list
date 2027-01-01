@@ -1,0 +1,12 @@
+# NAME: HKBN
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:17:44
+# HOST-SUFFIX: 6
+# TOTAL: 6
+HOST-SUFFIX,csifund.org,HKBN
+HOST-SUFFIX,hkbn.com.hk,HKBN
+HOST-SUFFIX,hkbn.net,HKBN
+HOST-SUFFIX,hkbnes.net,HKBN
+HOST-SUFFIX,jos.com,HKBN
+HOST-SUFFIX,speedtest.com.hk,HKBN

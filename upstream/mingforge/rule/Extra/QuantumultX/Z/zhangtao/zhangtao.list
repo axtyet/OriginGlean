@@ -1,0 +1,12 @@
+# NAME: zhangtao
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,accuratead.cn,Proxy
+HOST-SUFFIX,dutils.com,Proxy
+HOST-SUFFIX,hiaiabc.com,Proxy
+HOST-SUFFIX,mob.com,Proxy
+HOST-SUFFIX,mobsdks.com,Proxy
+HOST-SUFFIX,sharesdk.cn,Proxy
+HOST-SUFFIX,tec73.com,Proxy
+HOST-SUFFIX,yksdks.com,Proxy

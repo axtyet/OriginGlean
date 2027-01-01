@@ -1,0 +1,9 @@
+# NAME: kinopoisk
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,kp-config-smart-tv.akamaized.net,Proxy
+HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,Proxy
+HOST-SUFFIX,kinopoisk-ru.clstorage.net,Proxy
+HOST-SUFFIX,kinopoisk.ru,Proxy
+HOST-SUFFIX,kp.yandex.net,Proxy

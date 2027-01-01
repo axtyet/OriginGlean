@@ -1,0 +1,19 @@
+# NAME: mts-ru
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,a.mts.ru,Proxy
+HOST-SUFFIX,dbo-dengi.online,Proxy
+HOST-SUFFIX,kion.ru,Proxy
+HOST-SUFFIX,mgts.ru,Proxy
+HOST-SUFFIX,mts-link.ru,Proxy
+HOST-SUFFIX,mts-ws.net,Proxy
+HOST-SUFFIX,mts.ru,Proxy
+HOST-SUFFIX,mtsbank.ru,Proxy
+HOST-SUFFIX,mtsdengi.ru,Proxy
+HOST-SUFFIX,mtsmedia.ru,Proxy
+HOST-SUFFIX,mymts.ru,Proxy
+HOST-SUFFIX,obs.mts.ru,Proxy
+HOST-SUFFIX,on-media.ru,Proxy
+HOST-SUFFIX,spd-mgts.ru,Proxy
+HOST-SUFFIX,tvoyodbo.online,Proxy

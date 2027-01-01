@@ -1,0 +1,40 @@
+# NAME: miniso
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,loveminiso.com.br,Proxy
+HOST-SUFFIX,miniso-au.com,Proxy
+HOST-SUFFIX,miniso-bh.com,Proxy
+HOST-SUFFIX,miniso-np.com,Proxy
+HOST-SUFFIX,miniso-nz.com,Proxy
+HOST-SUFFIX,miniso.by,Proxy
+HOST-SUFFIX,miniso.ca,Proxy
+HOST-SUFFIX,miniso.cn,Proxy
+HOST-SUFFIX,miniso.co,Proxy
+HOST-SUFFIX,miniso.co.id,Proxy
+HOST-SUFFIX,miniso.co.tz,Proxy
+HOST-SUFFIX,miniso.com,Proxy
+HOST-SUFFIX,miniso.com.es,Proxy
+HOST-SUFFIX,miniso.com.gr,Proxy
+HOST-SUFFIX,miniso.com.mx,Proxy
+HOST-SUFFIX,miniso.com.pl,Proxy
+HOST-SUFFIX,miniso.com.py,Proxy
+HOST-SUFFIX,miniso.com.tr,Proxy
+HOST-SUFFIX,miniso.ge,Proxy
+HOST-SUFFIX,miniso.ie,Proxy
+HOST-SUFFIX,miniso.jp,Proxy
+HOST-SUFFIX,miniso.ma,Proxy
+HOST-SUFFIX,miniso.my,Proxy
+HOST-SUFFIX,miniso.pe,Proxy
+HOST-SUFFIX,miniso.pk,Proxy
+HOST-SUFFIX,miniso.ua,Proxy
+HOST-SUFFIX,miniso.uz,Proxy
+HOST-SUFFIX,minisohome.cn,Proxy
+HOST-SUFFIX,minisoindia.com,Proxy
+HOST-SUFFIX,minisojordan.com,Proxy
+HOST-SUFFIX,minisokorea.com,Proxy
+HOST-SUFFIX,minisolife.co.za,Proxy
+HOST-SUFFIX,minisothailand.com,Proxy
+HOST-SUFFIX,minisovietam.vn,Proxy
+HOST-SUFFIX,minsio.cn,Proxy
+HOST-SUFFIX,myminiso.com,Proxy

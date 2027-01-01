@@ -1,0 +1,32 @@
+# NAME: connectivity-check
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,conn1.oppomobile.com,Proxy
+HOST,conn2.oppomobile.com,Proxy
+HOST,connect.rom.miui.com,Proxy
+HOST,connectivity-check.ubuntu.com,Proxy
+HOST,connectivity.samsung.com.cn,Proxy
+HOST,connectivitycheck.gstatic.com,Proxy
+HOST,connectivitycheck.platform.hicloud.com,Proxy
+HOST,connectivitycheck.platform.hihonorcloud.com,Proxy
+HOST,edge-http.microsoft.com,Proxy
+HOST,networkcheck.kde.org,Proxy
+HOST,nmcheck.gnome.org,Proxy
+HOST,ping.archlinux.org,Proxy
+HOST,redirect.archlinux.org,Proxy
+HOST,wifi.vivo.com.cn,Proxy
+HOST,www.gstatic.com,Proxy
+HOST,www.qualcomm.cn,Proxy
+HOST,www.qualcomm.com,Proxy
+HOST-SUFFIX,captive.apple.com,Proxy
+HOST-SUFFIX,cp.cloudflare.com,Proxy
+HOST-SUFFIX,detectportal.firefox.com,Proxy
+HOST-SUFFIX,firefox-portal-detection.com,Proxy
+HOST-SUFFIX,ipv6check-http.steamserver.net,Proxy
+HOST-SUFFIX,ipv6check-udp.steamserver.net,Proxy
+HOST-SUFFIX,kuketz.de,Proxy
+HOST-SUFFIX,msftconnecttest.com,Proxy
+HOST-SUFFIX,msftncsi.com,Proxy
+HOST-SUFFIX,network-test.debian.org,Proxy
+HOST-SUFFIX,test.steampowered.com,Proxy

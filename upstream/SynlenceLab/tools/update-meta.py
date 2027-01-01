@@ -22,7 +22,9 @@ import sys
 import tempfile
 import urllib.request
 
-DEFAULT_URL = "https://magicrule.pages.dev/data/index/Shadowrocket.json"
+# Via own Cloudflare Worker reverse proxy: GitHub runner egress gets
+# HTTP 404 from magicrule.pages.dev directly (verified 2027-01-01).
+DEFAULT_URL = "https://meta-proxy.onone.eu.org/data/index/Shadowrocket.json"
 
 
 def fetch_index(url):

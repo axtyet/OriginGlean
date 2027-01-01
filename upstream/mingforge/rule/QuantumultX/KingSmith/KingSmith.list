@@ -1,0 +1,10 @@
+# NAME: KingSmith
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:17:35
+# HOST-SUFFIX: 4
+# TOTAL: 4
+HOST-SUFFIX,kingsmith.cn,KingSmith
+HOST-SUFFIX,kingsmith.com.cn,KingSmith
+HOST-SUFFIX,walkingpad.cn,KingSmith
+HOST-SUFFIX,walkingpad.com,KingSmith

@@ -1,0 +1,11 @@
+# NAME: gismeteo
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,gismeteo.by,Proxy
+HOST-SUFFIX,gismeteo.com,Proxy
+HOST-SUFFIX,gismeteo.net,Proxy
+HOST-SUFFIX,gismeteo.ru,Proxy
+HOST-SUFFIX,gismeteo.st,Proxy
+HOST-SUFFIX,meteofor.com,Proxy
+HOST-SUFFIX,meteofor.st,Proxy

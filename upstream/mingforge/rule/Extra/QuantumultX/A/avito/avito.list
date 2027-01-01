@@ -1,0 +1,9 @@
+# NAME: avito
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,stats.avito.ru,Proxy
+HOST-SUFFIX,avito.com,Proxy
+HOST-SUFFIX,avito.ru,Proxy
+HOST-SUFFIX,avito.st,Proxy
+HOST-SUFFIX,avito.tech,Proxy

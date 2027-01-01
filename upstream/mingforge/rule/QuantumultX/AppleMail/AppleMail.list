@@ -1,0 +1,8 @@
+# NAME: AppleMail
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:15:11
+# HOST-SUFFIX: 2
+# TOTAL: 2
+HOST-SUFFIX,mail.icloud.com.cn,AppleMail
+HOST-SUFFIX,mail.me.com,AppleMail

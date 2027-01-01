@@ -1,0 +1,17 @@
+# NAME: ubiquiti
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,amplifi.com,Proxy
+HOST-SUFFIX,amplifi.com.cn,Proxy
+HOST-SUFFIX,frontrow.com,Proxy
+HOST-SUFFIX,frontrow.com.cn,Proxy
+HOST-SUFFIX,ubncloud.com,Proxy
+HOST-SUFFIX,ubnt.com,Proxy
+HOST-SUFFIX,ubnt.com.cn,Proxy
+HOST-SUFFIX,ui.com,Proxy
+HOST-SUFFIX,ui.com.cn,Proxy
+HOST-SUFFIX,uisp.com,Proxy
+HOST-SUFFIX,uum.com.cn,Proxy
+HOST-SUFFIX,uwn.com,Proxy
+HOST-SUFFIX,wifiman.com,Proxy

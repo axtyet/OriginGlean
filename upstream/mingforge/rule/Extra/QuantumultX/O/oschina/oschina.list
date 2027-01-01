@@ -1,0 +1,10 @@
+# NAME: oschina
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,gitee.com,Proxy
+HOST-SUFFIX,gitee.io,Proxy
+HOST-SUFFIX,giteeusercontent.com,Proxy
+HOST-SUFFIX,moark.com,Proxy
+HOST-SUFFIX,oschina.cn,Proxy
+HOST-SUFFIX,oschina.net,Proxy

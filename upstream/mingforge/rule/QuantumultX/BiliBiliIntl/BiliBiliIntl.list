@@ -1,0 +1,7 @@
+# NAME: BiliBiliIntl
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:17:52
+# HOST-SUFFIX: 1
+# TOTAL: 1
+HOST-SUFFIX,bilibili.tv,BiliBiliIntl

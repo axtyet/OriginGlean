@@ -1,0 +1,10 @@
+# NAME: fedora
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,fedoraforum.org,Proxy
+HOST-SUFFIX,fedorainfracloud.org,Proxy
+HOST-SUFFIX,fedoramagazine.org,Proxy
+HOST-SUFFIX,fedorapeople.org,Proxy
+HOST-SUFFIX,fedoraproject.org,Proxy
+HOST-SUFFIX,getfedora.org,Proxy

@@ -1,0 +1,10 @@
+# NAME: lumion
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,lumion-la.com,Proxy
+HOST-SUFFIX,lumion.com,Proxy
+HOST-SUFFIX,lumion3d.com.my,Proxy
+HOST-SUFFIX,lumion3d.net,Proxy
+HOST-SUFFIX,lumiontech.net,Proxy
+HOST-SUFFIX,mylumion.com,Proxy

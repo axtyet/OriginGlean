@@ -1,0 +1,12 @@
+# NAME: transtelecom
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,baikal-ttk.ru,Proxy
+HOST-SUFFIX,kttk.ru,Proxy
+HOST-SUFFIX,myttk.ru,Proxy
+HOST-SUFFIX,sakhttk.ru,Proxy
+HOST-SUFFIX,ttc-net.ru,Proxy
+HOST-SUFFIX,ttk.ru,Proxy
+HOST-SUFFIX,ttkdv.ru,Proxy
+HOST-SUFFIX,zsttk.net,Proxy

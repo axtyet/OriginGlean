@@ -1,0 +1,9 @@
+# NAME: Npmjs
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2024-01-08 16:02:53
+# HOST-SUFFIX: 3
+# TOTAL: 3
+HOST-SUFFIX,npm.community,Npmjs
+HOST-SUFFIX,npmjs.com,Npmjs
+HOST-SUFFIX,npmjs.org,Npmjs

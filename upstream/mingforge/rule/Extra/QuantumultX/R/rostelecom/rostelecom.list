@@ -1,0 +1,17 @@
+# NAME: rostelecom
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,sentry.iptv.rt.ru,Proxy
+HOST-SUFFIX,azbukainterneta.ru,Proxy
+HOST-SUFFIX,more.tv,Proxy
+HOST-SUFFIX,o7.com,Proxy
+HOST-SUFFIX,onlime.ru,Proxy
+HOST-SUFFIX,restream-media.net,Proxy
+HOST-SUFFIX,restream.ru,Proxy
+HOST-SUFFIX,rostelecom-rb.ru,Proxy
+HOST-SUFFIX,rostelecom.ru,Proxy
+HOST-SUFFIX,rt.ru,Proxy
+HOST-SUFFIX,wink.am,Proxy
+HOST-SUFFIX,wink.ru,Proxy
+HOST-SUFFIX,xn--e1aapchhekkk.xn--p1ai,Proxy

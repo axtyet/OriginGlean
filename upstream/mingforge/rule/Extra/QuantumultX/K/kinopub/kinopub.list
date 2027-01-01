@@ -1,0 +1,22 @@
+# NAME: kinopub
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,ahc.ovh,Proxy
+HOST-SUFFIX,api.alador.space,Proxy
+HOST-SUFFIX,cdn-service.space,Proxy
+HOST-SUFFIX,cdn2cdn.com,Proxy
+HOST-SUFFIX,cdn2site.com,Proxy
+HOST-SUFFIX,gfw.ovh,Proxy
+HOST-SUFFIX,kino.pub,Proxy
+HOST-SUFFIX,kino.watch,Proxy
+HOST-SUFFIX,kinopub.online,Proxy
+HOST-SUFFIX,kpdl.link,Proxy
+HOST-SUFFIX,m.alador.space,Proxy
+HOST-SUFFIX,mos-gorsud.co,Proxy
+HOST-SUFFIX,pushbr.com,Proxy
+HOST-SUFFIX,smarttvcdn.online,Proxy
+HOST-SUFFIX,srvkp.com,Proxy
+HOST-SUFFIX,support-kp.com,Proxy
+HOST-SUFFIX,teleos.club,Proxy
+HOST-SUFFIX,tsx.ovh,Proxy

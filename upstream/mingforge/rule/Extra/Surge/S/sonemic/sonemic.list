@@ -1,0 +1,10 @@
+# NAME: sonemic
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,glitchwave.com
+DOMAIN-SUFFIX,rateyourmusic.com
+DOMAIN-SUFFIX,rym.fm
+DOMAIN-SUFFIX,snmc.io
+DOMAIN-SUFFIX,sonematic.net
+DOMAIN-SUFFIX,sonemic.com

@@ -1,0 +1,12 @@
+# NAME: gateio
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,gate.com,Proxy
+HOST-SUFFIX,gate.io,Proxy
+HOST-SUFFIX,gate.tv,Proxy
+HOST-SUFFIX,gateapi.io,Proxy
+HOST-SUFFIX,gatedata.org,Proxy
+HOST-SUFFIX,gateimg.com,Proxy
+HOST-SUFFIX,gateio.live,Proxy
+HOST-SUFFIX,gateio.services,Proxy

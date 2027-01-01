@@ -1,0 +1,12 @@
+# NAME: qnap
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,mycloudnas.com,Proxy
+HOST-SUFFIX,myqnapcloud.cn,Proxy
+HOST-SUFFIX,myqnapcloud.com,Proxy
+HOST-SUFFIX,qlink.to,Proxy
+HOST-SUFFIX,qlinkto.cn,Proxy
+HOST-SUFFIX,qnap.com,Proxy
+HOST-SUFFIX,qnap.com.cn,Proxy
+HOST-SUFFIX,qnapsupport.net,Proxy

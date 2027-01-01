@@ -1,0 +1,22 @@
+# NAME: sberbank
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,visor.sberbank.ru,Proxy
+HOST-SUFFIX,ads.sber.ru,Proxy
+HOST-SUFFIX,bps-sberbank.by,Proxy
+HOST-SUFFIX,clickstream.sberbank.ru,Proxy
+HOST-SUFFIX,cplsb.ru,Proxy
+HOST-SUFFIX,sber-bank.by,Proxy
+HOST-SUFFIX,sber.ru,Proxy
+HOST-SUFFIX,sberbank.com,Proxy
+HOST-SUFFIX,sberbank.ru,Proxy
+HOST-SUFFIX,sberspasibo.ru,Proxy
+HOST-SUFFIX,sbrf.ru,Proxy
+HOST-SUFFIX,spasibo.digital,Proxy
+HOST-SUFFIX,spasibo.market,Proxy
+HOST-SUFFIX,spasibobonus.ru,Proxy
+HOST-SUFFIX,spasibosb.ru,Proxy
+HOST-SUFFIX,spasibosberbank.ru,Proxy
+HOST-SUFFIX,yookassa.ru,Proxy
+HOST-SUFFIX,yoomoney.ru,Proxy

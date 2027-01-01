@@ -1,0 +1,8 @@
+# NAME: NowE
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:17:50
+# HOST-SUFFIX: 2
+# TOTAL: 2
+HOST-SUFFIX,nowe.com,NowE
+HOST-SUFFIX,nowestatic.com,NowE

@@ -1,0 +1,8 @@
+# NAME: AppStore
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:15:10
+# HOST: 2
+# TOTAL: 2
+HOST,apps.apple.com,AppStore
+HOST,itunes.apple.com,AppStore

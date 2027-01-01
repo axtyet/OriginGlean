@@ -1,0 +1,13 @@
+# NAME: lysol
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,lizol.co.in
+DOMAIN-SUFFIX,lysol.ca
+DOMAIN-SUFFIX,lysol.cl
+DOMAIN-SUFFIX,lysol.cn
+DOMAIN-SUFFIX,lysol.co.cr
+DOMAIN-SUFFIX,lysol.com
+DOMAIN-SUFFIX,lysol.com.cn
+DOMAIN-SUFFIX,lysol.com.mx
+DOMAIN-SUFFIX,lysol.net

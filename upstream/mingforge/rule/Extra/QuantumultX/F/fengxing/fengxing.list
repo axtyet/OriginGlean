@@ -1,0 +1,11 @@
+# NAME: fengxing
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,fspcdn.com,Proxy
+HOST-SUFFIX,fun.tv,Proxy
+HOST-SUFFIX,funshion.com,Proxy
+HOST-SUFFIX,funshion.net,Proxy
+HOST-SUFFIX,ibidian.com,Proxy
+HOST-SUFFIX,jvcsmart.cn,Proxy
+HOST-SUFFIX,jvcsmart.com.cn,Proxy

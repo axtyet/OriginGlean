@@ -1,0 +1,27 @@
+# NAME: firebase
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,crashlyticsreports-pa.googleapis.com,Proxy
+HOST,firebase-settings.crashlytics.com,Proxy
+HOST,firebase.googleapis.com,Proxy
+HOST,firebaseappcheck.googleapis.com,Proxy
+HOST,firebaseappdistribution.googleapis.com,Proxy
+HOST,firebaseapptesters.googleapis.com,Proxy
+HOST,firebasedynamiclinks-ipv4.googleapis.com,Proxy
+HOST,firebasedynamiclinks-ipv6.googleapis.com,Proxy
+HOST,firebasedynamiclinks.googleapis.com,Proxy
+HOST,firebaseinappmessaging.googleapis.com,Proxy
+HOST,firebaseinstallations.googleapis.com,Proxy
+HOST,firebaselogging-pa.googleapis.com,Proxy
+HOST,firebaselogging.googleapis.com,Proxy
+HOST,firebaseperusertopics-pa.googleapis.com,Proxy
+HOST,firebaseremoteconfig.googleapis.com,Proxy
+HOST,update.crashlytics.com,Proxy
+HOST-SUFFIX,crashlytics.com,Proxy
+HOST-SUFFIX,firebase.com,Proxy
+HOST-SUFFIX,firebase.dev,Proxy
+HOST-SUFFIX,firebase.google.com,Proxy
+HOST-SUFFIX,firebase.io,Proxy
+HOST-SUFFIX,firebaseapp.com,Proxy
+HOST-SUFFIX,firebaseio.com,Proxy

@@ -1,0 +1,23 @@
+# NAME: kugou
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,ads.service.kugou.com,Proxy
+HOST-SUFFIX,adserviceretry.kglink.cn,Proxy
+HOST-SUFFIX,adserviceretry.kugou.com,Proxy
+HOST-SUFFIX,fanxingliveshow.com,Proxy
+HOST-SUFFIX,kgimg.com,Proxy
+HOST-SUFFIX,kglink.cn,Proxy
+HOST-SUFFIX,ktv.com,Proxy
+HOST-SUFFIX,kugoo.com,Proxy
+HOST-SUFFIX,kugou.com,Proxy
+HOST-SUFFIX,kugou.net,Proxy
+HOST-SUFFIX,kugouaudio.com,Proxy
+HOST-SUFFIX,kugouipv6.com,Proxy
+HOST-SUFFIX,kugoukid.com,Proxy
+HOST-SUFFIX,kugouliveshow.com,Proxy
+HOST-SUFFIX,kugouringtone.com,Proxy
+HOST-SUFFIX,kugousenior.com,Proxy
+HOST-SUFFIX,kugoustore.com,Proxy
+HOST-SUFFIX,kugouvoice.com,Proxy
+HOST-SUFFIX,kugouyouth.com,Proxy

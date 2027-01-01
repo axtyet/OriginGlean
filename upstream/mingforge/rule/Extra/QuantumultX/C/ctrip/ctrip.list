@@ -1,0 +1,51 @@
+# NAME: ctrip
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,ak-p.tripcdn.com,Proxy
+HOST-SUFFIX,ak-s-cw.tripcdn.com,Proxy
+HOST-SUFFIX,ak-s.tripcdn.com,Proxy
+HOST-SUFFIX,akatest.tripcdn.com,Proxy
+HOST-SUFFIX,aw-d.tripcdn.com,Proxy
+HOST-SUFFIX,aw-p.tripcdn.com,Proxy
+HOST-SUFFIX,aw-s.tripcdn.com,Proxy
+HOST-SUFFIX,c-ctrip.com,Proxy
+HOST-SUFFIX,colinker.com,Proxy
+HOST-SUFFIX,ctrip.cn,Proxy
+HOST-SUFFIX,ctrip.co.id,Proxy
+HOST-SUFFIX,ctrip.co.kr,Proxy
+HOST-SUFFIX,ctrip.co.th,Proxy
+HOST-SUFFIX,ctrip.com,Proxy
+HOST-SUFFIX,ctrip.com.hk,Proxy
+HOST-SUFFIX,ctrip.my,Proxy
+HOST-SUFFIX,ctrip.sg,Proxy
+HOST-SUFFIX,ctripbiz.com,Proxy
+HOST-SUFFIX,ctripbuy.hk,Proxy
+HOST-SUFFIX,ctripgslb.cn,Proxy
+HOST-SUFFIX,ctripgslb.com,Proxy
+HOST-SUFFIX,ctripgslb.com.cn,Proxy
+HOST-SUFFIX,ctripgslb.net,Proxy
+HOST-SUFFIX,ctripteam.com,Proxy
+HOST-SUFFIX,doticloud.com,Proxy
+HOST-SUFFIX,easytrip.com,Proxy
+HOST-SUFFIX,hhtravel.com,Proxy
+HOST-SUFFIX,hhtravel.com.tw,Proxy
+HOST-SUFFIX,izuchebao.com,Proxy
+HOST-SUFFIX,lvtds.com,Proxy
+HOST-SUFFIX,occpay.com,Proxy
+HOST-SUFFIX,opsai.cn,Proxy
+HOST-SUFFIX,qunaer.com,Proxy
+HOST-SUFFIX,qunar.com,Proxy
+HOST-SUFFIX,qunarcdn.com,Proxy
+HOST-SUFFIX,qunarzz.com,Proxy
+HOST-SUFFIX,shuntu.cn,Proxy
+HOST-SUFFIX,skysea.com,Proxy
+HOST-SUFFIX,suanya.cn,Proxy
+HOST-SUFFIX,suanya.com,Proxy
+HOST-SUFFIX,tieyou.com,Proxy
+HOST-SUFFIX,toptown.cn,Proxy
+HOST-SUFFIX,toursbms.com,Proxy
+HOST-SUFFIX,trip.com,Proxy
+HOST-SUFFIX,tripcdn.cn,Proxy
+HOST-SUFFIX,tripcdn.com,Proxy
+HOST-SUFFIX,vipdlt.com,Proxy

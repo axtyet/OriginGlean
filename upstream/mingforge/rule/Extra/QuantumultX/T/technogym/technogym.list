@@ -1,0 +1,12 @@
+# NAME: technogym
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,letsmoveforabetterworld.com,Proxy
+HOST-SUFFIX,technogym.bg,Proxy
+HOST-SUFFIX,technogym.ch,Proxy
+HOST-SUFFIX,technogym.com,Proxy
+HOST-SUFFIX,technogym.com.br,Proxy
+HOST-SUFFIX,technogym.ru,Proxy
+HOST-SUFFIX,technogym.su,Proxy
+HOST-SUFFIX,wellnessinstitute.com,Proxy

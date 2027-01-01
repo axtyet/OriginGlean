@@ -1,0 +1,51 @@
+# NAME: fqnovel
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,ads3-normal-hl.zijieapi.com,Proxy
+HOST,ads3-normal.zijieapi.com,Proxy
+HOST,ads5-normal-hl.zijieapi.com,Proxy
+HOST,ads5-normal.zijieapi.com,Proxy
+HOST,log3-applog-hl.fqnovel.com,Proxy
+HOST,log3-applog.fqnovel.com,Proxy
+HOST,log5-applog-hl.fqnovel.com,Proxy
+HOST,log5-applog.fqnovel.com,Proxy
+HOST,p3-ad-sign.byteimg.com,Proxy
+HOST,p3-novel.byteimg.com,Proxy
+HOST,p6-ad-sign.byteimg.com,Proxy
+HOST,p6-novel.byteimg.com,Proxy
+HOST,p9-ad-sign.byteimg.com,Proxy
+HOST,rtlog3-applog-hl.fqnovel.com,Proxy
+HOST,rtlog3-applog.fqnovel.com,Proxy
+HOST,rtlog5-applog-hl.fqnovel.com,Proxy
+HOST,rtlog5-applog.fqnovel.com,Proxy
+HOST-SUFFIX,activity-zhendingtech.com,Proxy
+HOST-SUFFIX,changdunovel.com,Proxy
+HOST-SUFFIX,fanqiecopyright.com,Proxy
+HOST-SUFFIX,fanqienovel.com,Proxy
+HOST-SUFFIX,fanqieopen.com,Proxy
+HOST-SUFFIX,fanqieopenpic.com,Proxy
+HOST-SUFFIX,fanqieopenstatic.com,Proxy
+HOST-SUFFIX,fanqieopenvod.com,Proxy
+HOST-SUFFIX,fanqiesdk.com,Proxy
+HOST-SUFFIX,fanqiesdkpic.com,Proxy
+HOST-SUFFIX,fanqiesdkstatic.com,Proxy
+HOST-SUFFIX,fanqiesdkvod.com,Proxy
+HOST-SUFFIX,fqnovel-op.com,Proxy
+HOST-SUFFIX,fqnovel.com,Proxy
+HOST-SUFFIX,fqnovelim.com,Proxy
+HOST-SUFFIX,fqnovelop.com,Proxy
+HOST-SUFFIX,fqnovelpic.com,Proxy
+HOST-SUFFIX,fqnovelstatic.com,Proxy
+HOST-SUFFIX,fqnovelvod.com,Proxy
+HOST-SUFFIX,fqopenplatform.com,Proxy
+HOST-SUFFIX,ihaohaoxuexi.com,Proxy
+HOST-SUFFIX,muyewx.com,Proxy
+HOST-SUFFIX,novelfm.com,Proxy
+HOST-SUFFIX,novelfmpic.com,Proxy
+HOST-SUFFIX,novelfmstatic.com,Proxy
+HOST-SUFFIX,novelfmvod.com,Proxy
+HOST-SUFFIX,qznovel.com,Proxy
+HOST-SUFFIX,qznovelpic.com,Proxy
+HOST-SUFFIX,qznovelstatic.com,Proxy
+HOST-SUFFIX,qznovelvod.com,Proxy

@@ -1,0 +1,13 @@
+# NAME: TIDAL
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:17:00
+# HOST-SUFFIX: 4
+# USER-AGENT: 2
+# TOTAL: 6
+HOST-SUFFIX,tidal-cms.s3.amazonaws.com,TIDAL
+HOST-SUFFIX,tidal.com,TIDAL
+HOST-SUFFIX,tidalhifi.com,TIDAL
+HOST-SUFFIX,wimpmusic.com,TIDAL
+USER-AGENT,TIDAL*,TIDAL
+USER-AGENT,TIDAL*dia,TIDAL

@@ -1,0 +1,8 @@
+# NAME: Dubox
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:16:54
+# HOST-SUFFIX: 2
+# TOTAL: 2
+HOST-SUFFIX,dubox.com,Dubox
+HOST-SUFFIX,duboxcdn.com,Dubox

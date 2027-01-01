@@ -1,0 +1,16 @@
+# NAME: anker
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,anker-in.com,Proxy
+HOST-SUFFIX,anker.com,Proxy
+HOST-SUFFIX,anker.com.cn,Proxy
+HOST-SUFFIX,ankersolix.com,Proxy
+HOST-SUFFIX,ankerwork.cn,Proxy
+HOST-SUFFIX,eufy.com,Proxy
+HOST-SUFFIX,eufycn.com,Proxy
+HOST-SUFFIX,eufylife.com,Proxy
+HOST-SUFFIX,eufymake.com,Proxy
+HOST-SUFFIX,eufymake.com.cn,Proxy
+HOST-SUFFIX,soundcore.com,Proxy
+HOST-SUFFIX,soundcore.com.cn,Proxy

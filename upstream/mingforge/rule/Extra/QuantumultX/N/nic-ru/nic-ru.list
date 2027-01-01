@@ -1,0 +1,8 @@
+# NAME: nic-ru
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,nic.ru,Proxy
+HOST-SUFFIX,nichost.ru,Proxy
+HOST-SUFFIX,r01.ru,Proxy
+HOST-SUFFIX,sweb.ru,Proxy

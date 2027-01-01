@@ -1,0 +1,12 @@
+# NAME: headhunter
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,hh.by,Proxy
+HOST-SUFFIX,hh.kz,Proxy
+HOST-SUFFIX,hh.ru,Proxy
+HOST-SUFFIX,hhcdn.ru,Proxy
+HOST-SUFFIX,rabota.by,Proxy
+HOST-SUFFIX,setka.ru,Proxy
+HOST-SUFFIX,talantix.ru,Proxy
+HOST-SUFFIX,zarplata.ru,Proxy

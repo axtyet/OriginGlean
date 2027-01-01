@@ -1,0 +1,17 @@
+# NAME: le
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,apple.www.letv.com,Proxy
+HOST-SUFFIX,ark.letv.com,Proxy
+HOST-SUFFIX,dc.letv.com,Proxy
+HOST-SUFFIX,g3.letv.com,Proxy
+HOST-SUFFIX,le.com,Proxy
+HOST-SUFFIX,leautolink.com,Proxy
+HOST-SUFFIX,lecloud.com,Proxy
+HOST-SUFFIX,lecloudapi.com,Proxy
+HOST-SUFFIX,lemall.com,Proxy
+HOST-SUFFIX,leso.cn,Proxy
+HOST-SUFFIX,letv.com,Proxy
+HOST-SUFFIX,letvcdn.com,Proxy
+HOST-SUFFIX,letvimg.com,Proxy

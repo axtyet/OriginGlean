@@ -1,0 +1,21 @@
+# NAME: megafon
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,inplat.ru,Proxy
+HOST-SUFFIX,megafon.cloud,Proxy
+HOST-SUFFIX,megafon.com,Proxy
+HOST-SUFFIX,megafon.ru,Proxy
+HOST-SUFFIX,megafonpro.ru,Proxy
+HOST-SUFFIX,megapbx.ru,Proxy
+HOST-SUFFIX,megatech-it.ru,Proxy
+HOST-SUFFIX,mgfn.ru,Proxy
+HOST-SUFFIX,mobileid.ru,Proxy
+HOST-SUFFIX,multifon.ru,Proxy
+HOST-SUFFIX,report-megafon.ru,Proxy
+HOST-SUFFIX,scartel.ru,Proxy
+HOST-SUFFIX,xn--80a9a4b.xn--p1ai,Proxy
+HOST-SUFFIX,xn--80aj3b.xn--p1ai,Proxy
+HOST-SUFFIX,xn--80arpq.xn--p1ai,Proxy
+HOST-SUFFIX,yota.ru,Proxy
+HOST-SUFFIX,yotagamer.ru,Proxy

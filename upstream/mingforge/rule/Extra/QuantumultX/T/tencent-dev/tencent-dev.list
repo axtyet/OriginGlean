@@ -1,0 +1,20 @@
+# NAME: tencent-dev
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,badjs.weixinbridge.com,Proxy
+HOST-SUFFIX,cnb.cool,Proxy
+HOST-SUFFIX,cnb.space,Proxy
+HOST-SUFFIX,coding.me,Proxy
+HOST-SUFFIX,coding.net,Proxy
+HOST-SUFFIX,openmidas.com,Proxy
+HOST-SUFFIX,qq.design,Proxy
+HOST-SUFFIX,qqgamedesign.com,Proxy
+HOST-SUFFIX,tencent-cloud.cn,Proxy
+HOST-SUFFIX,tencent-cloud.com,Proxy
+HOST-SUFFIX,tencent.design,Proxy
+HOST-SUFFIX,tencentcloud.com,Proxy
+HOST-SUFFIX,tjstats.com,Proxy
+HOST-SUFFIX,wegamedeveloper.com,Proxy
+HOST-SUFFIX,weixinbridge.com,Proxy
+HOST-SUFFIX,weui.io,Proxy

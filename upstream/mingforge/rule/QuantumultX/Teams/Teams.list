@@ -1,0 +1,11 @@
+# NAME: Teams
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:18:24
+# HOST: 1
+# HOST-SUFFIX: 3
+# TOTAL: 4
+HOST,teams.events.data.microsoft.com,Teams
+HOST-SUFFIX,teams.cdn.live.net,Teams
+HOST-SUFFIX,teams.live.com,Teams
+HOST-SUFFIX,teams.microsoft.com,Teams

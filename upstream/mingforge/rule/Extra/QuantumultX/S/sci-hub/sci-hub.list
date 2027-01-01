@@ -1,0 +1,10 @@
+# NAME: sci-hub
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,sci-hub.ee,Proxy
+HOST-SUFFIX,sci-hub.it.nf,Proxy
+HOST-SUFFIX,sci-hub.mksa.top,Proxy
+HOST-SUFFIX,sci-hub.se,Proxy
+HOST-SUFFIX,sci-hub.st,Proxy
+HOST-SUFFIX,sci.hubg.org,Proxy

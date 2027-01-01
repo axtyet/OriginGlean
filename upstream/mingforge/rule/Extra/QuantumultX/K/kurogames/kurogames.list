@@ -1,0 +1,17 @@
+# NAME: kurogames
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,aki-game.com,Proxy
+HOST-SUFFIX,aki-game.net,Proxy
+HOST-SUFFIX,aki-game2.com,Proxy
+HOST-SUFFIX,aki-game2.net,Proxy
+HOST-SUFFIX,kurobbs.com,Proxy
+HOST-SUFFIX,kurogame-service.com,Proxy
+HOST-SUFFIX,kurogame.com,Proxy
+HOST-SUFFIX,kurogame.net,Proxy
+HOST-SUFFIX,kurogame.xyz,Proxy
+HOST-SUFFIX,kurogames-ads.com,Proxy
+HOST-SUFFIX,kurogames.com,Proxy
+HOST-SUFFIX,kurogames.net,Proxy
+HOST-SUFFIX,wutheringwaves.cn,Proxy

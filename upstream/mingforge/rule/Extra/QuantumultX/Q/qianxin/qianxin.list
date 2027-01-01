@@ -1,0 +1,11 @@
+# NAME: qianxin
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,95015.com,Proxy
+HOST-SUFFIX,ceati.org.cn,Proxy
+HOST-SUFFIX,datacon.org.cn,Proxy
+HOST-SUFFIX,qianxin.com,Proxy
+HOST-SUFFIX,qianxincdn.com,Proxy
+HOST-SUFFIX,seclab.online,Proxy
+HOST-SUFFIX,tianshucup.com,Proxy

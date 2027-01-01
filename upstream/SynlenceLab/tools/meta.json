@@ -115,10 +115,6 @@
   "chinese_name": "AdGuard DNS Filter",
   "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/37/f4/0437f436-c0d7-f574-677b-bb0d25ba936b/default-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
  },
- "adguardsdnsfilterdirect": {
-  "chinese_name": "AdGuardS DNS Filter Direct",
-  "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/37/f4/0437f436-c0d7-f574-677b-bb0d25ba936b/default-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
- },
  "adidas": {
   "chinese_name": "阿迪达斯",
   "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/b3/5c/cfb35cd4-f449-9855-fe27-4eb83416c1fc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
@@ -276,7 +272,7 @@
   "icon_url": ""
  },
  "anthropic": {
-  "chinese_name": "Anthropic",
+  "chinese_name": "Anthropic/Claude",
   "icon_url": "https://www.google.com/s2/favicons?domain_url=anthropic.com&sz=256"
  },
  "antiankeji": {
@@ -773,6 +769,10 @@
  },
  "chinaiptv": {
   "chinese_name": "IPTV中国大陆地区",
+  "icon_url": ""
+ },
+ "chinamax": {
+  "chinese_name": "国内网站/IP合集",
   "icon_url": ""
  },
  "chinamedia": {
@@ -1420,7 +1420,7 @@
   "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/e3/e3/49e3e370-6815-3e9a-81f9-2bcc27195c27/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
  },
  "facebook": {
-  "chinese_name": "Facebook",
+  "chinese_name": "Facebook/Meta",
   "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/e6/2a/cbe62afe-8cc1-107e-cd5b-d3f77caf6210/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
  },
  "faceit": {

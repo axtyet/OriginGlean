@@ -1,0 +1,8 @@
+# NAME: FuboTV
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:17:53
+# HOST-SUFFIX: 2
+# TOTAL: 2
+HOST-SUFFIX,fubo.tv,FuboTV
+HOST-SUFFIX,fubotv.com,FuboTV

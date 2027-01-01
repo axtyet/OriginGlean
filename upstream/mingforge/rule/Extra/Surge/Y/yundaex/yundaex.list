@@ -1,0 +1,13 @@
+# NAME: yundaex
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,udalogistic.cn
+DOMAIN-SUFFIX,udalogistic.com
+DOMAIN-SUFFIX,ydsys.cn
+DOMAIN-SUFFIX,yunda56.com
+DOMAIN-SUFFIX,yundaex.cn
+DOMAIN-SUFFIX,yundaex.com
+DOMAIN-SUFFIX,yundalog.com
+DOMAIN-SUFFIX,yundaltl.com
+DOMAIN-SUFFIX,yundasys.com

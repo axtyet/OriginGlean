@@ -1,0 +1,11 @@
+# NAME: avaxhome
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,avh.world,Proxy
+HOST-SUFFIX,avxde.org,Proxy
+HOST-SUFFIX,avxhm.is,Proxy
+HOST-SUFFIX,avxhm.se,Proxy
+HOST-SUFFIX,avxlive.icu,Proxy
+HOST-SUFFIX,xsava.xyz,Proxy
+HOST-SUFFIX,zavat.pw,Proxy

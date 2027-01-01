@@ -1,0 +1,11 @@
+# NAME: familymart
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,famifun.com.tw,Proxy
+HOST-SUFFIX,family.co.jp,Proxy
+HOST-SUFFIX,family.com.tw,Proxy
+HOST-SUFFIX,familymart.com.cn,Proxy
+HOST-SUFFIX,familymart.com.my,Proxy
+HOST-SUFFIX,familymart.com.ph,Proxy
+HOST-SUFFIX,famima.vn,Proxy

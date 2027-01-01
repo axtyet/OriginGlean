@@ -1,0 +1,10 @@
+# NAME: MicrosoftEdge
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:18:54
+# HOST: 4
+# TOTAL: 4
+HOST,edge.activity.windows.com,MicrosoftEdge
+HOST,edge.microsoft.com,MicrosoftEdge
+HOST,iecvlist.microsoft.com,MicrosoftEdge
+HOST,msedge.api.cdp.microsoft.com,MicrosoftEdge

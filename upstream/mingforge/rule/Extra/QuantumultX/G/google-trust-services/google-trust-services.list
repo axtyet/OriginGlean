@@ -1,0 +1,16 @@
+# NAME: google-trust-services
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST,c.pki.goog,Proxy
+HOST,clients1.google.com,Proxy
+HOST,crl.pki.goog,Proxy
+HOST,crls.pki.goog,Proxy
+HOST,i.pki.goog,Proxy
+HOST,o.pki.goog,Proxy
+HOST,ocsp.pki.goog,Proxy
+HOST,pki-goog.l.google.com,Proxy
+HOST,pki.google.com,Proxy
+HOST,preprod-publicca.googleapis.com,Proxy
+HOST,publicca.googleapis.com,Proxy
+HOST-SUFFIX,pki.goog,Proxy

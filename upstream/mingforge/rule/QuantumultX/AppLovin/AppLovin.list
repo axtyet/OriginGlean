@@ -1,0 +1,8 @@
+# NAME: AppLovin
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2024-01-08 16:02:59
+# HOST-SUFFIX: 2
+# TOTAL: 2
+HOST-SUFFIX,applovin.com,AppLovin
+HOST-SUFFIX,applvn.com,AppLovin

@@ -1,0 +1,12 @@
+# NAME: Picsee
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:17:46
+# HOST-SUFFIX: 6
+# TOTAL: 6
+HOST-SUFFIX,pics.ee,Picsee
+HOST-SUFFIX,picsee.co,Picsee
+HOST-SUFFIX,picsee.pro,Picsee
+HOST-SUFFIX,pise.pw,Picsee
+HOST-SUFFIX,pros.ee,Picsee
+HOST-SUFFIX,pse.is,Picsee
