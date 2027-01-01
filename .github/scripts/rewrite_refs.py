@@ -25,6 +25,7 @@ MAPPINGS = [
     ("SynlenceLab/SynlenceRule", "main", "SynlenceLab"),
     ("TG-Twilight/AWAvenue-Ads-Rule", "main", "TG-Twilight"),
     ("Hey-sayiwanna/Surge-Modules", "main", "Hey-sayiwanna"),
+    ("mingforge/ios-rules", "main", "mingforge"),
     ("xingjiu29/1688", "main", "xingjiu29/1688"),  # 阿里巴巴去广告
     ("xingjiu29/3HK", "main", "xingjiu29/3HK"),  # 3HK去广告
     ("xingjiu29/Atour", "main", "xingjiu29/Atour"),  # 亚朵去广告
@@ -70,7 +71,7 @@ AUTHORS = [
     "NobyDa", "Peng-YM", "Repcz", "RuCu6", "VirgilClyne",
     "app2smile", "chavyleung",
     "evilbutcher", "ios_rule_script", "limbopro",
-    "sooyaabo", "wool_scripts", "yqc007", "zqzess", "SynlenceLab", "TG-Twilight", "Hey-sayiwanna", "xingjiu29",
+    "sooyaabo", "wool_scripts", "yqc007", "zqzess", "SynlenceLab", "TG-Twilight", "Hey-sayiwanna", "xingjiu29", "mingforge",
 ]
 
 MIRROR = "raw.githubusercontent.com/axtyet/OriginGlean/main/upstream"
