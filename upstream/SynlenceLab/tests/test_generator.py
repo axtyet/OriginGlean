@@ -2,6 +2,7 @@
 """Self-contained verification suite for SynlenceRule Batch 1 fixes."""
 
 import collections
+import json
 import os
 import shutil
 import sys
@@ -969,12 +970,309 @@ def test_verify_no_duplicate_services():
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+def test_download_denylist_and_url_regex_validation():
+    # All 6 legacy ACL4SSR Download URL-REGEX rules are denied; the base
+    # fork's xboxlive rule is kept and other services are unaffected.
+    assert len(gen.DOWNLOAD_DENY_URL_REGEX) == 6
+    for pat in gen.DOWNLOAD_DENY_URL_REGEX:
+        assert gen.is_service_rule_denied(
+            "Download", gen.Rule("URL-REGEX", pat))
+        assert not gen.is_service_rule_denied(
+            "Other", gen.Rule("URL-REGEX", pat))
+    kept = r"assets\d+\.xboxlive\.(com|cn)"
+    assert not gen.is_service_rule_denied(
+        "Download", gen.Rule("URL-REGEX", kept))
+
+    # check_url_regex accepts valid/anchored patterns and rejects syntax
+    # errors and unanchored greedy wildcard prefixes.
+    assert gen.check_url_regex(kept) is None
+    assert gen.check_url_regex(r"^https?://ads\.") is None
+    assert gen.check_url_regex(r"^https?://.+") is None
+    assert gen.check_url_regex("(unclosed") is not None
+    assert gen.check_url_regex(r"^https?:\/\/int[\w-\.]+iqiyi\.com") is not None
+    for bad in (
+        r"(.+.)?(torrent|tracker)(..+)?",
+        r"(.+.|^)(360|so).(cn|com)",
+        r"(.+\.|^)(360|so)\.(cn|com)",
+        r"(?:.*foo)bar",
+        r".+foo",
+    ):
+        assert gen.check_url_regex(bad) == "unanchored greedy wildcard prefix", bad
+        assert gen.make_rule("URL-REGEX", bad) is None
+
+    # Overlapping host quantifiers trigger advisory helper only.
+    assert gen.has_overlapping_host_quantifier(
+        r"^https?://[^/:]*(\w+)-static-[0-9]+\.cdntogo\.net(?::\d+)?(?:/|$)")
+    assert gen.has_overlapping_host_quantifier(
+        r"^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$)")
+    assert not gen.has_overlapping_host_quantifier(kept)
+
+    # All parsers reject bad URL-REGEX and increment skipped_regex.
+    bad_pat = r"(.+\.|^)(360|so)\.(cn|com)"
+    s_list = collections.Counter()
+    r_list = gen.parse_list_text(
+        f"URL-REGEX,{kept}\nURL-REGEX,{bad_pat}\nURL-REGEX,(unclosed\n",
+        "test", s_list)
+    assert r_list == {gen.Rule("URL-REGEX", kept)}
+    assert s_list["skipped_regex"] == 2
+
+    s_qx = collections.Counter()
+    r_qx = gen.parse_qx_text(
+        f"URL-REGEX,{kept},Download\nURL-REGEX,{bad_pat},Download\n",
+        "test", s_qx)
+    assert r_qx == {gen.Rule("URL-REGEX", kept)}
+    assert s_qx["skipped_regex"] == 1
+
+    s_yaml = collections.Counter()
+    r_yaml = gen.parse_clash_yaml_text(
+        f"payload:\n  - 'URL-REGEX,{kept}'\n  - 'URL-REGEX,{bad_pat}'\n",
+        "test", s_yaml)
+    assert r_yaml == {gen.Rule("URL-REGEX", kept)}
+    assert s_yaml["skipped_regex"] == 1
+
+    s_ds = collections.Counter()
+    r_ds = gen.parse_domainset_text(
+        f"URL-REGEX,{kept}\nURL-REGEX,{bad_pat}\n",
+        "test", s_ds)
+    assert r_ds == {gen.Rule("URL-REGEX", kept)}
+    assert s_ds["skipped_regex"] == 1
+
+    # verify.check_url_regex_perf passes fast rules and rejects slow
+    # backtracking patterns even when anchored (avoiding the prefix check).
+    assert ver.URL_REGEX_WARN_MS == 1.0
+    assert ver.URL_REGEX_MAX_MS == 5.0
+    err_fast, ms_fast, _p = ver.check_url_regex_perf(kept)
+    assert err_fast is None and ms_fast < ver.URL_REGEX_MAX_MS, (err_fast, ms_fast)
+    slow_anchored = r"^https?://example\.com/.*.*.*Z$"
+    assert gen.check_url_regex(slow_anchored) is None
+    err_slow, ms_slow, probe_slow = ver.check_url_regex_perf(slow_anchored)
+    assert err_slow and "slow regex" in err_slow, (err_slow, ms_slow, probe_slow)
+    assert probe_slow in ("long_path", "long_query"), probe_slow
+
+    # verify.check_platform_integrity catches raw bad URL-REGEX on .list
+    # platforms and Egern YAML (syntax, unanchored prefix, and >5ms latency),
+    # catches leaked denied Download rules, and reports >1ms latency /
+    # overlapping host quantifiers as advisory (non-failing).
+    tmp = tempfile.mkdtemp(prefix="synlence_test_urlrx_")
+    try:
+        _write_lines(os.path.join(tmp, "Shadowrocket/Download/Download.list"), [
+            "# NAME: Download", "# TOTAL: 2",
+            f"URL-REGEX,{kept}",
+            "URL-REGEX,(Subject|HELO|SMTP)",
+        ])
+        _write_lines(os.path.join(tmp, "Surge/Download/Download.list"), [
+            "# NAME: Download", "# TOTAL: 1",
+            f"URL-REGEX,{bad_pat}",
+        ])
+        _write_lines(os.path.join(tmp, "QuantumultX/Test/Test.list"), [
+            "# NAME: Test", "# TOTAL: 1",
+            "URL-REGEX,(unclosed,Test",
+        ])
+        _write_lines(os.path.join(tmp, "Egern/Test/Test.yaml"), [
+            "# NAME: Test", "url_regex_set:",
+            f'  - "{bad_pat}"',
+        ])
+        _write_lines(os.path.join(tmp, "Shadowrocket/Slow/Slow.list"), [
+            "# NAME: Slow", "# TOTAL: 1",
+            f"URL-REGEX,{slow_anchored}",
+        ])
+        slow_host = r"^https?://r1{350}[^/:]*\w+\w+-static-0\.example\.org$"
+        assert gen.check_url_regex(slow_host) is None
+        _write_lines(os.path.join(tmp, "Shadowrocket/Test/Test.list"), [
+            "# NAME: Test", "# TOTAL: 1",
+            f"URL-REGEX,{slow_host}",
+        ])
+        _write_lines(os.path.join(tmp, "Shadowrocket/Warn/Warn.list"), [
+            "# NAME: Warn", "# TOTAL: 1",
+            r"URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$)",
+        ])
+        with open(os.path.join(tmp, "state.json"), "w", encoding="utf-8") as fh:
+            paths = []
+            for root, _dirs, files in os.walk(tmp):
+                for fn in files:
+                    if fn != "state.json":
+                        paths.append(os.path.relpath(
+                            os.path.join(root, fn), tmp).replace(os.sep, "/"))
+            json.dump({"files": [{"path": p} for p in sorted(paths)]}, fh)
+        failures, report = ver.check_platform_integrity(tmp)
+        assert any("Download contains 1 denied rules" in f for f in failures), failures
+        assert any("URL-REGEX issues: 5" in f for f in failures), failures
+        assert any("URL-REGEX warnings (advisory): 1" in r for r in report), report
+
+        # check_coverage skips denied Download rules cleanly.
+        live = {
+            "refine/acl4ssr": {
+                "Download": {
+                    "rules": {
+                        gen.Rule("URL-REGEX", kept),
+                        gen.Rule("URL-REGEX", "(Subject|HELO|SMTP)"),
+                    }
+                }
+            }
+        }
+        _write_lines(os.path.join(tmp, "Shadowrocket/Download/Download.list"), [
+            "# NAME: Download", "# TOTAL: 1",
+            f"URL-REGEX,{kept}",
+        ])
+        cov_fail, _cov_rep = ver.check_coverage(tmp, live)
+        assert not cov_fail, cov_fail
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def test_domain_regex_to_url_regex():
+    # 1. Bare `.` replaced with `[^/:]` outside `[...]`, preserved inside
+    # `[...]` and when escaped as `\.`.
+    assert (
+        gen.domain_regex_to_url_regex(r"^a.b[c.d][^.e][^].]\]\.f\$")
+        == r"^https?://a[^/:]b[c.d][^.e][^].]\]\.f\$[^/:]*(?::\d+)?(?:/|$)"
+    )
+    # Unescaped `$` is stripped as end anchor; `\\$` also acts as end anchor.
+    assert (
+        gen.domain_regex_to_url_regex(r"^foo.bar$")
+        == r"^https?://foo[^/:]bar(?::\d+)?(?:/|$)"
+    )
+    assert (
+        gen.domain_regex_to_url_regex(r"^foo\\$")
+        == r"^https?://foo\\(?::\d+)?(?:/|$)"
+    )
+
+    # 2. Prefix classification without blind `[^/:]*`.
+    assert (
+        gen.domain_regex_to_url_regex(r".+\.awsdns\.com$")
+        == r"^https?://[^/:]+\.awsdns\.com(?::\d+)?(?:/|$)"
+    )
+    assert (
+        gen.domain_regex_to_url_regex(r"([^/:]+)\.example\.com$")
+        == r"^https?://([^/:]+)\.example\.com(?::\d+)?(?:/|$)"
+    )
+    # Alternation inside outer parens must NOT drop the prefix.
+    assert (
+        gen.domain_regex_to_url_regex(r"([^/:]+|foo)\.example\.com$")
+        == r"^https?://[^/:]*([^/:]+|foo)\.example\.com(?::\d+)?(?:/|$)"
+    )
+    # Overlapping leading atoms: no dot/dash -> [.-], dash only -> \., both -> [^/:]*.
+    assert (
+        gen.domain_regex_to_url_regex(r"(\w+)-static-[0-9]+\.cdntogo\.net$")
+        == r"^https?://(?:[^/:]*[.-])?(\w+)-static-[0-9]+\.cdntogo\.net(?::\d+)?(?:/|$)"
+    )
+    assert (
+        gen.domain_regex_to_url_regex(r"[a-z]+-cdn\.example\.com$")
+        == r"^https?://(?:[^/:]*[.-])?[a-z]+-cdn\.example\.com(?::\d+)?(?:/|$)"
+    )
+    assert (
+        gen.domain_regex_to_url_regex(r"[a-z0-9-]+\.example\.com$")
+        == r"^https?://(?:[^/:]*\.)?[a-z0-9-]+\.example\.com(?::\d+)?(?:/|$)"
+    )
+    assert (
+        gen.domain_regex_to_url_regex(r"[-a-z0-9]+\.example\.com$")
+        == r"^https?://(?:[^/:]*\.)?[-a-z0-9]+\.example\.com(?::\d+)?(?:/|$)"
+    )
+    assert (
+        gen.domain_regex_to_url_regex(r"[a-z0-9.-]+\.example\.com$")
+        == r"^https?://[^/:]*[a-z0-9.-]+\.example\.com(?::\d+)?(?:/|$)"
+    )
+
+    # 3. Tail symmetry: avoid duplicate trailing `[^/:]*`.
+    assert (
+        gen.domain_regex_to_url_regex(r"^api\..+")
+        == r"^https?://api\.[^/:]+(?::\d+)?(?:/|$)"
+    )
+    assert (
+        gen.domain_regex_to_url_regex(r"^api\.([^/:]*)")
+        == r"^https?://api\.([^/:]*)(?::\d+)?(?:/|$)"
+    )
+
+    # 4. normalize_domain_url_regex unwraps rulegen output and is idempotent.
+    old_kino = r"^https?://[^/:]*(\w+)-static-[0-9]+\.cdntogo\.net(?::\d+)?(?:/|$)"
+    new_kino = gen.normalize_domain_url_regex(old_kino)
+    assert new_kino == (
+        r"^https?://(?:[^/:]*[.-])?(\w+)-static-[0-9]+\.cdntogo\.net(?::\d+)?(?:/|$)"
+    ), new_kino
+    assert gen.normalize_domain_url_regex(new_kino) == new_kino
+    assert gen.make_rule("URL-REGEX", old_kino) == gen.Rule("URL-REGEX", new_kino)
+    assert gen.has_overlapping_host_quantifier(old_kino)
+    assert not gen.has_overlapping_host_quantifier(new_kino)
+
+    old_aws = r"^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$)"
+    new_aws = gen.normalize_domain_url_regex(old_aws)
+    assert new_aws == (
+        r"^https?://[^/:]+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$)"
+    ), new_aws
+    assert gen.normalize_domain_url_regex(new_aws) == new_aws
+    assert gen.has_overlapping_host_quantifier(old_aws)
+    assert not gen.has_overlapping_host_quantifier(new_aws)
+
+    # Non-rulegen patterns stay untouched.
+    plain = r"assets\d+\.xboxlive\.(com|cn)"
+    assert gen.normalize_domain_url_regex(plain) == plain
+
+    # 5. long_host probe deterministically catches a synthetic O(N^3) host
+    # regex (>5ms on any CPU), while the refactored Kinopub rule stays fast.
+    assert any(name == "long_host" for name, _ in ver.URL_REGEX_PROBES)
+    slow_host = r"^https?://r1{350}[^/:]*\w+\w+-static-0\.example\.org$"
+    assert gen.check_url_regex(slow_host) is None
+    err_host, ms_host, probe_host = ver.check_url_regex_perf(slow_host)
+    assert err_host and probe_host == "long_host", (err_host, ms_host, probe_host)
+    err_new, ms_new, _ = ver.check_url_regex_perf(new_kino)
+    assert err_new is None and ms_new < ver.URL_REGEX_WARN_MS, (err_new, ms_new)
+
+    # Semantic sanity checks on refactored patterns.
+    import re
+    rx_kino = re.compile(new_kino)
+    assert rx_kino.search("https://foo-static-1.cdntogo.net/path")
+    assert rx_kino.search("https://a.foo-static-1.cdntogo.net/")
+    assert rx_kino.search("https://a-b-static-12.cdntogo.net:8443/x")
+    assert not rx_kino.search("https://evil.com/foo-static-1.cdntogo.net")
+    rx_fifty = re.compile(gen.normalize_domain_url_regex(
+        r"^https?://[^/:]*(^|\.)fiftymvapi\..+(?::\d+)?(?:/|$)"))
+    assert rx_fifty.search("https://www.fiftymvapi.com/")
+    assert not rx_fifty.search("https://fiftymvapi.com/path/only")
+
+    # 6. check_url_regex_perf retries above warn_ms (1.0ms) so a single
+    # transient spike (e.g. 1.5ms) does not cause a false advisory warning.
+    import time
+    orig_pc = time.perf_counter
+    samples = iter([0.0, 0.0015, 0.0020, 0.00205, 0.0030, 0.00306])
+    try:
+        time.perf_counter = lambda: next(samples)
+        err_jit, ms_jit, _p_jit = ver.check_url_regex_perf(
+            plain, probes=(("single", "https://example.com/"),))
+    finally:
+        time.perf_counter = orig_pc
+    assert err_jit is None
+    assert ms_jit < ver.URL_REGEX_WARN_MS, ms_jit
+
+    # 7. Real build-rules.yml coverage path: skeleton carrying raw rulegen
+    # URL-REGEX matches normalized output in check_coverage without false drops.
+    tmp = tempfile.mkdtemp(prefix="synlence_test_cov_norm_")
+    try:
+        skel_dir = os.path.join(tmp, "skeleton")
+        new_dir = os.path.join(tmp, "new")
+        _write_lines(os.path.join(skel_dir, "geosite/shadowrocket/kinopub.list"), [
+            f"URL-REGEX,{old_kino}",
+            f"URL-REGEX,{old_aws}",
+        ])
+        _write_lines(os.path.join(new_dir, "Shadowrocket/Kinopub/Kinopub.list"), [
+            "# NAME: Kinopub", "# TOTAL: 2",
+            f"URL-REGEX,{new_kino}",
+            f"URL-REGEX,{new_aws}",
+        ])
+        live = ver.load_live_sources(skel_dir, None, None)
+        cov_failures, cov_report = ver.check_coverage(new_dir, live)
+        assert not cov_failures, (cov_failures, cov_report)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 if __name__ == "__main__":
     test_sniff_domainset_and_domain_chars()
     test_sukkaw_removal_exemption()
     test_parse_list_text()
     test_parse_qx_text()
     test_china_denylist()
+    test_download_denylist_and_url_regex_validation()
+    test_domain_regex_to_url_regex()
     test_service_name_normalization()
     test_surge_asn_threshold_and_clash_wildcard()
     test_wildcard_to_domain_regex()

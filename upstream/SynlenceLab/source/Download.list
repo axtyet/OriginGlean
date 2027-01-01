@@ -1,0 +1,5 @@
+# Handmade list for the Download service (SynlenceRule source/).
+# Preserves Sandai (Xunlei CDN) coverage after dropping the legacy
+# ACL4SSR URL-REGEX rule `(.?)(xunlei|sandai|Thunder|XLLiveUD)(.)`
+# (issue #2).
+DOMAIN-SUFFIX,sandai.net

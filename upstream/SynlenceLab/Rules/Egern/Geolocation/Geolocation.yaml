@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-31
-# UPSTREAM: 2026-12-31
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # DOMAIN: 139
 # DOMAIN-SUFFIX: 24197
 # URL-REGEX: 158
@@ -24384,8 +24384,8 @@ url_regex_set:
   - "^https?://[^/:]*(^|\\.)aipa(111|222|333|444|555|666|777|888|999)\\.life(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)aisejushi(2|3|5|6)\\.com(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)aiwei[1-9]{2}\\.buzz(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]*(^|\\.)apiproxy-device-prod-nlb-[^/:]+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]*(^|\\.)apiproxy-website-nlb-prod-[^/:]+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)aqdk[0-9]{3}\\.com(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)avcc1[0-9]\\.com(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)avstar0[1-9]\\.(com|me)(?::\\d+)?(?:/|$)"
@@ -24405,12 +24405,12 @@ url_regex_set:
   - "^https?://[^/:]*(^|\\.)doufuru[0-9]?\\.cc(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)doufuru[0-9]{2}?\\.xyz(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)douyintt[0-9]\\.me(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]*(^|\\.)dualstack\\.apiproxy-[^/:]+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]*(^|\\.)dualstack\\.ichnaea-web-[^/:]+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)fby[1-9]?[0-9]\\.icu(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)fby[1-9]?[0-9]\\.one(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)fi11sm([0-9]+)?\\.com(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*(^|\\.)fiftymvapi\\..+(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]*(^|\\.)fiftymvapi\\.[^/:]+(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)flsq[0-9]{2}\\.com(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)forduck[0-1][0-9]\\.com(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)gaogediao\\.(com|me|net|org)(?::\\d+)?(?:/|$)"
@@ -24486,7 +24486,7 @@ url_regex_set:
   - "^https?://[^/:]*(^|\\.)xv[0-9]{4}\\.top(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)xxxyaom[0-9]{2}\\.buzz(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)yiren[1-9][0-9]\\.com(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*(^|\\.)youyuapi\\..+(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]*(^|\\.)youyuapi\\.[^/:]+(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)yrrj[1-9]?\\.buzz(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)yygc[0-9]?\\.xyz(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)zayy([0-9]{0,3})?\\.xyz(?::\\d+)?(?:/|$)"
@@ -24494,10 +24494,10 @@ url_regex_set:
   - "^https?://[^/:]*(^|\\.)zy[0-9]{4}\\.top(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)zztt[1-6][0-9]\\.com(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)zzz[1-9][0-9]\\.top(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*.+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*.+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*.+\\.awsdns-cn-[0-9][a-e0-9]\\.cn(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*.+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]+\\.awsdns-cn-[0-9][a-e0-9]\\.cn(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
   - "^https?://cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com(?::\\d+)?(?:/|$)"
   - "^https?://chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com(?::\\d+)?(?:/|$)"
   - "^https?://epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com(?::\\d+)?(?:/|$)"

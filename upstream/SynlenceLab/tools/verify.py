@@ -26,6 +26,7 @@ import json
 import os
 import re
 import sys
+import time
 from urllib.parse import unquote as _url_unquote
 
 # ---------------------------------------------------------------------------
@@ -43,6 +44,50 @@ COVERAGE_THRESHOLD = 0.90   # per-source sampled coverage must reach this
 DROP_THRESHOLD = 0.50       # a service losing more than this fails
 SERVICE_DROP_THRESHOLD = 0.05  # total services dropping more fails
 GROWTH_THRESHOLD = 0.15    # a core service growing more than this fails
+URL_REGEX_WARN_MS = 1.0    # advisory warning above 1ms on ~800-char non-match
+URL_REGEX_MAX_MS = 5.0     # hard failure above 5ms on ~800-char non-match
+URL_REGEX_PROBES = (
+    ("long_path", "https://example.com/" + "a" * 780),
+    ("many_dots", "https://" + "sub." * 195 + "example.org/p"),
+    ("long_query", "https://example.com/search?" + "param=value&" * 64 + "z=1"),
+    ("long_host", "https://r" + "1" * 780 + "x.example.org/p"),
+)
+
+
+def check_url_regex_perf(pattern, max_ms=URL_REGEX_MAX_MS,
+                         warn_ms=URL_REGEX_WARN_MS,
+                         probes=URL_REGEX_PROBES):
+    """Benchmark a compiled URL-REGEX against non-matching ~800-char URLs.
+    Returns (err_msg_or_None, worst_ms, worst_probe_name).
+
+    If a probe exceeds `min(max_ms, warn_ms)`, it is re-run twice more and
+    the minimum elapsed time is kept to filter out transient scheduler jitter
+    before emitting either a hard failure or an advisory warning."""
+    rx = re.compile(pattern)
+    retry_ms = min(max_ms, warn_ms)
+    worst_ms = 0.0
+    worst_probe = ""
+    for name, url in probes:
+        t0 = time.perf_counter()
+        rx.search(url)
+        dt = (time.perf_counter() - t0) * 1000.0
+        if dt > retry_ms:
+            best = dt
+            for _ in range(2):
+                t0 = time.perf_counter()
+                rx.search(url)
+                best = min(best, (time.perf_counter() - t0) * 1000.0)
+            dt = best
+        if dt > worst_ms:
+            worst_ms = dt
+            worst_probe = name
+    if worst_ms > max_ms:
+        return (
+            f"slow regex ({worst_ms:.2f}ms > {max_ms:.1f}ms on {worst_probe})",
+            worst_ms,
+            worst_probe,
+        )
+    return None, worst_ms, worst_probe
 
 # One-time exemption for the intentional SukkaW removal (2026-12-03,
 # accepted loss of 10,214 rules): the four services whose rules were
@@ -724,7 +769,32 @@ def check_platform_integrity(new_dir):
     bad_stash_yaml = []
     bad_singbox = []
     bad_egern = []
+    bad_url_regex = []
+    url_regex_warnings = {}
+    url_regex_perf_cache = {}
     dead_index_links = []
+
+    def _check_url_regex_entry(location, svc_name, pat):
+        err = gen.check_url_regex(pat)
+        if err:
+            bad_url_regex.append((location, f"{err}: {pat}"))
+            return
+        if pat not in url_regex_perf_cache:
+            url_regex_perf_cache[pat] = check_url_regex_perf(pat)
+        perf_err, worst_ms, worst_probe = url_regex_perf_cache[pat]
+        if perf_err:
+            bad_url_regex.append((location, f"{perf_err}: {pat}"))
+            return
+        reasons = []
+        if worst_ms > URL_REGEX_WARN_MS:
+            reasons.append(f"{worst_ms:.2f}ms on {worst_probe}")
+        if gen.has_overlapping_host_quantifier(pat):
+            reasons.append("overlapping host quantifier")
+        if reasons:
+            entry = url_regex_warnings.setdefault(
+                pat, {"svcs": set(), "reasons": set()})
+            entry["svcs"].add(svc_name)
+            entry["reasons"].update(reasons)
 
     for svc in services:
         # 0. Reject empty `.list` files on all .list platforms
@@ -871,7 +941,7 @@ def check_platform_integrity(new_dir):
             except Exception as exc:  # noqa: BLE001
                 bad_singbox.append((svc, f"invalid json: {exc}"))
 
-        # 7. Egern YAML quoting, non-empty sets & no_resolve
+        # 7. Egern YAML quoting, non-empty sets, no_resolve & url_regex_set
         eg_path = os.path.join(new_dir, "Egern", svc, f"{svc}.yaml")
         if os.path.isfile(eg_path):
             e_lines = open(eg_path, encoding="utf-8",
@@ -889,10 +959,36 @@ def check_platform_integrity(new_dir):
                     cur_set = ln[:-1]
                 elif ln.startswith("  - "):
                     eg_items += 1
-                    if cur_set != "asn_set" and _check_yaml_scalar_hazard(ln[4:]):
+                    raw_item = ln[4:]
+                    if cur_set != "asn_set" and _check_yaml_scalar_hazard(raw_item):
                         bad_egern.append((svc, f"yaml hazard: {ln}"))
+                    if cur_set == "url_regex_set":
+                        pat = gen._unquote_yaml_item(raw_item)
+                        _check_url_regex_entry(f"Egern/{svc}", svc, pat)
             if eg_items == 0:
                 empty_shell_files.append(f"Egern/{svc}/{svc}.yaml")
+
+        # 7a. Raw URL-REGEX syntax, unanchored-greedy-prefix & latency gate
+        # on .list platforms (read directly so rejected rules cannot be
+        # masked by parse_file dropping them in make_rule).
+        for plat in ("Shadowrocket", "Surge", "Loon", "QuantumultX"):
+            lp = os.path.join(new_dir, plat, svc, f"{svc}.list")
+            if not os.path.isfile(lp):
+                continue
+            with open(lp, encoding="utf-8", errors="replace") as fh:
+                for raw in fh:
+                    ln = raw.strip()
+                    if not ln.startswith("URL-REGEX,"):
+                        continue
+                    if plat == "QuantumultX":
+                        parts = [p.strip() for p in ln.split(",")]
+                        if len(parts) >= 3 and gen._POLICY_RE.match(parts[-1]):
+                            pat = ",".join(parts[1:-1])
+                        else:
+                            pat = ",".join(parts[1:])
+                    else:
+                        pat = ln[len("URL-REGEX,"):]
+                    _check_url_regex_entry(f"{plat}/{svc}", svc, pat)
 
     # 7b. Verify every Raw link in Rules/index-*.md points to an emitted file
     raw_link_re = re.compile(re.escape(gen.RAW_BASE) + r"([^\s)]+)")
@@ -922,9 +1018,9 @@ def check_platform_integrity(new_dir):
             failures.append(
                 f"ChinaMaxNoIP still contains {ip_cnt} IP/ASN rules")
 
-    # 8b. Anti-pollution invariants on AI and China family
+    # 8b. Anti-pollution / performance invariants on AI, China family, and Download
     for guarded_svc in ("AI", "China", "ChinaMax", "ChinaMaxNoIP",
-                        "ChinaNoMedia", "ChinaMaxNoMedia"):
+                        "ChinaNoMedia", "ChinaMaxNoMedia", "Download"):
         g_out = read_output_rules(new_dir, guarded_svc)
         if not g_out:
             continue
@@ -993,11 +1089,20 @@ def check_platform_integrity(new_dir):
         ("Stash YAML issues", bad_stash_yaml),
         ("SingBox JSON issues", bad_singbox),
         ("Egern YAML issues", bad_egern),
+        ("URL-REGEX issues", bad_url_regex),
     ]
     for label, bucket in checks:
         if bucket:
             failures.append(f"{label}: {len(bucket)} (e.g. {bucket[0]})")
         report.append(f"  {label}: {len(bucket)}")
+    if url_regex_warnings:
+        report.append(
+            f"  URL-REGEX warnings (advisory): {len(url_regex_warnings)}")
+        for pat in sorted(url_regex_warnings):
+            entry = url_regex_warnings[pat]
+            svcs = ", ".join(sorted(entry["svcs"]))
+            reasons = "; ".join(sorted(entry["reasons"]))
+            report.append(f"    - [{svcs}] ({reasons}) {pat}")
     return failures, report
 
 

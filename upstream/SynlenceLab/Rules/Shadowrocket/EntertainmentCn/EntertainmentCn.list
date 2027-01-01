@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国娱乐类域名
-# UPDATED: 2026-12-31
-# UPSTREAM: 2026-12-31
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # DOMAIN: 12
 # DOMAIN-SUFFIX: 891
 # URL-REGEX: 1
@@ -913,4 +913,4 @@ DOMAIN-SUFFIX,zongheng.com
 DOMAIN-SUFFIX,zt-g.com
 DOMAIN-SUFFIX,ztgame.com
 DOMAIN-SUFFIX,zx.com
-URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$)
+URL-REGEX,^https?://[^/:]+-mihayo\.akamaized\.net(?::\d+)?(?:/|$)

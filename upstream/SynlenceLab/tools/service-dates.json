@@ -420,9 +420,9 @@
   "upstream": "2026-12-31"
  },
  "Amazon": {
-  "rules_hash": "a2be69098920e64e",
-  "updated": "2026-12-02",
-  "upstream": "2026-10-27"
+  "rules_hash": "b0d7264274d6c951",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "AmazonIP": {
   "rules_hash": "e60582677c7bf090",
@@ -785,14 +785,14 @@
   "upstream": "2022-09-11"
  },
  "Aws": {
-  "rules_hash": "f3f3d902aedcac44",
-  "updated": "2026-12-01",
-  "upstream": "2026-08-19"
+  "rules_hash": "8a8758e52c85013b",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "AwsCn": {
-  "rules_hash": "6bd5e09777a483df",
-  "updated": "2026-12-01",
-  "upstream": "2026-05-19"
+  "rules_hash": "fed5028828ff014c",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "Azure": {
   "rules_hash": "36c0586adb9dc573",
@@ -1520,7 +1520,7 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "933c59aa3ed6deef",
+  "rules_hash": "457b31b881d61cdd",
   "updated": "2027-01-01",
   "upstream": "2027-01-01"
  },
@@ -1545,17 +1545,17 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "cc93720793c173af",
+  "rules_hash": "9813b17d42a1752c",
   "updated": "2027-01-01",
   "upstream": "2027-01-01"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "fad2448725604e6a",
+  "rules_hash": "40c161b19ec511e4",
   "updated": "2027-01-01",
   "upstream": "2027-01-01"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "9f87314aa37a064d",
+  "rules_hash": "cd3da46767737af7",
   "updated": "2027-01-01",
   "upstream": "2027-01-01"
  },
@@ -1575,7 +1575,7 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "27e740c825d05029",
+  "rules_hash": "55148d5690ee2dac",
   "updated": "2027-01-01",
   "upstream": "2027-01-01"
  },
@@ -1850,9 +1850,9 @@
   "upstream": "2026-10-27"
  },
  "Companies": {
-  "rules_hash": "2bc3b9265ace5367",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "feb86a100455da59",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "Comssone": {
   "rules_hash": "30c3ea0695c1fc4c",
@@ -1870,9 +1870,9 @@
   "upstream": "2026-06-17"
  },
  "Container": {
-  "rules_hash": "19d5c71b3ee823fb",
-  "updated": "2026-12-30",
-  "upstream": "2026-12-30"
+  "rules_hash": "744655d78aa0087d",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "Contentful": {
   "rules_hash": "c1c83d87240d989f",
@@ -2120,9 +2120,9 @@
   "upstream": "2020-07-29"
  },
  "Dev": {
-  "rules_hash": "3d77250b1159026f",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "2a509dc84b38c5b2",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "DevCn": {
   "rules_hash": "b2118c666d12810f",
@@ -2340,9 +2340,9 @@
   "upstream": "2021-01-30"
  },
  "Download": {
-  "rules_hash": "cff22feaa7993393",
-  "updated": "2026-12-02",
-  "upstream": "2026-10-27"
+  "rules_hash": "d230b2ce25872c17",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "Dribbble": {
   "rules_hash": "0a8401629953515e",
@@ -2595,14 +2595,14 @@
   "upstream": "2026-12-31"
  },
  "Entertainment": {
-  "rules_hash": "70cac58d107e0c80",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "7b68f12905ca06e7",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "EntertainmentCn": {
-  "rules_hash": "f764e9934c5923c7",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "4e271527a12c6633",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "EntertainmentRu": {
   "rules_hash": "97a1f7e7f4558bdf",
@@ -3085,9 +3085,9 @@
   "upstream": "2026-02-08"
  },
  "Game": {
-  "rules_hash": "79415726da5c9fe0",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "446f1710faebbd58",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "GameAcceleratorCn": {
   "rules_hash": "af4b5a9eb0825b91",
@@ -3115,9 +3115,9 @@
   "upstream": "2026-12-31"
  },
  "GamesCn": {
-  "rules_hash": "8ff4db93548c2ef1",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "bca48ecbb97be1e8",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "Gamesplanet": {
   "rules_hash": "f8a9715069b9622e",
@@ -3180,14 +3180,14 @@
   "upstream": "2026-07-14"
  },
  "Geolocation": {
-  "rules_hash": "cedfad8b3cba31db",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "b3063c2ec4ef2b38",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "GeolocationCn": {
-  "rules_hash": "5194fc9525affa33",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "1fb371c8256976f5",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "Gettyimages": {
   "rules_hash": "00c658f8c44a8e2d",
@@ -4430,9 +4430,9 @@
   "upstream": "2026-10-19"
  },
  "Kinopub": {
-  "rules_hash": "2ee76866048b4c74",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-22"
+  "rules_hash": "9fe4adb13de1e133",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "Kodi": {
   "rules_hash": "a2713da364e58b68",
@@ -5150,14 +5150,14 @@
   "upstream": "2026-12-01"
  },
  "Mihoyo": {
-  "rules_hash": "24ab13ca97381f9f",
-  "updated": "2026-12-02",
-  "upstream": "2026-10-10"
+  "rules_hash": "d91a9e6d0fed52ab",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "MihoyoCn": {
-  "rules_hash": "3bb5755e9ee73b85",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-26"
+  "rules_hash": "30f96e6155f9bc2b",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "Mikrotik": {
   "rules_hash": "b1dca3bdb9fedbae",
@@ -5525,9 +5525,9 @@
   "upstream": "2026-07-14"
  },
  "Netflix": {
-  "rules_hash": "5e8c38c5f656c790",
-  "updated": "2026-12-02",
-  "upstream": "2026-11-21"
+  "rules_hash": "54db910fe9a7c8e4",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "Netflixip": {
   "rules_hash": "9d8d708dcbedf709",
@@ -5745,9 +5745,9 @@
   "upstream": "2023-04-07"
  },
  "NumberVerificationCn": {
-  "rules_hash": "408d708b39c28f30",
-  "updated": "2026-12-01",
-  "upstream": "2025-12-06"
+  "rules_hash": "84a76601d4371dde",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "Nurofen": {
   "rules_hash": "534d5b5f1123dac2",
@@ -6245,9 +6245,9 @@
   "upstream": "2020-07-29"
  },
  "Porn": {
-  "rules_hash": "2ec9c845233233d2",
-  "updated": "2026-12-31",
-  "upstream": "2026-12-31"
+  "rules_hash": "69f94b5d32685fb4",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "Pornhub": {
   "rules_hash": "325ac8e0fd19531b",
@@ -9170,9 +9170,9 @@
   "upstream": "2026-12-31"
  },
  "iQIYI": {
-  "rules_hash": "053111dea1ad29f1",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-21"
+  "rules_hash": "f7db097196263ea5",
+  "updated": "2027-01-01",
+  "upstream": "2027-01-01"
  },
  "iQIYIIntl": {
   "rules_hash": "65c46f4f7bf97b8e",

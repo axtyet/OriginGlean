@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-31
-# UPSTREAM: 2026-12-31
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # DOMAIN: 231
 # DOMAIN-SUFFIX: 1909
 # URL-REGEX: 10
@@ -2154,10 +2154,10 @@ domain_suffix_set:
   - zyngapoker.com
 url_regex_set:
   - "^https?://[0-9]+vod-adaptive\\.akamaized\\.net(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]*(^|\\.)apiproxy-device-prod-nlb-[^/:]+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]*(^|\\.)apiproxy-website-nlb-prod-[^/:]+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]*(^|\\.)dualstack\\.apiproxy-[^/:]+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]*(^|\\.)dualstack\\.ichnaea-web-[^/:]+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
   - "^https?://cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com(?::\\d+)?(?:/|$)"
   - "^https?://epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com(?::\\d+)?(?:/|$)"
   - "^https?://epicgames-download\\d\\.akamaized\\.net(?::\\d+)?(?:/|$)"

@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-31
-# UPSTREAM: 2026-12-31
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # DOMAIN: 14
 # DOMAIN-SUFFIX: 8315
 # URL-REGEX: 3
@@ -8342,6 +8342,6 @@ domain_suffix_set:
   - zzzcaculator.top
   - zzzmap.com
 url_regex_set:
-  - "^https?://.+-mihayo\\.akamaized\\.net(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*.+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*.+\\.awsdns-cn-[0-9][a-e0-9]\\.cn(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]+-mihayo\\.akamaized\\.net(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]+\\.awsdns-cn-[0-9][a-e0-9]\\.cn(?::\\d+)?(?:/|$)"

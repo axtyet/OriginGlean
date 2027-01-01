@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Mihoyo 相关域名规则
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-10-10
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # DOMAIN-SUFFIX: 26
 # URL-REGEX: 1
 # TOTAL: 27
@@ -37,4 +37,4 @@ domain_suffix_set:
   - yuanshen.com
   - zenlesszonezero.com
 url_regex_set:
-  - "^https?://.+-mihayo\\.akamaized\\.net(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]+-mihayo\\.akamaized\\.net(?::\\d+)?(?:/|$)"

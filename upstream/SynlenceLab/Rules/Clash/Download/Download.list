@@ -2,15 +2,16 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 下载
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-10-27
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 2
+# DOMAIN-SUFFIX: 3
 # PROCESS-NAME: 30
-# TOTAL: 37
-# SOURCES: acl4ssr, fork, lmfirefly
+# TOTAL: 38
+# SOURCES: acl4ssr, fork, handmade, lmfirefly
 
 DOMAIN-SUFFIX,qbittorrent.org
+DOMAIN-SUFFIX,sandai.net
 DOMAIN-SUFFIX,smtp
 DOMAIN-KEYWORD,aria2
 DOMAIN-KEYWORD,thunder

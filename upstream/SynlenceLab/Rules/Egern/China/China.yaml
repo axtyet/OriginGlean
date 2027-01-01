@@ -108522,9 +108522,9 @@ ip_cidr6_set:
   - "2a0b:b582::/48"
   - "2a0b:b583::/48"
 url_regex_set:
-  - "^https?://.+-mihayo\\.akamaized\\.net(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*.+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)(?::\\d+)?(?:/|$)"
-  - "^https?://[^/:]*.+\\.awsdns-cn-[0-9][a-e0-9]\\.cn(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]+-mihayo\\.akamaized\\.net(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]+\\.awsdns-cn-[0-9][a-e0-9]\\.cn(?::\\d+)?(?:/|$)"
 user_agent_set:
   - "%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%95%86%E9%93%B6%E8%A1%8C*"
   - "%E4%BA%AC%E4%B8%9C%E5%88%B0%E5%AE%B6*"

@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 容器与云原生
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # DOMAIN-SUFFIX: 10
 # URL-REGEX: 1
 # TOTAL: 11
@@ -21,4 +21,4 @@ domain_suffix_set:
   - registry.gitlab.com
   - registry.k8s.io
 url_regex_set:
-  - "^https?://[^/:]*.+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"
+  - "^https?://[^/:]+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com(?::\\d+)?(?:/|$)"

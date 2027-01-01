@@ -1,2 +1,3 @@
 +.qbittorrent.org
++.sandai.net
 +.smtp

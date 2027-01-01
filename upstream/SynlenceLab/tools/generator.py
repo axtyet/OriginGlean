@@ -822,10 +822,24 @@ CHINA_DENY_KEYWORDS = frozenset({
     "beplay",
 })
 
+# Anti-pollution / performance guard for Download (issue #2):
+# strips the 6 legacy ACL4SSR Clash/Ruleset/Download.list URL-REGEX rules
+# (O(n^2) unanchored greedy prefixes, unescaped `.`/`?`, SMTP keywords,
+# and Baidu Maps domains). `assets\d+\.xboxlive\.(com|cn)` from the base
+# fork is kept; `sandai.net` is preserved via source/Download.list.
+DOWNLOAD_DENY_URL_REGEX = frozenset({
+    r"(.+.)?(torrent|announce.php?passkey=|tracker|BitTorrent|bt_key|ed2k|find_node|get_peers|info_hash|magnet:|peer_id=|xunlei)(..+)?",
+    r"(.+.|^)(360|so|qihoo|360safe|qhimg|360totalsecurity|yunpan).(cn|com)",
+    r"(.+\.|^)(360|so)\.(cn|com)",
+    r"(.?)(xunlei|sandai|Thunder|XLLiveUD)(.)",
+    r"(Subject|HELO|SMTP)",
+    r"(api|ps|sv|offnavi|newvector|ulog.imap|newloc)(.map|).(baidu|n.shifen).com",
+})
+
 
 def is_service_rule_denied(service, rule):
     """Return True if `rule` violates a service's anti-pollution guard
-    (enforced on AI and on the China family)."""
+    (enforced on AI, the China family, and Download)."""
     if not service:
         return False
     svc_lower = service.lower()
@@ -843,6 +857,10 @@ def is_service_rule_denied(service, rule):
         if rule.rtype == "DOMAIN-SUFFIX" and rule.value in CHINA_DENY_SUFFIXES:
             return True
         if rule.rtype == "DOMAIN-KEYWORD" and rule.value in CHINA_DENY_KEYWORDS:
+            return True
+        return False
+    if svc_lower == "download":
+        if rule.rtype == "URL-REGEX" and rule.value in DOWNLOAD_DENY_URL_REGEX:
             return True
         return False
     return False
@@ -1064,6 +1082,208 @@ def _strip_inline_comment(value):
     return re.sub(r"\s+#.*$", "", value).strip()
 
 
+# Unanchored greedy wildcard prefixes (e.g. `(.+.)?`, `(.+.|^)`, `(.+\.|^)`)
+# force O(n^2) backtracking on non-matching URLs in NFA engines like Surge iOS.
+_UNANCHORED_GREEDY_PREFIX_RE = re.compile(r"^(?:\((?:\?:)?)*\.(?:\+|\*)")
+# Anchored host quantifiers that overlap (e.g. `[^/:]*.+` or `[^/:]*(\w+)`)
+# also backtrack quadratically on long hostnames; surfaced as advisory warnings.
+_OVERLAPPING_HOST_RE = re.compile(
+    r"\[\^/:\]\*(?:\.\+|\.\*|\((?:\?:)?(?:\\w|\.)\+\))"
+)
+
+
+def check_url_regex(pattern):
+    """Validate a URL-REGEX pattern for compilation errors and unanchored
+    greedy wildcard prefixes (issue #2). Returns an error string or None."""
+    try:
+        re.compile(pattern)
+    except re.error as exc:
+        return f"invalid regex: {exc}"
+    if _UNANCHORED_GREEDY_PREFIX_RE.search(pattern):
+        return "unanchored greedy wildcard prefix"
+    return None
+
+
+def has_overlapping_host_quantifier(pattern):
+    """Return True if an anchored URL-REGEX has overlapping host quantifiers
+    (e.g. `[^/:]*.+` or `[^/:]*(\\w+)`) that may backtrack on long hosts."""
+    return bool(_OVERLAPPING_HOST_RE.search(pattern))
+
+
+_RULEGEN_URL_PREFIX = "^https?://"
+_RULEGEN_URL_SUFFIX = r"(?::\d+)?(?:/|$)"
+_LEAD_HOST_CLASS_RE = re.compile(
+    r"^(?:\((?:\?:)?\[\^/:\][+*]\)|\[\^/:\][+*])"
+)
+_TRAIL_HOST_CLASS_RE = re.compile(
+    r"(?:\((?:\?:)?\[\^/:\][+*]\)|\[\^/:\][+*])$"
+)
+_LEAD_OVERLAP_RE = re.compile(
+    r"^(?:\((?:\?:)?(?P<atom_g>\\w|\[[^\]]+\])[+*]\)"
+    r"|(?P<atom_b>\\w|\[[^\]]+\])[+*])"
+)
+
+
+def _replace_bare_dots_for_host(body):
+    """Replace unescaped bare `.` outside `[...]` character classes with
+    `[^/:]` so host regexes cannot match across `/` or `:` into URL paths."""
+    out = []
+    in_class = False
+    escaped = False
+    class_pos = 0
+    for ch in body:
+        if escaped:
+            out.append(ch)
+            escaped = False
+            if in_class:
+                class_pos += 1
+            continue
+        if ch == "\\":
+            out.append(ch)
+            escaped = True
+            if in_class:
+                class_pos += 1
+            continue
+        if in_class:
+            out.append(ch)
+            if ch == "]" and not (
+                class_pos == 0 or (class_pos == 1 and out[-2] == "^")
+            ):
+                in_class = False
+            else:
+                class_pos += 1
+            continue
+        if ch == "[":
+            in_class = True
+            class_pos = 0
+            out.append(ch)
+        elif ch == ".":
+            out.append("[^/:]")
+        else:
+            out.append(ch)
+    return "".join(out)
+
+
+def _charset_dot_dash_flags(atom):
+    """Return (has_dot, has_dash) for a leading `\\w` or `[...]` atom.
+    Negated classes return (True, True) conservatively. Handles ranges
+    like `[a-z]` without mistaking the range operator `-` for a literal."""
+    if atom == r"\w":
+        return False, False
+    inner = atom[1:-1]
+    if inner.startswith("^"):
+        return True, True
+    has_dot = False
+    has_dash = False
+    i = 0
+    n = len(inner)
+    while i < n:
+        if inner[i] == "\\" and i + 1 < n:
+            ch = inner[i + 1]
+            i += 2
+            if ch == ".":
+                has_dot = True
+            elif ch == "-":
+                has_dash = True
+            elif ch in ("d", "D", "s", "S", "w", "W"):
+                if ch.isupper():
+                    return True, True
+                continue
+            continue
+        ch = inner[i]
+        if i + 2 < n and inner[i + 1] == "-":
+            end_ch = inner[i + 2]
+            if end_ch == "\\" and i + 3 < n:
+                end_ch = inner[i + 3]
+                i += 4
+            else:
+                i += 3
+            lo, hi = ord(ch), ord(end_ch)
+            if lo <= ord(".") <= hi:
+                has_dot = True
+            if lo <= ord("-") <= hi:
+                has_dash = True
+            continue
+        if ch == ".":
+            has_dot = True
+        elif ch == "-":
+            has_dash = True
+        i += 1
+    return has_dot, has_dash
+
+
+def _has_unescaped_end_anchor(pattern):
+    """Return True if `pattern` ends with an unescaped `$`."""
+    if not pattern.endswith("$"):
+        return False
+    bs = 0
+    idx = len(pattern) - 2
+    while idx >= 0 and pattern[idx] == "\\":
+        bs += 1
+        idx -= 1
+    return (bs % 2) == 0
+
+
+def domain_regex_to_url_regex(pattern, start_anchored=None, end_anchored=None):
+    """Wrap a domain regex as an anchored HTTP(S) URL-REGEX without
+    introducing overlapping leading/trailing `[^/:]*` quantifiers."""
+    body = pattern.strip()
+    if start_anchored is None:
+        start_anchored = body.startswith("^")
+        if start_anchored:
+            body = body[1:]
+    if end_anchored is None:
+        end_anchored = _has_unescaped_end_anchor(body)
+        if end_anchored:
+            body = body[:-1]
+    body = _replace_bare_dots_for_host(body)
+
+    if start_anchored or _LEAD_HOST_CLASS_RE.match(body):
+        prefix = _RULEGEN_URL_PREFIX
+    else:
+        m = _LEAD_OVERLAP_RE.match(body)
+        if m:
+            atom = m.group("atom_g") or m.group("atom_b")
+            has_dot, has_dash = _charset_dot_dash_flags(atom)
+            if not has_dot and not has_dash:
+                prefix = "^https?://(?:[^/:]*[.-])?"
+            elif has_dash and not has_dot:
+                prefix = r"^https?://(?:[^/:]*\.)?"
+            else:
+                prefix = "^https?://[^/:]*"
+        else:
+            prefix = "^https?://[^/:]*"
+
+    if end_anchored or _TRAIL_HOST_CLASS_RE.search(body):
+        suffix = _RULEGEN_URL_SUFFIX
+    else:
+        suffix = "[^/:]*" + _RULEGEN_URL_SUFFIX
+    return prefix + body + suffix
+
+
+def normalize_domain_url_regex(pattern):
+    """Unwrap rulegen's `domainRegexToURLRegex` output (`^https?://...`
+    ending with `(?::\\d+)?(?:/|$)`) and re-wrap via
+    `domain_regex_to_url_regex` to fix overlapping quantifiers and bare `.`.
+    Non-matching URL-REGEX patterns are returned unchanged."""
+    if not (pattern.startswith(_RULEGEN_URL_PREFIX)
+            and pattern.endswith(_RULEGEN_URL_SUFFIX)):
+        return pattern
+    inner = pattern[len(_RULEGEN_URL_PREFIX):-len(_RULEGEN_URL_SUFFIX)]
+    if inner.startswith("[^/:]*"):
+        start_anchored = False
+        inner = inner[len("[^/:]*"):]
+    else:
+        start_anchored = True
+    if inner.endswith("[^/:]*"):
+        end_anchored = False
+        inner = inner[:-len("[^/:]*")]
+    else:
+        end_anchored = True
+    return domain_regex_to_url_regex(
+        inner, start_anchored=start_anchored, end_anchored=end_anchored)
+
+
 def make_rule(rtype, value):
     """Build a Rule, normalising the value. Returns None if invalid."""
     if value is None:
@@ -1120,7 +1340,13 @@ def make_rule(rtype, value):
     if rtype in ("USER-AGENT", "PROCESS-NAME"):
         return Rule(rtype, value)
     if rtype == "URL-REGEX":
-        # Regex patterns are case-sensitive; keep them verbatim.
+        # Regex patterns are case-sensitive; keep them verbatim, except
+        # normalize rulegen-wrapped domain regexes to eliminate overlapping
+        # `[^/:]*` quantifiers and bare `.`, and drop uncompilable or
+        # unanchored greedy-prefix patterns (issue #2).
+        value = normalize_domain_url_regex(value)
+        if check_url_regex(value) is not None:
+            return None
         return Rule("URL-REGEX", value)
     return None
 
@@ -1307,6 +1533,8 @@ def parse_list_text(text, source, stats):
                 rules.add(rule)
             else:
                 stats["skipped"] += 1
+                if rtype == "URL-REGEX":
+                    stats["skipped_regex"] += 1
             continue
         # DOMAIN-REGEX and anything else is not expressible in the
         # canonical model; skip it rather than mistranslating it.
@@ -1346,15 +1574,12 @@ def parse_qx_text(text, source, stats):
             value = ",".join(parts[1:-1])
         else:
             value = ",".join(parts[1:])
-        if rtype == "URL-REGEX":
-            # Pre-validate the pattern: an invalid regex is dropped
-            # instead of being emitted verbatim into every platform.
-            try:
-                re.compile(value)
-            except re.error:
-                stats["skipped"] += 1
-                stats["skipped_regex"] += 1
-                continue
+        if rtype == "URL-REGEX" and check_url_regex(value) is not None:
+            # Drop invalid or backtracking-prone patterns instead of
+            # emitting them verbatim into every platform.
+            stats["skipped"] += 1
+            stats["skipped_regex"] += 1
+            continue
         rule = make_rule(rtype, value)
         if rule:
             rules.add(rule)
@@ -1406,6 +1631,8 @@ def parse_clash_yaml_text(text, source, stats):
                 rules.add(rule)
             else:
                 stats["skipped"] += 1
+                if rtype == "URL-REGEX":
+                    stats["skipped_regex"] += 1
         else:
             # Domain behaviour: 'example.com' -> DOMAIN,
             # '+.example.com' / '.example.com' -> DOMAIN-SUFFIX,
@@ -1562,6 +1789,8 @@ def parse_domainset_text(text, source, stats):
                     rules.add(rule)
                 else:
                     stats["skipped"] += 1
+                    if rtype == "URL-REGEX":
+                        stats["skipped_regex"] += 1
             elif rtype in ("URL-REGEX", "DOMAIN-REGEX"):
                 stats["skipped_regex"] += 1
             else:
