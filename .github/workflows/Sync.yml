@@ -1,4 +1,4 @@
-name: Fork & Edit lists
+name: Sync upstream mirrors
 on:
   workflow_dispatch:
   schedule:
@@ -8,6 +8,10 @@ permissions:
   actions: write
 jobs:
   sync:
+    concurrency:
+      group: sync-clone
+      cancel-in-progress: false
+    timeout-minutes: 50
     runs-on: ubuntu-latest
     env:
       TZ: 'Asia/Shanghai'
