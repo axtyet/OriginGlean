@@ -6,8 +6,8 @@
 ! Description: Lite version of the AdRules AdBlock List, optimized for mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! Upstream Sources: https://github.com/Cats-Team/AdRules/blob/script/Source.md
-! Version: 2026-12-31 21:46:08(GMT+8)
-! Total count: 40931
+! Version: 2027-01-01 07:01:42(GMT+8)
+! Total count: 40943
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -2663,6 +2663,7 @@ $websocket,domain=wap.yushuwu.cloud
 /scripts^$subdocument,domain=auto.cz|autorevue.cz|maminka.cz|reflex.cz|blesk.cz|dama.cz|e15.cz|mojezdravi.cz|zeny.cz|zive.cz
 /scrollgg_index.js
 /sda/*$domain=chineseinla.com
+/sdk/ad/request$domain=oflgrjnqr.cc
 /sdk/v1/dd.interstitial.$script,domain=xhamster.com|xhamster1.desi|xhamster2.com|xhamster3.com|xhamster19.com|xhaccess.com|xhopen.com|xhbig.com|xhvid.com|xhtotal.com|xhofficial.com|xhspot.com|megaxh.com|xhwebsite.com
 /sdk/v1/dd.master.spot.$script,domain=xhamster.com|xhamster1.desi|xhamster2.com|xhamster3.com|xhamster19.com|xhaccess.com|xhopen.com|xhbig.com|xhvid.com|xhtotal.com|xhofficial.com|xhspot.com|megaxh.com|xhwebsite.com
 /secretmine_out.js
@@ -22096,7 +22097,6 @@ zzzyk.com###Tinfo
 ||architectureagreeablecrouch.com^
 ||archswimming.com^
 ||arclet.net^
-||arctoidvolumed.com^
 ||areekwiney.com^
 ||aretteauxil.qpon^
 ||areyoutherenow.com^
@@ -24632,6 +24632,7 @@ zzzyk.com###Tinfo
 ||cosecant36.com^
 ||cosiskkm.com^
 ||cosmicsculptor.com^
+||cosmosdawn.org^
 ||cosmosjackson.com^
 ||cosmosmountain.com^
 ||cosmosstorm.mobi^
@@ -25813,6 +25814,7 @@ zzzyk.com###Tinfo
 ||drstickyfingers.com/Webservices/jsParseLinks.aspx$script,third-party
 ||drstickyfingers.com/visitScript/$script,third-party
 ||drudgery89.com^
+||druggepoller.com^
 ||drvsky.com/js/jolimark.gif
 ||drydrum.com^
 ||ds.ruanwengfa.com^
@@ -26159,7 +26161,6 @@ zzzyk.com###Tinfo
 ||eejwvwoo.xyz^
 ||eekcelebrate.com^
 ||eekknightsoon.com^
-||eelpoutsparked.com^
 ||eepw.com.cn/event/action/rightbd/microchip*.js
 ||eepw.com.cn/pub/js/TopFullScreen.js
 ||eers0cy.com^
@@ -26605,6 +26606,7 @@ zzzyk.com###Tinfo
 ||excidesparers.com^
 ||excitedazalea.com^
 ||excitedcanoe.com^
+||excitedcello.pro^
 ||excitedfarm.com^
 ||excitedloaf.com^
 ||excitedriver.pro^
@@ -26709,6 +26711,7 @@ zzzyk.com###Tinfo
 ||fableport.quest^
 ||fabricforrel.com^
 ||fabster.com/autoplay.mp4^$domain=aupetitparieur.com|meilleurpronostic.fr
+||fabulousbasket.com^
 ||fabulousbooking.com^
 ||fabulousbreeze.com^
 ||fabulousbridge.com^
@@ -27472,6 +27475,7 @@ zzzyk.com###Tinfo
 ||gadzooksrudely.com^$script,domain=deadline.com
 ||gadzooksrudely.com^$script,domain=nemzetisport.hu
 ||gadzooksrudely.com^$script,domain=puckpedia.com
+||gagedtipsily.com^
 ||gaggedtetrode.com^
 ||gaglxx.com/5_
 ||gahfinallytame.com^
@@ -27998,6 +28002,7 @@ zzzyk.com###Tinfo
 ||gratefuldonut.me^
 ||gratefulfinch.com^
 ||gratefulhill.biz^
+||gratefullime.info^
 ||gratefulmeadow.info^
 ||gratefulpencil.com^
 ||gravitygive.com^
@@ -30598,6 +30603,8 @@ zzzyk.com###Tinfo
 ||ked61ojxow.com^
 ||kedbowing.cyou^
 ||keenalto.com^
+||keencocoa.mobi^
+||keencocoa.pro^
 ||keenlamp.com^
 ||keennight.com^
 ||keenporch.org^
@@ -31185,7 +31192,6 @@ zzzyk.com###Tinfo
 ||libraryvalue.com^
 ||licai18.com/henyepweb/
 ||licai18.com/pic/article/*.gif
-||lichtsplaters.com^
 ||lichunxiao.cn^
 ||liebaovip.com^
 ||lien-torrent.com/eticilbup/$image,subdocument,script
@@ -31781,6 +31787,7 @@ zzzyk.com###Tinfo
 ||maggielimper.com^
 ||magicalanswer.com^
 ||magicalblouse.com^
+||magicalbonnet.pro^
 ||magicalcarrot.com^
 ||magicalcocoa.com^
 ||magicalfern.info^
@@ -31922,6 +31929,7 @@ zzzyk.com###Tinfo
 ||maturebelt.com^
 ||maturequart.com^
 ||matwbp.iask.sina.com.cn^
+||mauristzendic.click^
 ||mavrtracktor.com^
 ||maxcruisers.com^
 ||maximpetus.com^
@@ -32282,6 +32290,7 @@ zzzyk.com###Tinfo
 ||modernanise.pro^
 ||moderndish.me^
 ||modernmoth.com^
+||moderntomato.pro^
 ||modestblock.com^
 ||modesthill.info^
 ||modestrabbit.com^
@@ -33019,7 +33028,6 @@ zzzyk.com###Tinfo
 ||nutaku.net^
 ||nutritiousbean.com^
 ||nuucmzuc.com^
-||nuvorel.xyz^
 ||nv0cl4nnq.com^
 ||nvb0nqwjif.com^
 ||nvbrfj.icu^
@@ -34611,6 +34619,7 @@ zzzyk.com###Tinfo
 ||qsptv.net/tpl/newstyle/js/pv.js
 ||qstzar.cn^
 ||qt4wieces3.com^
+||qtcqacxq.cc^
 ||qtd95fj.online^
 ||qtevriko.com^
 ||qtienly.top^
@@ -35259,7 +35268,6 @@ zzzyk.com###Tinfo
 ||rte.fuoo1.top^
 ||rthijnsymshxxi.com^
 ||rtip4abjv3.com^
-||rtisuitly.com^
 ||rtjmln.xyz^
 ||rtmark.net^
 ||rtsdfw44.com^
@@ -35773,7 +35781,6 @@ zzzyk.com###Tinfo
 ||shalakobiarchy.com^
 ||shallowart.com^
 ||shallowblade.com^
-||shameful-farm.com^
 ||shamelesspackage.pro^
 ||shamerain.com^
 ||shampoo54.top^
@@ -36127,6 +36134,7 @@ zzzyk.com###Tinfo
 ||smartmail.cyou^
 ||smartmuchang.com^
 ||smartnextusa.com^
+||smartrecoedge.com^
 ||smashing64.com^
 ||smashquartz.com^
 ||smashshoe.com^
@@ -36736,6 +36744,7 @@ zzzyk.com###Tinfo
 ||strongcork.com^
 ||strongercity.com^
 ||stronglark.com^
+||strongpapaya.org^
 ||strongpasta.com^
 ||studycooking.com^
 ||studyingiodineproposal.com^
@@ -36762,6 +36771,7 @@ zzzyk.com###Tinfo
 ||subjectivepoint.com^
 ||subletyoke.com^
 ||sublimequartz.com^
+||subpartproudly.com^
 ||subseaagent.com^
 ||subseacare.com^
 ||subseasecurity.com^
@@ -36922,6 +36932,7 @@ zzzyk.com###Tinfo
 ||synopsis95.com^
 ||synthesizescarecrow.com^
 ||syr66.com.cn^
+||syrinxyank.com^
 ||syseen.com/content/uploadfile/*/hongbao.png
 ||sysin.org/img/promotion-
 ||systemssummit.com^
@@ -40604,6 +40615,7 @@ zzzyk.com###Tinfo
 ||zglmvz.xyz^
 ||zglww.net/jsnew/pfkf.js
 ||zgm1.com^
+||zgqqdllqu.cc^
 ||zgqsc3shr.com^
 ||zgttfnkcztzpjc.com^
 ||zgtwzq.xyz^
