@@ -1,5 +1,6 @@
 """Rewrite script reference links to point at the axtyet/OriginGlean mirror."""
-import os
+import hashlib, os
+from concurrent.futures import ThreadPoolExecutor
 
 # (upstream owner/repo, branch, mirror path under upstream/)
 MAPPINGS = [
@@ -116,7 +117,7 @@ def build_subs():
                 subs.append((f"{cdn}/gh/{repo}/",
                              f"{MIRROR}/{target}/"))
     # longest first so specific paths win
-    subs.sort(key=lambda x: -len(x[0]))
+    subs.sort(key=lambda x: (-len(x[0]), x[0], x[1]))
     return subs
 
 SUBS = build_subs()
@@ -142,29 +143,51 @@ def rewrite_text(text):
                 text = text.replace(a, b)
     return text
 
+_MARKERS_B = tuple(m.encode() for m in _MARKERS)
+
+def rules_hash():
+    """Stable fingerprint of the rewrite rules; changes when mappings do."""
+    return hashlib.sha256(repr(SUBS).encode()).hexdigest()[:16]
+
+def rewrite_file(path):
+    """Rewrite one file in place; return True if it changed."""
+    if os.path.islink(path) or not os.path.isfile(path):
+        return False
+    try:
+        if os.path.getsize(path) > 20_000_000:
+            return False
+        data = open(path, "rb").read()
+    except OSError:
+        return False
+    # byte-level prefilter before paying for a decode
+    if b"\x00" in data[:8192] or not any(m in data for m in _MARKERS_B):
+        return False
+    try:
+        text = data.decode("utf-8")
+    except UnicodeDecodeError:
+        return False
+    new = rewrite_text(text)
+    if new == text:
+        return False
+    open(path, "w", encoding="utf-8", newline="").write(new)
+    return True
+
+def rewrite_paths(paths, workers=8):
+    """Rewrite only the given files (e.g. files rsync just transferred)."""
+    paths = sorted(set(paths))
+    if not paths:
+        return 0
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        return sum(ex.map(rewrite_file, paths))
+
 def rewrite_tree(root="."):
-    changed = 0
+    """Full-tree rewrite; only needed when the rules themselves changed."""
+    paths = []
     for dirpath, dirs, files in os.walk(root):
         rel = os.path.relpath(dirpath, root)
         if ".git" in dirs:
             dirs.remove(".git")
         if rel == ".github" and "workflows" in dirs:
             dirs.remove("workflows")
-        for fn in files:
-            path = os.path.join(dirpath, fn)
-            if os.path.islink(path):
-                continue
-            try:
-                if os.path.getsize(path) > 20_000_000:
-                    continue
-                data = open(path, "rb").read()
-                if b"\x00" in data[:8192]:
-                    continue
-                text = data.decode("utf-8")
-            except (UnicodeDecodeError, OSError):
-                continue
-            new = rewrite_text(text)
-            if new != text:
-                open(path, "w", encoding="utf-8", newline="").write(new)
-                changed += 1
-    return changed
+        paths += [os.path.join(dirpath, fn) for fn in files]
+    return rewrite_paths(paths)
