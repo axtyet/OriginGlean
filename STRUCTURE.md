@@ -30,6 +30,23 @@ ACL4SSR/
 
 - **订阅形式**：规则文件直链，如 `.../upstream/ACL4SSR/Clash/BanAD.list`
 
+### upstream/BOBOLAOSHIV587
+
+- **用途**：Surge/QX/Loon 分流规则、JS 会员解锁脚本与定时任务（上游 BOBOLAOSHIV587/Rules）
+- **结构**：
+
+```text
+BOBOLAOSHIV587/
+├── Surge/        # Surge 分流规则、模块与脚本
+├── QuantumultX/  # Quantumult X 分流规则、重写与脚本
+├── Loon/         # Loon 插件与脚本
+├── JS/           # App 会员解锁脚本合集
+├── Task/         # 定时任务脚本
+└── Icons/        # 图标资源
+```
+
+- **订阅形式**：按客户端目录取文件直链，如 `.../upstream/BOBOLAOSHIV587/Loon/...`
+
 ### upstream/Cats-Team
 
 - **用途**：中文区广告/追踪/恶意软件/HTTPDNS/PCDN 拦截列表（上游 Cats-Team/AdRules）
