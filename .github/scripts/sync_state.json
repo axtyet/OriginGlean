@@ -6,8 +6,8 @@
    "target": "ACL4SSR"
   },
   "Cats-Team/AdRules@main": {
-   "sha": "d308877339572091dde2b61255dc5259b6086dca",
-   "synced_at": 1798861157,
+   "sha": "c1db0954e2a68bcf1fb78bf9448eb2eb2b4faa15",
+   "synced_at": 1798890230,
    "target": "Cats-Team"
   },
   "FoKit/Scripts@main": {
@@ -31,8 +31,8 @@
    "target": "Maasea"
   },
   "Moli-X/Resources@main": {
-   "sha": "e199e62b2bee1296aea9ab6cc52e0580d856ec9b",
-   "synced_at": 1798843937,
+   "sha": "a8d4a7dc89e2d76a9bd2df523bf820a8f515dbb3",
+   "synced_at": 1798890230,
    "target": "Moli-X"
   },
   "NobyDa/Script@master": {
@@ -51,8 +51,8 @@
    "target": "Repcz"
   },
   "SynlenceLab/SynlenceRule@main": {
-   "sha": "2e93449ff6453f0382f971813d4c7084b925b250",
-   "synced_at": 1798843937,
+   "sha": "9d2ebd81307b639cc17dd06cbc0afa21820a1c45",
+   "synced_at": 1798890230,
    "target": "SynlenceLab"
   },
   "TG-Twilight/AWAvenue-Ads-Rule@main": {

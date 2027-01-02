@@ -6,8 +6,8 @@
 ! Description: Lite version of the AdRules AdBlock List, optimized for mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! Upstream Sources: https://github.com/Cats-Team/AdRules/blob/script/Source.md
-! Version: 2027-01-02 07:07:17(GMT+8)
-! Total count: 40987
+! Version: 2027-01-02 12:29:52(GMT+8)
+! Total count: 40998
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -20012,6 +20012,7 @@ zzzyk.com###Tinfo
 ||4ad9bqnjb.com^
 ||4ae8xsq18s.com^
 ||4asfgyx.com^
+||4bok1v7uyl.com^
 ||4br824ktty.com^
 ||4c0wa2ml2f.com^
 ||4cxup4kp3c.com^
@@ -26769,6 +26770,7 @@ zzzyk.com###Tinfo
 ||falconcave.com^
 ||falcondrizzle.mobi^
 ||falconnight.com^
+||falconocean.mobi^
 ||fallaciousfifth.com^
 ||fallingshoals.com^
 ||faloo.com/ou/site/
@@ -27079,6 +27081,7 @@ zzzyk.com###Tinfo
 ||flash.mycar168.com/data/js/
 ||flashtexting.com^
 ||flaxalder.com^
+||flaxcreek.pro^
 ||flaxstar.mobi^
 ||flaxstar.pro^
 ||fldlxx.icu^
@@ -27832,6 +27835,7 @@ zzzyk.com###Tinfo
 ||gloriouscottage.com^
 ||gloriousdenim.pro^
 ||gloriousfarm.com^
+||gloriousisland.info^
 ||glowingbasket.com^
 ||glowingcrayon.com^
 ||glowinghoney.mobi^
@@ -28508,6 +28512,7 @@ zzzyk.com###Tinfo
 ||hbqabbg.cn^
 ||hbrmickt.com^
 ||hbv.tobeacon.cn^
+||hbx1hkoqfd.com^
 ||hbxhnqj.cn^
 ||hbzhenquan.cn^
 ||hbzjht.com^$3p
@@ -30961,6 +30966,7 @@ zzzyk.com###Tinfo
 ||l3j3glzp6g.com^
 ||l3r6p0d5.com^
 ||l4efwdtg.icu^
+||l4h6qk1xku.com^
 ||l4otxc.com^
 ||l5pv793tm.com^
 ||l6906qxga.com^
@@ -35376,6 +35382,7 @@ zzzyk.com###Tinfo
 ||rxdvrdd7t.com^
 ||rxglmys.icu^
 ||rxi8jcy0aq.com^
+||rxlgipcdhx.com^
 ||rxlidz.ink^
 ||rxyggrq.cn^
 ||rxys.cn^
@@ -38452,6 +38459,7 @@ zzzyk.com###Tinfo
 ||vector26060.com^
 ||vegetation67.com^
 ||vegmiedd.com^
+||vehhceqruj.icu^
 ||vel7.xyz^
 ||veldpj.icu^
 ||velocity30.com^
@@ -38672,6 +38680,7 @@ zzzyk.com###Tinfo
 ||volcano93.top^
 ||volceapplog.com^
 ||volgreal.com^
+||volleyball23.com^
 ||volleyball32.com^
 ||vophiptv.com^
 ||voraciousgrip.com^
@@ -40052,6 +40061,7 @@ zzzyk.com###Tinfo
 ||yaozh.com/Public/js/widget/dbAdDownload.
 ||yaqurc.com^
 ||yarcokme.com^
+||yarrowtrail.com^
 ||yasg114.com^
 ||yatemy.cn^
 ||yawnfulharpa.com^
@@ -40872,6 +40882,7 @@ zzzyk.com###Tinfo
 ||zrkeirapi.com^
 ||zrljzgs.xyz^
 ||zrosq6dsha.com^
+||zrvdweb.com^
 ||zrz0c0sh7e.com^
 ||zs68h9vow.com^
 ||zsdrjjcqutdnja.com^
