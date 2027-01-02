@@ -27,6 +27,7 @@ MAPPINGS = [
     ("TG-Twilight/AWAvenue-Ads-Rule", "main", "TG-Twilight"),
     ("Hey-sayiwanna/Surge-Modules", "main", "Hey-sayiwanna"),
     ("mingforge/ios-rules", "main", "mingforge"),
+    ("BOBOLAOSHIV587/Rules", "main", "BOBOLAOSHIV587"),
     ("xingjiu29/1688", "main", "xingjiu29/1688"),  # 阿里巴巴去广告
     ("xingjiu29/3HK", "main", "xingjiu29/3HK"),  # 3HK去广告
     ("xingjiu29/Atour", "main", "xingjiu29/Atour"),  # 亚朵去广告
@@ -71,7 +72,7 @@ AUTHORS = [
     "Fokit", "KOP-XIAO", "Kelee", "Keywos", "Maasea", "Moli-X",
     "NobyDa", "Peng-YM", "Repcz", "RuCu6", "VirgilClyne",
     "app2smile", "chavyleung",
-    "evilbutcher", "ios_rule_script", "limbopro",
+    "evilbutcher", "ios_rule_script", "limbopro", "BOBOLAOSHIV587",
     "sooyaabo", "wool_scripts", "yqc007", "zqzess", "SynlenceLab", "TG-Twilight", "Hey-sayiwanna", "xingjiu29", "mingforge",
 ]
 
