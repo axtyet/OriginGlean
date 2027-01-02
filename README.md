@@ -1,6 +1,6 @@
 # OriginGlean
 
-Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链接已统一改写指向本仓库镜像。
+Script 收集：上游仓库镜像，自动同步。脚本内引用链接已统一改写指向本仓库镜像。
 
 ## 目录结构
 
@@ -13,7 +13,7 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 
 引用格式：`https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/<作者>/<路径>`
 
-## 同步中的上游（每小时）
+## 同步中的上游
 
 | 镜像目录 | 上游仓库 | 用途 |
 |---|---|---|
@@ -50,4 +50,4 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 ## 说明
 
 - 本仓库为上游内容的镜像收集，版权归各上游作者所有，使用请遵循上游仓库的许可与说明。
-- 同步由 `.github/workflows/Sync_Clone.yml` 每小时执行，逻辑在 `.github/scripts/sync_upstream.py`，链接改写规则在 `.github/scripts/rewrite_refs.py`。
+- 同步由 `.github/workflows/Sync.yml` 执行，逻辑在 `.github/scripts/sync_upstream.py`，链接改写规则在 `.github/scripts/rewrite_refs.py`。
