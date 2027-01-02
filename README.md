@@ -18,6 +18,7 @@ Script 收集：上游仓库镜像，每小时自动同步。脚本内引用链�
 | 镜像目录 | 上游仓库 | 用途 |
 |---|---|---|
 | `upstream/ACL4SSR` | [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) | SSR/Clash 去广告与 GFWList 分流规则 |
+| `upstream/BOBOLAOSHIV587` | [BOBOLAOSHIV587/Rules](https://github.com/BOBOLAOSHIV587/Rules) | Surge/QX/Loon 分流规则、JS 会员解锁脚本与定时任务 |
 | `upstream/Cats-Team` | [Cats-Team/AdRules](https://github.com/Cats-Team/AdRules) | 中文区广告/追踪/恶意软件/HTTPDNS/PCDN 拦截列表 |
 | `upstream/Fokit` | [FoKit/Scripts](https://github.com/FoKit/Scripts) | 代理工具脚本集合 |
 | `upstream/Hey-sayiwanna` | [Hey-sayiwanna/Surge-Modules](https://github.com/Hey-sayiwanna/Surge-Modules) | 四端去广告模块（腾讯视频、微博、京东、淘宝闪购等） |
