@@ -1,0 +1,42 @@
+#!name=Spotify
+#!desc=解锁Premium,音质不能设置为超高.\n登录后再打开脚本,重启app等待脚本生效.
+#!date=2026-12-21
+#!category=🐹 BOBO Premium
+#!author=app2smile[https://github.com/app2smile],Amlabort[https://github.com/Amlabort/MY_clash],devchristian1337[https://github.com/devchristian1337/loon-plugins]
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Icons/AppIcons/Image/App/Spotify.png
+#!openUrl=https://apps.apple.com/app/id324684580
+
+[Argument]
+隐藏播客推荐 = switch,true,false,tag= 隐藏播客推荐,desc=从首页信息流中移除播客和视频剧集推荐（例如“可尝试收听的剧集”及类似板块）。“播客”标签页以及您关注的节目将予以保留。
+
+[Rule]
+AND,((DOMAIN-SUFFIX, spotify.com), (PROTOCOL, QUIC)),REJECT
+DOMAIN,aet.spotify.com,REJECT
+
+[Rewrite]
+# if-none-match返回304状态码
+^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/user-customization-service\/v1\/customize$ header-del if-none-match
+^https:\/\/(spclient\.wg|.*-spclient)\.spotify\.com(:443)?\/pendragon reject-dict
+#屏蔽播放界面的探索内容显示，凭个人喜好开关
+^https:\/\/(spclient\.wg|.*-spclient)\.spotify\.com(:443)?\/watch-feed-entrypoints\/v.\/discovery-from-seed reject-dict
+#屏蔽设置界面会员信息，仅改变显示，可以删去
+^https:\/\/.*-spclient\.spotify\.com(:443)?\/pam-view-service\/ reject-dict
+#屏蔽AI DJ的url
+37i9dQZF1EYkqdzj48dyYq reject-dict
+# 自 9.1.98 版本应用起，配置信息和账户属性均通过这两个端点进行更新；若请求中未包含条件标头（conditional header），服务器会返回 304 状态码，而应用则会保留其现有的（未更新的）缓存。
+^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:remote-config-resolver\/v\d+\/configuration|nebula\/v\d+\/configuration\/attributes)(?:\?[^#]*)?$ header-del if-none-match
+# 播放器核心及首页横幅（涉及 `ads/*`、`ad-logic/*`、`ad-on-app-open` 等接口）和“高级版”推广优惠所使用的广告投放端点：若数据获取失败，应用将跳过该广告时段。
+^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:ads\/|ad-logic\/|[^?#]*\/ad-on-app-open|premium-marketing\/upsellOffer) reject
+
+[Script]
+# > Spotify解锁Premium
+http-request ^https:\/\/(.*-spclient\.spotify\.com(:443)?|spclient\.wg\.spotify\.com)\/gabo-receiver-service script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/JS/Spotify/JS/JS-5/JS/Spotify-GaBo.js, timeout=10, tag=Spotify gabo
+http-response ^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/browsita\/v.\/browse script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/JS/Spotify/JS/JS-5/JS/Spotify-NoSearchAd.js, requires-body=true, binary-body-mode=true, timeout=10, tag=Search noAd
+http-response ^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/casita\/v.\/home\/ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/JS/Spotify/JS/JS-5/JS/Spotify-NoHomeAd.js, requires-body=true, binary-body-mode=true, timeout=10, argument=[{隐藏播客推荐}], tag=Home noAd
+http-response ^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/scrollsita\/v.\/scroll\/spotify script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/JS/Spotify/JS/JS-5/JS/Spotify-NoScrollAd.js, requires-body=true, binary-body-mode=true, timeout=10, tag=Scroll noAd
+
+http-response ^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)(\?.*)?$ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/JS/Spotify/JS/JS-5/JS/Spotify-Proto-Eevee3.js, requires-body=true, binary-body-mode=true, timeout=10, tag=Ev3_SpotifyProto (引导和自定义)
+http-response ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:remote-config-resolver\/v\d+\/configuration|nebula\/v\d+\/configuration\/attributes)(?:\?[^#]*)?$ script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/JS/Spotify/JS/JS-5/JS/Spotify-Proto-Eevee3.js, requires-body=true, binary-body-mode=true, timeout=10, tag=Ev3_SpotifyProto (app 9.1.98+ 配置与属性)
+
+[MITM]
+hostname = spclient.wg.spotify.com, *spclient.spotify.com

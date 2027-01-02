@@ -6,8 +6,8 @@
 ! Description: Lite version of the AdRules AdBlock List, optimized for mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! Upstream Sources: https://github.com/Cats-Team/AdRules/blob/script/Source.md
-! Version: 2027-01-02 12:29:52(GMT+8)
-! Total count: 40998
+! Version: 2027-01-02 20:54:04(GMT+8)
+! Total count: 41016
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -19385,6 +19385,7 @@ zzzyk.com###Tinfo
 ||169v9l59i.com^
 ||16m.cc^$3p
 ||16mzw9gff.com^
+||16semiaoym.com^
 ||16sucai.com/ads/
 ||16sucai.com/images/*0
 ||16xxq8lb4g.com^
@@ -20209,6 +20210,7 @@ zzzyk.com###Tinfo
 ||5588.tv/js/piaofuImg.js
 ||55kp.app/aini.
 ||55nw8b63i.com^
+||55rkctdqnl.com^
 ||55sky.com/js/diecuo/
 ||55zzz.cn^
 ||56ads.com/js/main.js
@@ -22173,6 +22175,7 @@ zzzyk.com###Tinfo
 ||asterdrizzle.org^
 ||astermountain.com^
 ||asterrainstorm.info^
+||asterrainstorm.pro^
 ||asterspace.biz^
 ||asterspace.pro^
 ||astonishingfood.com^
@@ -23107,6 +23110,7 @@ zzzyk.com###Tinfo
 ||boilingcredit.com^
 ||boilingmadsoup.com^
 ||bolasarpen.com^
+||boldbanjo.info^
 ||boldbanjo.pro^
 ||boldbars.com^
 ||boldbird.info^
@@ -23175,6 +23179,7 @@ zzzyk.com###Tinfo
 ||bouncymango.com^
 ||bouncyproperty.com^
 ||bouncyridge.com^
+||bouncywater.com^
 ||boundarybusiness.com^
 ||boundlessargument.com^
 ||boundlessbrake.com^
@@ -24886,6 +24891,7 @@ zzzyk.com###Tinfo
 ||curiousjeans.com^
 ||curiouskayak.com^
 ||curiousmetal.com^
+||curioussphere.pro^
 ||curioussuccess.com^
 ||curl.islandglade.biz^
 ||curlycannon.com^
@@ -25752,6 +25758,7 @@ zzzyk.com###Tinfo
 ||douyucdn.cn/front-publish/live-master/js/room/IconCardAd_
 ||douyucdn.cn/japi/sign/web/getinfo
 ||doveridge.biz^
+||dovespace.info^
 ||doviz.com$csp=script-src-attr 'none'
 ||down.admin5.com/z/
 ||downhot.com/Res/js/arc.js
@@ -26056,6 +26063,7 @@ zzzyk.com###Tinfo
 ||earnbaht.com^
 ||eartabunseely.com^
 ||earthlybuzz.com^
+||earthsnowflake.info^
 ||earthups.com^
 ||earthyfarm.com^
 ||easingraphany.com^
@@ -26793,6 +26801,7 @@ zzzyk.com###Tinfo
 ||fancycolorlist.net^
 ||fancydsp.com^
 ||fancydune.com^
+||fancyhelmet.com^
 ||fancyotter.info^
 ||fancyotter.me^
 ||fancyriver.me^
@@ -29446,6 +29455,7 @@ zzzyk.com###Tinfo
 ||ijgocb.cn^
 ||ijinshan.com/images/gk/game
 ||ijkmafsf.xyz^
+||ik01duhp02.com^
 ||ik123.com/js/dd.js
 ||ikafan.com/js/novel.js
 ||ikafan.com/upload/image/iqiyi_
@@ -30637,6 +30647,7 @@ zzzyk.com###Tinfo
 ||keencocoa.pro^
 ||keenlamp.com^
 ||keennight.com^
+||keenpear.com^
 ||keenporch.org^
 ||keenquill.com^
 ||keenriver.me^
@@ -34074,6 +34085,7 @@ zzzyk.com###Tinfo
 ||positivebonnet.info^
 ||positivebonnet.org^
 ||positivebrook.com^
+||positivebucket.info^
 ||positivecello.com^
 ||positivefarm.me^
 ||positivehill.org^
@@ -34086,6 +34098,7 @@ zzzyk.com###Tinfo
 ||possumheath.com^
 ||possumleaf.com^
 ||possumocean.com^
+||possumpeak.com^
 ||poster.weather.com.cn^
 ||postimg.cc^*-960x60.
 ||postserviceuk.com^
@@ -35461,6 +35474,7 @@ zzzyk.com###Tinfo
 ||s6cfki4v4.com^
 ||s6ctxsmoaj.com^
 ||s6in.cc^
+||s6jjsr6ou4.com^
 ||s6ujh3ynv.com^
 ||s7jkxkm72.com^
 ||s7tu.com/images/*.gif
@@ -37378,6 +37392,7 @@ zzzyk.com###Tinfo
 ||ticklesign.com^
 ||tide-marble-cdn-66.workers.dev^
 ||tidybike.com^
+||tidybubble.com^
 ||tidycamel.com^
 ||tidycork.com^
 ||tidymitten.com^
@@ -37961,6 +37976,7 @@ zzzyk.com###Tinfo
 ||u16d4beu5.com^
 ||u1aczgx9so.com^
 ||u1g98fo6b.com^
+||u1s5lj1fj2.com^
 ||u1x6vx7psj.com^
 ||u22011.com^
 ||u22066.com^
@@ -39484,6 +39500,7 @@ zzzyk.com###Tinfo
 ||wxddid.cn^
 ||wxdqgmr.cn^
 ||wxfdmri.xyz^
+||wxgjplyvmj.com^
 ||wxikfd89f.com^
 ||wxl0gfw.icu^
 ||wxy9b202h.com^
@@ -40965,6 +40982,7 @@ zzzyk.com###Tinfo
 ||zzpzero.com^
 ||zzqrr.com^
 ||zzrjdp.xyz^
+||zzs0m102e2.com^
 ||zzsky.com/images/a_d_
 ||zztongyun.com/static/js/sh.
 ||zztongyun.com/static/js/sh.min.js

@@ -1,0 +1,365 @@
+{
+  "id": "😍BOBO",
+  "name": "😍BOBO脚本订阅",
+  "author": "@BOBOLAOSHIV587",
+  "icon": "https://raw.githubusercontent.com/BOBOLAOSHIV587/QX-Rules/main/sticker.webp",
+  "repo": "https://github.com/BOBOLAOSHIV587",
+  "apps": [
+    {
+      "id": "BOBO.1024",
+      "name": "某榴最新技術推送",
+      "descs_html": ["<a target='_blank' href='https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/1024.js'>跳转脚本</a>"],
+      "keys": ["1024_israndom"],
+      "settings": [
+        {
+          "id": "1024_israndom",
+          "name": "是否随机推贴",
+          "val": false,
+          "type": "boolean",
+          "desc": ""
+        }
+      ],
+      "author": "@BOBOLAOSHIV587",
+      "repo": "https://github.com/BOBOLAOSHIV587",
+      "icons": ["https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/icon/1024.png", "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/icon/1024.png"],
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/1024.js"
+    },
+    {
+      "id": "BOBO.hlbdy",
+      "name": "最新黑料",
+      "descs_html": ["<a target='_blank' href='https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/hlbdy.js'>跳转脚本</a>"],
+      "keys": ["hlbdy_notify_with_media", "hlbdy_debug", "hlbdy_type", "hlbdy_notify_type"],
+      "settings": [
+        {
+          "id": "hlbdy_notify_type",
+          "name": "通知类型",
+          "val": "0",
+          "type": "radios",
+          "desc": "默认组合通知(没有媒体通知), Surge用户建议使用单独通知",
+          "items": [
+            {
+              "key": "0",
+              "label": "组合通知"
+            },
+            {
+              "key": "1",
+              "label": "单独通知"
+            }
+          ]
+        },
+        {
+          "id": "hlbdy_notify_with_media",
+          "name": "是否开启媒体通知",
+          "val": true,
+          "type": "boolean",
+          "desc": "iOS16.5.x~iOS16.7.x用户请关闭该选项, 默认开启"
+        },
+        {
+          "id": "hlbdy_debug",
+          "name": "是否开启调试模式",
+          "val": false,
+          "type": "boolean",
+          "desc": "默认关闭"
+        },
+        {
+          "id": "hlbdy_type",
+          "name": "是否开启媒体通知",
+          "val": "最新黑料",
+          "type": "radios",
+          "desc": "默认最新黑料",
+          "items": [
+            {
+              "key": "最新黑料",
+              "label": "最新黑料"
+            },
+            {
+              "key": "今日黑料",
+              "label": "今日黑料"
+            },
+            {
+              "key": "今日热搜",
+              "label": "今日热搜"
+            },
+            {
+              "key": "热门大瓜",
+              "label": "热门大瓜"
+            },
+            {
+              "key": "网红乱象",
+              "label": "网红乱象"
+            },
+            {
+              "key": "原创社区",
+              "label": "原创社区"
+            },
+            {
+              "key": "独家爆料",
+              "label": "独家爆料"
+            }
+          ]
+        }
+      ],
+      "author": "@BOBOLAOSHIV587",
+      "repo": "https://github.com/BOBOLAOSHIV587",
+      "icons": [
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/icon/heiliao.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/icon/heiliao.png"
+      ],
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/hlbdy.js"
+    },
+    {
+      "id": "BOBO.javday",
+      "name": "𝐉𝐀𝐕𝐃𝐚𝐲每日推荐",
+      "descs_html": [
+        "<p style='color:#3498db;text-align:center;'>说明请查看脚本注释👇</p>",
+        "<a style='color:#686de0;display:block;text-align:center;' target='_blank' href='https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/javday.js'>脚本链接</a>"
+      ],
+      "keys": ["javday_wrold_debug", "javday_type", "javday_item_type"],
+      "settings": [
+        {
+          "id": "javday_wrold_debug",
+          "name": "是否开启调试模式",
+          "val": false,
+          "type": "boolean",
+          "desc": ""
+        },
+        {
+          "id": "javday_type",
+          "name": "推荐类型",
+          "val": "人氣系列",
+          "type": "radios",
+          "desc": "选择需要通知的类型, 默认'人氣系列'",
+          "items": [
+            {
+              "key": "最新更新",
+              "label": "最新更新"
+            },
+            {
+              "key": "人氣系列",
+              "label": "人氣系列"
+            },
+            {
+              "key": "新作上市",
+              "label": "新作上市"
+            },
+            {
+              "key": "國產AV",
+              "label": "國產AV"
+            },
+            {
+              "key": "糖心VLOG",
+              "label": "糖心VLOG"
+            },
+            {
+              "key": "蘿莉社",
+              "label": "蘿莉社"
+            }
+          ]
+        },
+        {
+          "id": "javday_item_type",
+          "name": "选择类型",
+          "val": "随机",
+          "type": "radios",
+          "desc": "选择推送类型, 默认'随机'",
+          "items": [
+            {
+              "key": "最新",
+              "label": "最新"
+            },
+            {
+              "key": "随机",
+              "label": "随机"
+            }
+          ]
+        }
+      ],
+      "author": "@BOBOLAOSHIV587",
+      "repo": "https://github.com/BOBOLAOSHIV587",
+      "icons": [
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/icon/javday.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/icon/javday.png"
+      ],
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/javday.js"
+    },
+    {
+      "id": "BOBO.meitu",
+      "name": "美图鉴赏",
+      "descs_html": ["<p style='color:#3498db;text-align:center;'>希望使用脚本让你快乐每一天😊</p>"],
+      "keys": ["meitu_type"],
+      "settings": [
+        {
+          "id": "meitu_type",
+          "name": "推荐类型",
+          "val": "1024",
+          "type": "radios",
+          "desc": "选择图源, 默认'1024'",
+          "items": [
+            {
+              "key": "4KHD - popular",
+              "label": "4KHD - popular"
+            },
+            {
+              "key": "4KHD - cosplay",
+              "label": "4KHD - cosplay"
+            },
+            {
+              "key": "4KHD - album",
+              "label": "4KHD - album"
+            },
+            {
+              "key": "115ZY - 街拍偷拍",
+              "label": "115ZY - 街拍偷拍"
+            },
+            {
+              "key": "115ZY - 丝袜美腿",
+              "label": "115ZY - 丝袜美腿"
+            },
+            {
+              "key": "115ZY - 欧美风情",
+              "label": "115ZY - 欧美风情"
+            },
+            {
+              "key": "115ZY - 卡通漫画",
+              "label": "115ZY - 卡通漫画"
+            },
+            {
+              "key": "115ZY - 网友自拍",
+              "label": "115ZY - 网友自拍"
+            },
+            {
+              "key": "115ZY - 露出激情",
+              "label": "115ZY - 露出激情"
+            },
+            {
+              "key": "115ZY - 唯美写真",
+              "label": "115ZY - 唯美写真"
+            },
+            {
+              "key": "115ZY - 女优情报",
+              "label": "115ZY - 女优情报"
+            },
+            {
+              "key": "1024 - 唯美写真",
+              "label": "1024 - 唯美写真"
+            },
+            {
+              "key": "1024 - 网友自拍",
+              "label": "1024 - 网友自拍"
+            },
+            {
+              "key": "1024 - 露出激情",
+              "label": "1024 - 露出激情"
+            },
+            {
+              "key": "1024 - 美乳美臀",
+              "label": "1024 - 美乳美臀"
+            },
+            {
+              "key": "1024 - 丝袜美腿",
+              "label": "1024 - 丝袜美腿"
+            },
+            {
+              "key": "1024 - 卡通漫画",
+              "label": "1024 - 卡通漫画"
+            },
+            {
+              "key": "1024 - AI图展",
+              "label": "1024 - AI图展"
+            }
+          ]
+        }
+      ],
+      "author": "@BOBOLAOSHIV587",
+      "repo": "https://github.com/BOBOLAOSHIV587",
+      "icons": ["https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/icon/meitu.png", "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/icon/meitu.png"],
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/meitu.js"
+    },
+    {
+      "id": "BOBO.wuai",
+      "name": "吾爱破解",
+      "descs_html": [
+        "<a style='color:#686de0;display:block;text-align:center;' target='_blank' href='https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/52PoJie/JS/52pojie.js'>脚本链接</a>"
+      ],
+      "keys": ["wuai_debug", "wuai_cookie"],
+      "settings": [
+        {
+          "id": "wuai_debug",
+          "name": "是否开启调试模式",
+          "val": false,
+          "type": "boolean",
+          "desc": ""
+        },
+        {
+          "id": "wuai_cookie",
+          "name": "Cookie",
+          "val": null,
+          "type": "textarea",
+          "rows": 5,
+          "desc": ""
+        }
+      ],
+      "author": "@BOBOLAOSHIV587",
+      "repo": "https://github.com/BOBOLAOSHIV587",
+      "icons": [
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/icon/52pojie.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/icon/52pojie.png"
+      ],
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/52PoJie/JS/52pojie.js"
+    },
+    {
+      "id": "BOBO.idaily",
+      "name": "iDaily每日环球视野",
+      "descs_html": [
+        "点此直达【<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/idaily.js\">脚本地址</a>】"
+      ],
+      "keys": [
+        "@iDaily.random"
+      ],
+      "settings": [
+        {
+          "id": "@iDaily.random",
+          "name": "随机获取",
+          "val": false,
+          "type": "boolean",
+          "desc": "打开将会随机获取内容"
+        }
+      ],
+      "author": "@BOBOLAOSHIV587",
+      "repo": "https://github.com/BOBOLAOSHIV587",
+      "icons": [
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/icon/idaily.png",
+        "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/icon/idaily.png"
+      ],
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/Tasks/idaily.js"
+    },
+    {
+      "id": "XiaoMaoPicView",
+      "name": "多元图片推送",
+      "keys": [
+        "picType"
+      ],
+      "descs_html": [
+        "<h4 align=\"center\">脚本配置请查看<a href=\"https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/PicView/JS/PicView.js\">脚本注释</a></h4>"
+      ],
+      "settings": [
+        {
+          "id": "picType",
+          "name": "图片类型",
+          "val": null,
+          "type": "textarea",
+          "autoGrow": true,
+          "rows": 1,
+          "desc": "1为风景,2为二次元,3为福利姬（电脑）,4为福利姬（手机），默认为随机输出"
+        }
+      ],
+      "author": "@XiaoMao",
+      "repo": "https://github.com/xiaomaoJT/QxScript",
+      "icons": [
+        "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/icon/pic.png",
+        "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/icon/pic.png"
+      ],
+      "script": "https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Task/PicView/JS/PicView.js"
+    }
+  ]
+}

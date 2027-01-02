@@ -1,0 +1,14 @@
+#!name=AdBlockPro
+#!desc=AdBlockPro 终身订阅
+#!date=2026-01-21
+#!category=🐹 BOBO Premium
+#!author=XiaoMao[https://github.com/xiaomaoJT/QxScript]
+#!icon=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/Icons/AppIcons/Image/App/AdBlockPro.png
+#!openUrl=https://apps.apple.com/app/id1018301773
+
+[Script]
+# > AdBlockPro 终身订阅
+AdBlockPro终身订阅 = type=http-response, pattern=https:\/\/api\.adblockpro\.app\/verify, script-path=https://raw.githubusercontent.com/axtyet/OriginGlean/main/upstream/BOBOLAOSHIV587/JS/AdBlockPro/JS/AdBlock.js, requires-body=true, max-size=-1, timeout=60
+
+[MITM]
+hostname = %APPEND% api.adblockpro.app

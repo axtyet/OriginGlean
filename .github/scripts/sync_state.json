@@ -5,9 +5,14 @@
    "synced_at": 1798789906,
    "target": "ACL4SSR"
   },
+  "BOBOLAOSHIV587/Rules@main": {
+   "sha": "d0f87946cc90ada7223e58f79e9348278a5460b9",
+   "synced_at": 1798897723,
+   "target": "BOBOLAOSHIV587"
+  },
   "Cats-Team/AdRules@main": {
-   "sha": "c1db0954e2a68bcf1fb78bf9448eb2eb2b4faa15",
-   "synced_at": 1798890230,
+   "sha": "f15dd3ee5bdb10fe4f0ce5f3c5058035d19bf04f",
+   "synced_at": 1798897723,
    "target": "Cats-Team"
   },
   "FoKit/Scripts@main": {
@@ -46,8 +51,8 @@
    "target": "Peng-YM"
   },
   "Repcz/Tool@X": {
-   "sha": "735e21b3964951b3cc34441d24ce4af91c6ef716",
-   "synced_at": 1798822434,
+   "sha": "f75354b9deadee489edf8041942df56fb1680a55",
+   "synced_at": 1798897723,
    "target": "Repcz"
   },
   "SynlenceLab/SynlenceRule@main": {
@@ -306,6 +311,6 @@
    "target": "zqzess"
   }
  },
- "rules_hash": "a3fbee3db405ab0a",
+ "rules_hash": "538dc6af8c0dd007",
  "version": 1
 }
